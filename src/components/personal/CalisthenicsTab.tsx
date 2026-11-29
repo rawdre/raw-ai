@@ -27,6 +27,7 @@ import { useSoundtrack } from "./music";
 import { Scoreboard } from "./Scoreboard";
 import { StoryDiary } from "./StoryDiary";
 import { chapterFor } from "./story";
+import { completedDays, dayMissions } from "./score";
 
 const STREAK_WINDOW = 120;
 type Boss = { name: string; role: string; face: string; todo: string[]; done: string[]; missed: string };
@@ -91,6 +92,10 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
   const missedYesterday = totalSessions > 0 && !doneToday && !state.cali[yesterday];
   const bossLine = doneToday ? pick(boss.done, today) : missedYesterday ? boss.missed : pick(boss.todo, today);
   const session = buildSession(week);
+  // The story is the end-of-day mission: the workout plays a chapter only if it closes the day.
+  const afterWorkout = { ...state, cali: { ...state.cali, [today]: week.n } };
+  const closesDay = !doneToday && !dayMissions(state, today).allDone && dayMissions(afterWorkout, today).allDone;
+  const nextChapter = closesDay ? chapterFor(completedDays(afterWorkout)) : null;
 
   function finish(w: Week) {
     if (state.cali[today]) return;
@@ -207,7 +212,7 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
         <p className="cz-safety-line">Respire sempre, nunca prenda o ar. Tontura, dor no peito ou falta de ar: pare na hora.</p>
       </section>
 
-      <StoryDiary unlocked={totalSessions} />
+      <StoryDiary unlocked={completedDays(state)} />
 
       <CaliPhotos today={today} avatarSrc={viewer.owner ? "/personal/cali/avatar.webp" : undefined} scope={scope} />
 
@@ -219,8 +224,13 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
           music={track}
           onFinish={() => finish(playing)}
           onClose={() => setPlaying(null)}
-          after={<Scoreboard state={state} compact />}
-          chapter={chapterFor(totalSessions + 1)}
+          after={
+            <>
+              {!closesDay && !doneToday && <p className="cz-call-done">Feche as outras missões de hoje para liberar o próximo capítulo da história.</p>}
+              <Scoreboard state={state} compact />
+            </>
+          }
+          chapter={nextChapter}
         />
       )}
     </div>

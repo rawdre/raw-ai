@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Camera, Check, Plus, Sparkles, Utensils } from "lucide-react";
+import { BookOpen, Camera, Check, Plus, Sparkles, Utensils } from "lucide-react";
 import { dateKey, parseNumber, type GameState, type LogEntry } from "./game";
-import { MEALS, POINTS, SPORTS, SPORT_IDS, dayMissions, dayPoints, missionLabel, type MealId, type MissionStatus, type SportId } from "./score";
+import { MEALS, POINTS, SPORTS, SPORT_IDS, completedDays, dayMissions, dayPoints, missionLabel, type MealId, type MissionStatus, type SportId } from "./score";
+import { chapterFor, type Chapter } from "./story";
+import { NarratedStory } from "./StoryDiary";
 import { SPORT_ICONS } from "./GoalsSetup";
 
 // Meal photos stay on this phone (resized, today's only). The account just records that the
@@ -67,12 +69,16 @@ export function DailyMissions({ state, update, celebrate, scope, onOpenCali, onE
   const [photos, setPhotos] = useState<TodayPhotos>({ day: today, src: {} });
   const [error, setError] = useState<string | null>(null);
   const [extraOpen, setExtraOpen] = useState(false);
+  const [story, setStory] = useState<Chapter | null>(null);
 
   useEffect(() => setPhotos(readPhotos(key, today)), [key, today]);
 
   function finishCheck(change: (prev: GameState) => GameState) {
-    if (!day.allDone && dayMissions(change(state), today).allDone) {
+    const next = change(state);
+    if (!day.allDone && dayMissions(next, today).allDone) {
       celebrate("Dia completo", `Todas as missões de hoje · +${POINTS.combo} bônus`);
+      // Finishing the day is the end-of-day mission: it plays the next story chapter.
+      setStory(chapterFor(completedDays(next)));
     }
   }
 
@@ -142,6 +148,12 @@ export function DailyMissions({ state, update, celebrate, scope, onOpenCali, onE
         ))}
       </ul>
 
+      {day.allDone && (
+        <button type="button" className="pz-btn pz-btn-hot gz-story-btn" onClick={() => setStory(chapterFor(completedDays(state)))}>
+          <BookOpen size={16} aria-hidden="true" /> Dia completo · ver o capítulo de hoje
+        </button>
+      )}
+
       {extras.length > 0 &&
         (extraOpen ? (
           <ExtraForm sports={extras} onLog={addSport} onCancel={() => setExtraOpen(false)} />
@@ -162,6 +174,7 @@ export function DailyMissions({ state, update, celebrate, scope, onOpenCali, onE
           {error}
         </p>
       )}
+      {story && <NarratedStory chapter={story} onClose={() => setStory(null)} />}
     </section>
   );
 }

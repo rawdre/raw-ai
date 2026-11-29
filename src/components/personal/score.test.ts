@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { EMPTY_STATE, type GameState, type LogEntry } from "./game";
-import { POINTS, dayMissions, dayPoints, parseMeals, parseProfile, scoreOf, sportTotals, weekDays, type Profile } from "./score";
+import { POINTS, completedDays, dayMissions, dayPoints, parseMeals, parseProfile, scoreOf, sportTotals, weekDays, type Profile } from "./score";
 import { mergeSaved, parseState } from "./sync";
 
 const DAY = "2026-11-25"; // a Wednesday
@@ -62,6 +62,24 @@ describe("dayMissions", () => {
     const complete = { ...missing, meals: { [DAY]: ["almoco" as const] } };
     expect(dayMissions(complete, DAY).allDone).toBe(true);
     expect(dayPoints(complete, DAY)).toBe(POINTS.cali + 20 + POINTS.meal + POINTS.combo);
+  });
+});
+
+describe("completedDays (one story chapter per completed day)", () => {
+  it("counts only days where every chosen mission was done, whatever the sport", () => {
+    const state = stateWith({
+      profile: CYCLIST,
+      log: [
+        log("bike", 60, 25, "2026-11-23"), log("gym", 45, null, "2026-11-23"), // complete
+        log("bike", 60, 25, "2026-11-24"), // gym missing
+        log("road", 50, 21, DAY), log("gym", 50, null, DAY), // complete (road counts as bike)
+      ],
+    });
+    expect(completedDays(state)).toBe(2);
+  });
+
+  it("does not need calistenia when the player did not choose it", () => {
+    expect(completedDays(stateWith({ profile: CYCLIST, cali: { [DAY]: 1 } }))).toBe(0);
   });
 });
 

@@ -94,3 +94,6 @@
 .personal .gz-sport-goal { display: grid; gap: 8px; padding: 0 4px 4px; }
 .personal .gz-extra { display: grid; gap: 8px; padding: 10px; border-radius: 12px; border: 1px dashed var(--pz-line); }
 .personal .gz-extra-btn { display: inline-flex; align-items: center; gap: 6px; text-align: left; }
+
+.personal .gz-story-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+

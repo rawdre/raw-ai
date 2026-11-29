@@ -202,6 +202,14 @@ export function scoreOf(state: GameState, now: Date = new Date()): Score {
   return { today: dayPoints(state, today), week: sum(weekDays(now)), total: sum(activeDays(state)), streak, missions: dayMissions(state, today) };
 }
 
+/**
+ * Days on which every chosen mission was done: each one unlocks the next story chapter.
+ * Days are judged by the player's current missions (changing missions re-judges old days).
+ */
+export function completedDays(state: GameState): number {
+  return activeDays(state).filter((d) => dayMissions(state, d).allDone).length;
+}
+
 /** "Pedal · 20 km", "Academia · 60 min", "Calistenia · 15 min". */
 export function missionLabel(m: Mission): string {
   if (m.kind === "cali") return CALI_LABEL;

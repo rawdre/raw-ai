@@ -8,7 +8,7 @@ import { useCoachVoice } from "./useCoachVoice";
 import { useCueAudio } from "./playerEffects";
 import { STORY_LINES } from "./voice";
 
-/** Every chapter unlocked so far, to watch again with André's narration. */
+/** Every chapter unlocked so far (one per completed day), to watch again with André's narration. */
 export function StoryDiary({ unlocked }: { unlocked: number }) {
   const [open, setOpen] = useState<Chapter | null>(null);
   const next = CHAPTERS[unlocked];
@@ -16,7 +16,7 @@ export function StoryDiary({ unlocked }: { unlocked: number }) {
   return (
     <section>
       <h2 className="pz-poster pz-h2">
-        <BookOpen size={18} aria-hidden="true" /> A história <small>um capítulo por treino</small>
+        <BookOpen size={18} aria-hidden="true" /> A história <small>um capítulo por dia completo</small>
       </h2>
       <ol className="sz-diary">
         {CHAPTERS.slice(0, Math.max(0, unlocked)).map((c) => (
@@ -32,18 +32,19 @@ export function StoryDiary({ unlocked }: { unlocked: number }) {
           <li>
             <p className="sz-diary-item locked">
               <span className="pz-poster">{next.day}</span>
-              <span>Próximo capítulo: termine o treino de hoje</span>
+              <span>Próximo capítulo: complete todas as missões de hoje</span>
               <Lock size={14} aria-hidden="true" />
             </p>
           </li>
         )}
       </ol>
-      {open && <Replay chapter={open} onClose={() => setOpen(null)} />}
+      {open && <NarratedStory chapter={open} replay onClose={() => setOpen(null)} />}
     </section>
   );
 }
 
-function Replay({ chapter, onClose }: { chapter: Chapter; onClose: () => void }) {
+/** A chapter cutscene with André's narration; `replay` skips the "Dia N → N+1" turn. */
+export function NarratedStory({ chapter, replay = false, onClose }: { chapter: Chapter; replay?: boolean; onClose: () => void }) {
   const { say } = useCueAudio(true);
   const id = storyClipId(chapter.day);
   const coach = useCoachVoice(true, [id], say);
@@ -54,5 +55,5 @@ function Replay({ chapter, onClose }: { chapter: Chapter; onClose: () => void })
     return () => coach.stop();
   }, [coach, id]);
 
-  return <StoryScene chapter={chapter} replay onDone={onClose} />;
+  return <StoryScene chapter={chapter} replay={replay} onDone={onClose} />;
 }
