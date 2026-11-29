@@ -2,6 +2,7 @@
 // live in the PRIVATE Blob store and are only served to signed-in players (/api/personal/voice).
 // `text` is what the clip says, and the fallback the phone speaks if a clip can't load.
 import type { MoveId, Step } from "./calisthenics";
+import { CHAPTERS, storyClipId, storyNarration } from "./story";
 
 export type Line = { id: string; text: string };
 
@@ -66,11 +67,15 @@ export const EVENT_LINES = {
   extra: [{ id: "done-extra", text: "Treino extra feito! Hoje você foi além." }],
 } satisfies Record<string, Line[]>;
 
+/** One narrated clip per story chapter (the cutscene after each workout). */
+export const STORY_LINES: Line[] = CHAPTERS.map((c) => ({ id: storyClipId(c.day), text: storyNarration(c) }));
+
 export const ALL_LINES: Line[] = [
   ...Object.values(MOVE_LINES),
   ...REST_LINES,
   ...PUSH_LINES,
   ...Object.values(EVENT_LINES).flat(),
+  ...STORY_LINES,
 ];
 
 export const VOICE_IDS = new Set(ALL_LINES.map((l) => l.id));

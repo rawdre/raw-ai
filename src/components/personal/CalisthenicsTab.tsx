@@ -25,6 +25,8 @@ import { CaliPhotos } from "./CaliPhotos";
 import { CaliMusic } from "./CaliMusic";
 import { useSoundtrack } from "./music";
 import { Scoreboard } from "./Scoreboard";
+import { StoryDiary } from "./StoryDiary";
+import { chapterFor } from "./story";
 
 const STREAK_WINDOW = 120;
 type Boss = { name: string; role: string; face: string; todo: string[]; done: string[]; missed: string };
@@ -205,6 +207,8 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
         <p className="cz-safety-line">Respire sempre, nunca prenda o ar. Tontura, dor no peito ou falta de ar: pare na hora.</p>
       </section>
 
+      <StoryDiary unlocked={totalSessions} />
+
       <CaliPhotos today={today} avatarSrc={viewer.owner ? "/personal/cali/avatar.webp" : undefined} scope={scope} />
 
       {playing && (
@@ -216,6 +220,7 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
           onFinish={() => finish(playing)}
           onClose={() => setPlaying(null)}
           after={<Scoreboard state={state} compact />}
+          chapter={chapterFor(totalSessions + 1)}
         />
       )}
     </div>

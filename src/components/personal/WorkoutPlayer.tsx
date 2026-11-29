@@ -5,7 +5,9 @@ import { ExternalLink, Music, Pause, Play, SkipBack, SkipForward, Volume2, Volum
 import { MOVES, buildSession, formatClock, movePoster, moveVideo, sessionSeconds, XP_PER_SESSION, type MoveId, type Step, type Week } from "./calisthenics";
 import { useCueAudio, useScrollLock, useWakeLock } from "./playerEffects";
 import { useCoachVoice } from "./useCoachVoice";
-import { EVENT_LINES, cueLines, pickLine, pushLine, sessionClipIds } from "./voice";
+import { EVENT_LINES, STORY_LINES, cueLines, pickLine, pushLine, sessionClipIds } from "./voice";
+import { storyClipId, type Chapter } from "./story";
+import { StoryScene } from "./StoryScene";
 import { appUrl, embedUrl, type Track } from "./music";
 
 const INTRO_SECONDS = 5; // time to hit play on the music before the first move
@@ -26,12 +28,16 @@ type Props = {
   onClose: () => void;
   /** Shown under "Missão cumprida": the scoreboard. */
   after?: React.ReactNode;
+  /** The story chapter this workout unlocks (only when it counts). */
+  chapter?: Chapter | null;
 };
 
-export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music, onFinish, onClose, after }: Props) {
+export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music, onFinish, onClose, after, chapter: startChapter }: Props) {
   // Frozen at start: finishing logs today's session, which flips the parent's props mid-celebration.
   const [counts] = useState(startCounts);
   const [day] = useState(startDay);
+  const [chapter] = useState(startCounts ? (startChapter ?? null) : null);
+  const [storyOpen, setStoryOpen] = useState(true);
   const steps = useMemo(() => buildSession(week), [week]);
   const total = sessionSeconds(steps);
   const [index, setIndex] = useState(-1); // -1 = the 3-2-1 intro
@@ -50,7 +56,7 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
   const lastBeep = useRef<number | null>(null);
   const finished = useRef(false);
   const { beep, say } = useCueAudio(sound);
-  const clipIds = useMemo(() => sessionClipIds(steps), [steps]);
+  const clipIds = useMemo(() => [...sessionClipIds(steps), ...(chapter ? [storyClipId(chapter.day)] : [])], [steps, chapter]);
   const coach = useCoachVoice(sound, clipIds, say);
   const seed = week.n * 7 + day; // lines change day to day, stay put within a session
   const pushedAt = useRef<number | null>(null);
@@ -69,7 +75,8 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
       if (next >= steps.length) {
         setDone(true);
         beep(880, 0.6);
-        coach.play([counts ? pickLine(EVENT_LINES.done, seed) : EVENT_LINES.extra[0]]);
+        const story = chapter ? STORY_LINES.find((l) => l.id === storyClipId(chapter.day)) : undefined;
+        coach.play([counts ? pickLine(EVENT_LINES.done, seed) : EVENT_LINES.extra[0], ...(story ? [story] : [])]);
         if (!finished.current) {
           finished.current = true;
           onFinish();
@@ -88,7 +95,7 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
       pushedAt.current = null;
       coach.play(cueLines(steps, target, seed));
     },
-    [steps, beep, coach, seed, counts, onFinish],
+    [steps, beep, coach, seed, counts, chapter, onFinish],
   );
 
   useEffect(() => {
@@ -134,6 +141,10 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
   const stepFraction = intro ? left / INTRO_SECONDS : left / step.seconds;
   const kindLabel = step.kind === "work" ? `${KIND_LABEL.work} ${step.round}/2` : KIND_LABEL[step.kind];
   const upNext = steps.slice(index + 1).filter((s) => s.kind !== "rest").slice(0, 2);
+
+  if (done && chapter && storyOpen) {
+    return <StoryScene chapter={chapter} onDone={() => setStoryOpen(false)} />;
+  }
 
   if (done) {
     return (

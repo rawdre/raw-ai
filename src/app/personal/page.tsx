@@ -11,6 +11,7 @@ import { GuestDashboard } from "@/components/personal/GuestDashboard";
 import "./personal.css";
 import "./cali.css";
 import "./game.css";
+import "./story.css";
 
 const poster = Anton({ variable: "--font-poster", subsets: ["latin"], weight: "400" });
 

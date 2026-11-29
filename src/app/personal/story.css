@@ -1,0 +1,48 @@
+/* Story cutscene after each mission + the chapter diary. */
+.personal .sz-scene { position: fixed; inset: 0; z-index: 80; background: #07030c; color: var(--pz-text); overflow: hidden; }
+
+/* Stage 1: the day turns */
+.personal .sz-turn { display: grid; place-content: center; justify-items: center; gap: 22px; padding: 24px; text-align: center; cursor: pointer; background: radial-gradient(circle at 50% 120%, #ff8a3d 0%, #ff2d95 28%, #2a0b3d 62%, #07030c 100%); animation: sz-sunrise 2.6s ease-out both; }
+.personal .sz-passed { margin: 0; font-size: clamp(40px, 12vw, 84px); line-height: 0.95; background: var(--pz-sunset); -webkit-background-clip: text; background-clip: text; color: transparent; animation: sz-stamp 0.6s cubic-bezier(0.2, 1.6, 0.4, 1) both; }
+.personal .sz-days { display: flex; align-items: center; gap: 16px; font-size: clamp(28px, 8vw, 48px); }
+.personal .sz-day-old { opacity: 0.45; animation: sz-out 1.2s 0.8s ease-in both; }
+.personal .sz-day-new { color: var(--pz-yellow); animation: sz-in 0.9s 1.3s ease-out both; }
+.personal .sz-sun { color: var(--pz-yellow); animation: sz-spin-in 1.4s 0.6s ease-out both; }
+.personal .sz-tap { margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
+
+@keyframes sz-sunrise { from { background-position: 0 40vh; filter: brightness(0.5); } to { background-position: 0 0; filter: brightness(1); } }
+@keyframes sz-stamp { from { transform: scale(1.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes sz-out { to { opacity: 0.15; transform: translateY(-8px); } }
+@keyframes sz-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes sz-spin-in { from { opacity: 0; transform: rotate(-90deg) scale(0.6); } to { opacity: 1; transform: none; } }
+
+/* Stage 2: the chapter */
+.personal .sz-chapter { display: grid; grid-template-rows: auto 1fr auto; }
+.personal .sz-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: sz-kenburns 18s ease-out both; }
+.personal .sz-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 3, 12, 0.75) 0%, rgba(7, 3, 12, 0.05) 32%, rgba(7, 3, 12, 0.1) 52%, rgba(7, 3, 12, 0.92) 78%); }
+.personal .sz-head, .personal .sz-body { position: relative; padding: max(20px, env(safe-area-inset-top)) 20px 0; }
+.personal .sz-body { grid-row: 3; padding: 0 20px max(22px, env(safe-area-inset-bottom)); display: grid; gap: 12px; max-width: 620px; }
+.personal .sz-kicker { margin: 0; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pz-yellow); }
+.personal .sz-title { margin: 4px 0 0; font-size: clamp(34px, 10vw, 64px); line-height: 0.95; text-shadow: 0 3px 0 #ff2d95, 0 8px 24px rgba(0, 0, 0, 0.6); animation: sz-in 0.7s ease-out both; }
+.personal .sz-text { margin: 0; font-size: clamp(17px, 4.6vw, 21px); line-height: 1.45; min-height: 4.4em; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8); }
+.personal .sz-caret { display: inline-block; width: 0.5em; height: 1em; margin-left: 2px; vertical-align: -0.12em; background: var(--pz-yellow); animation: sz-blink 0.8s steps(1) infinite; }
+.personal .sz-next { margin: 0; font-size: 14px; color: var(--pz-muted); opacity: 0; transform: translateY(6px); transition: opacity 0.5s, transform 0.5s; }
+.personal .sz-next.on { opacity: 1; transform: none; }
+.personal .sz-next span { display: block; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pz-cyan); }
+.personal .sz-continue { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+
+@keyframes sz-kenburns { from { transform: scale(1.12) translateY(2%); } to { transform: scale(1) translateY(0); } }
+@keyframes sz-blink { 50% { opacity: 0; } }
+
+/* Diary */
+.personal .sz-diary { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.personal .sz-diary-item { width: 100%; display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 10px; padding: 10px 12px; margin: 0; border-radius: 12px; background: var(--pz-panel); border: 1px solid var(--pz-line); color: var(--pz-text); text-align: left; font: inherit; cursor: pointer; }
+.personal .sz-diary-item .pz-poster { font-size: 22px; color: var(--pz-yellow); }
+.personal button.sz-diary-item:hover { border-color: var(--pz-hot); }
+.personal .sz-diary-item.locked { cursor: default; color: var(--pz-muted); border-style: dashed; }
+.personal .sz-diary-item.locked .pz-poster { color: var(--pz-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .personal .sz-turn, .personal .sz-passed, .personal .sz-day-old, .personal .sz-day-new, .personal .sz-sun, .personal .sz-art, .personal .sz-title, .personal .sz-caret { animation: none; }
+  .personal .sz-next { transition: none; }
+}
