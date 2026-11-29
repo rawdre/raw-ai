@@ -57,7 +57,7 @@ export function InvitePanel({ enabled }: { enabled: boolean }) {
   return (
     <section className="cz-invite" aria-label="Convidar alguém">
       <h2 className="pz-poster pz-h2">
-        Treinar junto <small>cada pessoa tem login e progresso próprios · só vê a Calistenia</small>
+        Treinar junto <small>cada pessoa tem login, metas e pontos próprios · vê Hoje, Calistenia e Placar</small>
       </h2>
       {!enabled ? (
         <p className="pz-fine">Convites ficam disponíveis quando o armazenamento de contas estiver ligado no servidor.</p>
