@@ -4,6 +4,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ExternalLink, Music, Pause, Play, SkipBack, SkipForward, Volume2, VolumeX, X } from "lucide-react";
 import { MOVES, buildSession, formatClock, movePoster, moveVideo, sessionSeconds, XP_PER_SESSION, type MoveId, type Step, type Week } from "./calisthenics";
 import { useCueAudio, useScrollLock, useWakeLock } from "./playerEffects";
+import { useCoachVoice } from "./useCoachVoice";
+import { EVENT_LINES, cueLines, pickLine, pushLine, sessionClipIds } from "./voice";
 import { appUrl, embedUrl, type Track } from "./music";
 
 const INTRO_SECONDS = 5; // time to hit play on the music before the first move
@@ -48,14 +50,26 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
   const lastBeep = useRef<number | null>(null);
   const finished = useRef(false);
   const { beep, say } = useCueAudio(sound);
+  const clipIds = useMemo(() => sessionClipIds(steps), [steps]);
+  const coach = useCoachVoice(sound, clipIds, say);
+  const seed = week.n * 7 + day; // lines change day to day, stay put within a session
+  const pushedAt = useRef<number | null>(null);
   useWakeLock(!done);
+
+  // André opens the mission while the 3-2-1 runs.
+  const introSaid = useRef(false);
+  useEffect(() => {
+    if (introSaid.current) return;
+    introSaid.current = true;
+    coach.play([pickLine(EVENT_LINES.intro, seed)]);
+  }, [coach, seed]);
 
   const goTo = useCallback(
     (next: number) => {
       if (next >= steps.length) {
         setDone(true);
         beep(880, 0.6);
-        say(counts ? "Missão cumprida!" : "Treino extra concluído!");
+        coach.play([counts ? pickLine(EVENT_LINES.done, seed) : EVENT_LINES.extra[0]]);
         if (!finished.current) {
           finished.current = true;
           onFinish();
@@ -71,15 +85,10 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
       setLeft(step.seconds);
       lastBeep.current = null;
       beep(step.kind === "rest" ? 440 : 660, 0.25);
-      const move = MOVES[step.move];
-      if (step.kind === "rest") {
-        const upcoming = steps[target + 1];
-        say(upcoming ? `Descanse. Próximo: ${MOVES[upcoming.move].name}.` : "Descanse.");
-      } else {
-        say(`${move.name}. ${step.seconds} segundos.`);
-      }
+      pushedAt.current = null;
+      coach.play(cueLines(steps, target, seed));
     },
-    [steps, beep, say, counts, onFinish],
+    [steps, beep, coach, seed, counts, onFinish],
   );
 
   useEffect(() => {
@@ -93,10 +102,18 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
         lastBeep.current = whole;
         beep(520, 0.12);
       }
+      // Halfway through a work interval, André pushes (unless he is still talking).
+      const at = indexRef.current;
+      const current = steps[at];
+      if (current?.kind === "work" && pushedAt.current !== at && secs <= current.seconds / 2) {
+        pushedAt.current = at;
+        const line = pushLine(steps, at, seed);
+        if (line && !coach.busy()) coach.play([line]);
+      }
       if (ms <= 0) goTo(indexRef.current + 1);
     }, TICK_MS);
     return () => window.clearInterval(timer);
-  }, [paused, done, goTo, beep]);
+  }, [paused, done, goTo, beep, steps, seed, coach]);
 
   function togglePause() {
     if (paused) {
@@ -153,7 +170,7 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
           <button type="button" className={musicOpen ? "pz-icon-btn cz-ctrl-sm on" : "pz-icon-btn cz-ctrl-sm"} onClick={() => setMusicOpen((o) => !o)} aria-label={musicOpen ? "Esconder música" : "Mostrar música"} aria-pressed={musicOpen}>
             <Music size={18} />
           </button>
-          <button type="button" className="pz-icon-btn cz-ctrl-sm" onClick={() => setSound((s) => !s)} aria-label={sound ? "Desligar voz e bipes" : "Ligar voz e bipes"}>
+          <button type="button" className="pz-icon-btn cz-ctrl-sm" onClick={() => { if (sound) coach.stop(); setSound((s) => !s); }} aria-label={sound ? "Desligar voz e bipes" : "Ligar voz e bipes"}>
             {sound ? <Volume2 size={18} /> : <VolumeX size={18} />}
           </button>
           <button type="button" className="pz-icon-btn cz-ctrl-sm" onClick={() => setConfirmExit(true)} aria-label="Sair do treino">
