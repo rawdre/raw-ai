@@ -10,6 +10,8 @@ import { useGameState } from "./useGameState";
 import { MissionsTab } from "./MissionsTab";
 import { BossesTab } from "./BossesTab";
 import { CalisthenicsTab } from "./CalisthenicsTab";
+import { InvitePanel } from "./InvitePanel";
+import { SyncBadge } from "./SyncBadge";
 import { FoodTab } from "./FoodTab";
 import { DossierTab } from "./DossierTab";
 
@@ -25,9 +27,11 @@ type TabId = (typeof TABS)[number]["id"];
 const TOAST_MS = 2600;
 const MAX_STARS = 5;
 
-export function Dashboard({ data, strava }: { data: HealthData; strava: StravaFeed }) {
+type Props = { data: HealthData; strava: StravaFeed; viewer: { id: string; owner: boolean }; canInvite: boolean };
+
+export function Dashboard({ data, strava, viewer, canInvite }: Props) {
   const router = useRouter();
-  const { state: saved, update, ready, saveFailed } = useGameState();
+  const { state: saved, update, ready, saveFailed, sync } = useGameState(viewer.id, true);
   // Strava entries are layered on top of what this browser saved; `update` still only touches the saved part.
   const state = useMemo(() => {
     const synced: LogEntry[] = strava.activities.map((a) => ({ ...a, source: "strava" }));
@@ -74,9 +78,12 @@ export function Dashboard({ data, strava }: { data: HealthData; strava: StravaFe
           <Link href="/" className="pz-back">
             <ArrowLeft size={14} /> Raw AI
           </Link>
-          <button type="button" onClick={lock} className="pz-back">
-            <Lock size={13} /> Trancar
-          </button>
+          <span className="pz-top-right">
+            <SyncBadge status={sync} />
+            <button type="button" onClick={lock} className="pz-back">
+              <Lock size={13} /> Trancar
+            </button>
+          </span>
         </div>
         <div className="pz-hero-copy">
           <p className="pz-kicker">{game.subtitle}</p>
@@ -143,12 +150,17 @@ export function Dashboard({ data, strava }: { data: HealthData; strava: StravaFe
       </nav>
 
       {tab === "missions" && <MissionsTab data={data} state={state} update={update} celebrate={celebrate} stravaStatus={strava.status} syncedCount={strava.activities.length} />}
-      {tab === "cali" && <CalisthenicsTab data={data} state={state} update={update} celebrate={celebrate} />}
+      {tab === "cali" && (
+        <>
+          <CalisthenicsTab state={state} update={update} celebrate={celebrate} viewer={viewer} />
+          <InvitePanel enabled={canInvite} />
+        </>
+      )}
       {tab === "bosses" && <BossesTab data={data} state={state} update={update} celebrate={celebrate} />}
       {tab === "food" && <FoodTab data={data} />}
       {tab === "dossier" && <DossierTab data={data} />}
 
-      <footer className="pz-foot">{meta.disclaimer} O progresso marcado à mão fica salvo só neste navegador.</footer>
+      <footer className="pz-foot">{meta.disclaimer} O progresso fica salvo neste celular e é copiado para a sua conta, para continuar em outro aparelho.</footer>
 
       {toast && (
         <div className="pz-toast" role="status">

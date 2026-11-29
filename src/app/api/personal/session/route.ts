@@ -1,32 +1,43 @@
 import { NextResponse } from "next/server";
-import { SESSION_COOKIE, SESSION_MAX_AGE_S, checkPassword, createSessionToken, isConfigured } from "@/lib/personal/server";
+import { OWNER_ID, SESSION_COOKIE, cookieBase, SESSION_MAX_AGE_S, checkPassword, createSessionToken, isConfigured, userId } from "@/lib/personal/server";
+import { checkAccountPassword } from "@/lib/personal/accounts";
+import { storeReady } from "@/lib/personal/store";
 
 export const runtime = "nodejs";
 
 const FAIL_DELAY_MS = 700; // slows down online guessing
-const MAX_PASSWORD_LENGTH = 200;
+const MAX_FIELD_LENGTH = 200;
 
-const cookieBase = {
-  httpOnly: true,
-  secure: process.env.NODE_ENV === "production",
-  sameSite: "strict" as const,
-  path: "/",
-};
+async function passwordMatches(id: string, password: string): Promise<boolean> {
+  if (id === OWNER_ID) return checkPassword(password);
+  if (!storeReady()) return false;
+  try {
+    return await checkAccountPassword(id, password);
+  } catch (err) {
+    console.error("[personal] account lookup failed", err);
+    return false;
+  }
+}
 
-// POST { password } → sets the signed, httpOnly session cookie for /personal.
+// POST { name, password } → sets the signed, httpOnly session cookie for that person.
 export async function POST(req: Request) {
   if (!isConfigured()) {
     return NextResponse.json({ ok: false, error: "not_configured" }, { status: 503 });
   }
+  let name = "";
   let password = "";
   try {
     const body = await req.json();
+    name = typeof body?.name === "string" ? body.name.slice(0, MAX_FIELD_LENGTH) : "";
     password = typeof body?.password === "string" ? body.password : "";
   } catch {
     return NextResponse.json({ ok: false, error: "bad_request" }, { status: 400 });
   }
 
-  const token = password && password.length <= MAX_PASSWORD_LENGTH && checkPassword(password) ? createSessionToken() : null;
+  // Older saved logins only sent a password: that was always André.
+  const id = name ? userId(name) : OWNER_ID;
+  const ok = id && password && password.length <= MAX_FIELD_LENGTH && (await passwordMatches(id, password));
+  const token = ok && id ? createSessionToken(id) : null;
   if (!token) {
     await new Promise((resolve) => setTimeout(resolve, FAIL_DELAY_MS));
     return NextResponse.json({ ok: false, error: "invalid" }, { status: 401 });
@@ -37,7 +48,7 @@ export async function POST(req: Request) {
   return res;
 }
 
-// DELETE → lock the area again on this device.
+// DELETE → sign out on this device.
 export async function DELETE() {
   const res = NextResponse.json({ ok: true });
   res.cookies.set(SESSION_COOKIE, "", { ...cookieBase, maxAge: 0 });

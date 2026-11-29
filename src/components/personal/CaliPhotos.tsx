@@ -5,7 +5,9 @@ import { Camera, Trash2 } from "lucide-react";
 
 // Real photos never leave this device: they are resized in the browser and kept in localStorage,
 // never uploaded and never part of the site's files (the repo and /public are public).
-const STORAGE_KEY = "raw-personal-cali-photos-v1";
+const BASE_KEY = "raw-personal-cali-photos-v1";
+// André keeps the original key; everyone else gets their own, so a shared phone never mixes photos.
+const keyFor = (scope?: string) => (scope ? `${BASE_KEY}:${scope}` : BASE_KEY);
 const MAX_SIDE = 900;
 const JPEG_QUALITY = 0.82;
 
@@ -13,9 +15,9 @@ type SlotId = "before" | "after" | "family";
 type Photo = { date: string; src: string };
 type Photos = Partial<Record<SlotId, Photo>>;
 
-function readPhotos(): Photos {
+function readPhotos(key: string): Photos {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(key);
     return raw ? (JSON.parse(raw) as Photos) : {};
   } catch {
     return {};
@@ -45,15 +47,18 @@ function shrink(file: File): Promise<string> {
   });
 }
 
-export function CaliPhotos({ today, avatarSrc }: { today: string; avatarSrc: string }) {
+type Props = { today: string; avatarSrc?: string; scope?: string };
+
+export function CaliPhotos({ today, avatarSrc, scope }: Props) {
+  const key = keyFor(scope);
   const [photos, setPhotos] = useState<Photos>({});
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => setPhotos(readPhotos()), []);
+  useEffect(() => setPhotos(readPhotos(key)), [key]);
 
   function save(next: Photos) {
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      window.localStorage.setItem(key, JSON.stringify(next));
       setPhotos(next);
       setError(null);
     } catch {
@@ -84,18 +89,20 @@ export function CaliPhotos({ today, avatarSrc }: { today: string; avatarSrc: str
   return (
     <section>
       <h2 className="pz-poster pz-h2">
-        Antes · Meta · Depois <small>as fotos ficam só neste aparelho</small>
+        {avatarSrc ? "Antes · Meta · Depois" : "Antes · Depois"} <small>as fotos ficam só neste aparelho</small>
       </h2>
-      <div className="cz-photos">
+      <div className={avatarSrc ? "cz-photos" : "cz-photos two"}>
         <Slot label="Antes" hint="Tire no dia 1, mesma luz e pose" photo={photos.before} onPick={(f) => pick("before", f)} onRemove={() => remove("before")} />
-        <figure className="cz-photo cz-photo-goal">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={avatarSrc} alt="Avatar: a versão dia 28" />
-          <figcaption>
-            <strong>Meta</strong>
-            <span>Seu avatar, versão dia 28</span>
-          </figcaption>
-        </figure>
+        {avatarSrc && (
+          <figure className="cz-photo cz-photo-goal">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={avatarSrc} alt="Avatar: a versão dia 28" />
+            <figcaption>
+              <strong>Meta</strong>
+              <span>Seu avatar, versão dia 28</span>
+            </figcaption>
+          </figure>
+        )}
         <Slot label="Depois" hint="Tire no dia 28, mesma pose do antes" photo={photos.after} onPick={(f) => pick("after", f)} onRemove={() => remove("after")} />
       </div>
       <div className="cz-family">

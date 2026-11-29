@@ -2,8 +2,7 @@
 
 import { useState } from "react";
 import { Check, Flame, Lock, Phone, Play, Skull } from "lucide-react";
-import type { TabProps } from "./MissionsTab";
-import { dateKey, lastDays } from "./game";
+import { dateKey, lastDays, type GameState } from "./game";
 import {
   DAYS_PER_WEEK,
   MOVES,
@@ -27,24 +26,57 @@ import { CaliMusic } from "./CaliMusic";
 import { useSoundtrack } from "./music";
 
 const STREAK_WINDOW = 120;
-const BOSS_LINES_TODO = [
-  "Amor, são 15 minutos. Hoje. Sem enrolar.",
-  "Missão do dia na mesa. Tô de olho, hein.",
-  "Quem pula o treino lava a louça. Bora.",
-  "Você prometeu 28 dias. Hoje é mais um. Vai lá.",
-  "Coloca o tênis. Depois a gente conversa.",
-];
-const BOSS_LINES_DONE = ["Mandou bem. Amanhã tem mais.", "Missão cumprida. Tô orgulhosa de você.", "Viu? Quinze minutos e pronto. Descansa."];
-const BOSS_LINE_MISSED = "Sumiu ontem, hein? Hoje você volta.";
+type Boss = { name: string; role: string; face: string; todo: string[]; done: string[]; missed: string };
+
+// André's boss is Diana. Anyone else he invites gets André calling them instead.
+const BOSSES: Record<"owner" | "guest", Boss> = {
+  owner: {
+    name: "Diana",
+    role: "A Chefe",
+    face: "/personal/cali/diana.webp",
+    todo: [
+      "Amor, são 15 minutos. Hoje. Sem enrolar.",
+      "Missão do dia na mesa. Tô de olho, hein.",
+      "Quem pula o treino lava a louça. Bora.",
+      "Você prometeu 28 dias. Hoje é mais um. Vai lá.",
+      "Coloca o tênis. Depois a gente conversa.",
+    ],
+    done: ["Mandou bem. Amanhã tem mais.", "Missão cumprida. Tô orgulhosa de você.", "Viu? Quinze minutos e pronto. Descansa."],
+    missed: "Sumiu ontem, hein? Hoje você volta.",
+  },
+  guest: {
+    name: "André",
+    role: "O Parceiro",
+    face: "/personal/portrait.webp",
+    todo: [
+      "São 15 minutos. Eu também tô fazendo. Bora junto.",
+      "Missão do dia liberada. Quem terminar primeiro escolhe o jantar.",
+      "28 dias, um de cada vez. Hoje é o seu.",
+      "Coloca uma música e vamos. Quinze minutinhos.",
+    ],
+    done: ["Mandou muito bem. Amanhã de novo.", "Missão cumprida. Orgulho de você.", "Quinze minutos e pronto. Descansa."],
+    missed: "Ontem passou batido. Hoje a gente volta.",
+  },
+};
+
+type Props = {
+  state: GameState;
+  update: (change: (prev: GameState) => GameState) => void;
+  celebrate: (title: string, detail: string) => void;
+  /** Whose phone this is: photos and music are stored per person; only André has the avatar goal. */
+  viewer: { id: string; owner: boolean };
+};
 
 function pick(lines: string[], seed: string): string {
   const n = [...seed].reduce((sum, ch) => sum + ch.charCodeAt(0), 0);
   return lines[n % lines.length];
 }
 
-export function CalisthenicsTab({ state, update, celebrate }: TabProps) {
+export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
+  const scope = viewer.owner ? undefined : viewer.id;
+  const boss = viewer.owner ? BOSSES.owner : BOSSES.guest;
   const [playing, setPlaying] = useState<Week | null>(null);
-  const { track, save: saveTrack } = useSoundtrack();
+  const { track, save: saveTrack } = useSoundtrack(scope);
   const today = dateKey();
   const yesterday = lastDays(2)[0];
   const doneToday = Boolean(state.cali[today]);
@@ -54,7 +86,7 @@ export function CalisthenicsTab({ state, update, celebrate }: TabProps) {
   const streak = caliStreak(state, lastDays(STREAK_WINDOW));
   const totalSessions = Object.keys(state.cali).length;
   const missedYesterday = totalSessions > 0 && !doneToday && !state.cali[yesterday];
-  const bossLine = doneToday ? pick(BOSS_LINES_DONE, today) : missedYesterday ? BOSS_LINE_MISSED : pick(BOSS_LINES_TODO, today);
+  const bossLine = doneToday ? pick(boss.done, today) : missedYesterday ? boss.missed : pick(boss.todo, today);
   const session = buildSession(week);
 
   function finish(w: Week) {
@@ -98,12 +130,12 @@ export function CalisthenicsTab({ state, update, celebrate }: TabProps) {
         </div>
       </section>
 
-      <section className="cz-call" aria-label="Ligação da Chefe">
+      <section className="cz-call" aria-label={`Ligação: ${boss.name}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/personal/cali/diana.webp" alt="Diana, a Chefe" className="cz-call-face" />
+        <img src={boss.face} alt={`${boss.name}, ${boss.role}`} className="cz-call-face" />
         <div className="cz-call-body">
           <p className="cz-call-who">
-            <Phone size={13} aria-hidden="true" /> Diana · A Chefe
+            <Phone size={13} aria-hidden="true" /> {boss.name} · {boss.role}
           </p>
           <p className="cz-call-line">“{bossLine}”</p>
           <p className="cz-call-mission">
@@ -172,7 +204,7 @@ export function CalisthenicsTab({ state, update, celebrate }: TabProps) {
         <p className="cz-safety-line">Respire sempre, nunca prenda o ar. Tontura, dor no peito ou falta de ar: pare na hora.</p>
       </section>
 
-      <CaliPhotos today={today} avatarSrc="/personal/cali/avatar.webp" />
+      <CaliPhotos today={today} avatarSrc={viewer.owner ? "/personal/cali/avatar.webp" : undefined} scope={scope} />
 
       {playing && (
         <WorkoutPlayer

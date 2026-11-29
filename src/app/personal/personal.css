@@ -36,7 +36,7 @@
 }
 .pz-fine { font-size: 12.5px; color: var(--pz-muted); }
 .pz-err { font-size: 12.5px; color: var(--pz-red); margin-top: 6px; }
-.pz-stack { display: grid; gap: 40px; }
+.pz-stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
 .pz-h2 { font-size: 26px; margin: 0 0 14px; display: flex; align-items: baseline; gap: 10px; }
 .pz-h2 small { font-family: var(--font-body), sans-serif; font-size: 13px; color: var(--pz-muted); letter-spacing: 0; }
 

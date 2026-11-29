@@ -1,10 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { cookies } from "next/headers";
 import { Anton } from "next/font/google";
-import { SESSION_COOKIE, isConfigured, isValidSession, loadHealthData } from "@/lib/personal/server";
+import { SESSION_COOKIE, isConfigured, loadHealthData, readInvite, readSession } from "@/lib/personal/server";
+import { findAccount } from "@/lib/personal/accounts";
+import { storeReady } from "@/lib/personal/store";
 import { loadStravaFeed } from "@/lib/personal/strava";
 import { Gate } from "@/components/personal/Gate";
 import { Dashboard } from "@/components/personal/Dashboard";
+import { GuestDashboard } from "@/components/personal/GuestDashboard";
 import "./personal.css";
 import "./cali.css";
 
@@ -27,18 +30,35 @@ export const viewport: Viewport = {
 
 export const dynamic = "force-dynamic"; // never prerender or cache: output depends on the session cookie
 
-// The dossier is decrypted on the server ONLY after the session cookie verifies,
-// and reaches the browser as props of this request — never as a static asset.
-export default async function PersonalPage() {
+// The dossier is decrypted on the server ONLY for André's verified session, and reaches the
+// browser as props of this request — never as a static asset. Invited people get only the
+// calisthenics area with their own progress.
+type PageProps = { searchParams: Promise<{ [key: string]: string | string[] | undefined }> };
+
+async function guestName(id: string): Promise<string> {
+  try {
+    return (await findAccount(id))?.name ?? id;
+  } catch (err) {
+    console.error("[personal] account read failed", err);
+    return id;
+  }
+}
+
+export default async function PersonalPage({ searchParams }: PageProps) {
   const store = await cookies();
-  const unlocked = isValidSession(store.get(SESSION_COOKIE)?.value);
+  const viewer = readSession(store.get(SESSION_COOKIE)?.value);
+  const wrap = (node: React.ReactNode) => <div className={`${poster.variable} personal`}>{node}</div>;
 
-  const data = unlocked ? loadHealthData() : null;
-  const strava = data ? await loadStravaFeed(data.game.activities) : null;
+  if (viewer?.owner) {
+    const data = loadHealthData();
+    const strava = await loadStravaFeed(data.game.activities);
+    return wrap(<Dashboard data={data} strava={strava} viewer={viewer} canInvite={storeReady()} />);
+  }
+  if (viewer) return wrap(<GuestDashboard viewer={{ id: viewer.id, name: await guestName(viewer.id) }} />);
 
-  return (
-    <div className={`${poster.variable} personal`}>
-      {data && strava ? <Dashboard data={data} strava={strava} /> : <Gate configured={isConfigured()} />}
-    </div>
-  );
+  const raw = (await searchParams).convite;
+  const token = typeof raw === "string" ? raw : undefined;
+  const inviteId = token ? readInvite(token) : null;
+  const invite = token && inviteId ? { token, id: inviteId } : null;
+  return wrap(<Gate configured={isConfigured()} invite={invite} inviteBroken={Boolean(token) && !invite} />);
 }

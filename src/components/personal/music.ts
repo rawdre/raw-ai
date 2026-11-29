@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 
 // Workout soundtrack: a YouTube / YouTube Music playlist (or single track) the user pastes once.
 // We never trust the pasted text: we pull out the id and rebuild every URL ourselves.
-const STORAGE_KEY = "raw-personal-cali-music-v1";
+const BASE_KEY = "raw-personal-cali-music-v1";
+const keyFor = (scope?: string) => (scope ? `${BASE_KEY}:${scope}` : BASE_KEY);
 const ID_PATTERN = /^[A-Za-z0-9_-]{6,64}$/;
 const YT_HOSTS = ["youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"];
 
@@ -42,9 +43,9 @@ export function appUrl(t: Track): string {
 
 export const SEARCH_URL = "https://music.youtube.com/search?q=treino%20academia%20playlist";
 
-function read(): Track | null {
+function read(key: string): Track | null {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(key);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Track;
     return parsed && (parsed.kind === "list" || parsed.kind === "video") && ID_PATTERN.test(parsed.id) ? parsed : null;
@@ -54,14 +55,15 @@ function read(): Track | null {
 }
 
 /** The saved soundtrack, kept in this browser only. */
-export function useSoundtrack() {
+export function useSoundtrack(scope?: string) {
+  const key = keyFor(scope);
   const [track, setTrack] = useState<Track | null>(null);
-  useEffect(() => setTrack(read()), []);
+  useEffect(() => setTrack(read(key)), [key]);
 
   function save(next: Track | null): boolean {
     try {
-      if (next) window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-      else window.localStorage.removeItem(STORAGE_KEY);
+      if (next) window.localStorage.setItem(key, JSON.stringify(next));
+      else window.localStorage.removeItem(key);
       setTrack(next);
       return true;
     } catch {
