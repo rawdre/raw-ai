@@ -66,3 +66,19 @@
 .personal .cz-done-card { max-height: 100%; overflow-y: auto; }
 .personal .cz-done-card .gz-board { text-align: left; margin: 6px 0 4px; }
 
+
+/* Strava / apps link */
+.personal .gz-connect { background: var(--pz-panel); border: 1px solid var(--pz-line); border-radius: 16px; padding: 16px; display: grid; gap: 12px; }
+.personal .gz-connect .pz-h2 { margin: 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.personal .gz-banner { margin: 0; padding: 10px 12px; border-radius: 10px; font-size: 14px; }
+.personal .gz-banner.ok { background: rgba(78, 240, 160, 0.1); border: 1px solid rgba(78, 240, 160, 0.45); }
+.personal .gz-banner.bad { background: rgba(255, 90, 95, 0.1); border: 1px solid rgba(255, 90, 95, 0.45); }
+.personal .gz-linked { display: grid; grid-template-columns: 24px 1fr auto; gap: 10px; align-items: center; }
+.personal .gz-linked > svg { color: var(--pz-green); }
+.personal .gz-linked > div { display: grid; gap: 2px; }
+.personal .gz-linked span { color: var(--pz-muted); font-size: 13px; }
+.personal .gz-strava-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; justify-self: start; }
+.personal .gz-guide summary { cursor: pointer; font-weight: 700; display: flex; align-items: center; gap: 6px; color: var(--pz-cyan); }
+.personal .gz-steps { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 10px; font-size: 14px; }
+.personal .gz-steps ul { margin: 6px 0 0; padding-left: 16px; display: grid; gap: 4px; color: var(--pz-muted); }
+.personal .gz-steps b { color: var(--pz-text); }

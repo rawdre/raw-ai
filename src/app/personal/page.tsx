@@ -5,6 +5,7 @@ import { SESSION_COOKIE, isConfigured, loadHealthData, readInvite, readSession }
 import { findAccount } from "@/lib/personal/accounts";
 import { storeReady } from "@/lib/personal/store";
 import { loadStravaFeed } from "@/lib/personal/strava";
+import { loadPlayerFeed, stravaStatus } from "@/lib/personal/stravaLinks";
 import { Gate } from "@/components/personal/Gate";
 import { Dashboard } from "@/components/personal/Dashboard";
 import { GuestDashboard } from "@/components/personal/GuestDashboard";
@@ -51,14 +52,20 @@ export default async function PersonalPage({ searchParams }: PageProps) {
   const viewer = readSession(store.get(SESSION_COOKIE)?.value);
   const wrap = (node: React.ReactNode) => <div className={`${poster.variable} personal`}>{node}</div>;
 
+  const params = await searchParams;
+  const linkResult = typeof params.strava === "string" ? params.strava : null;
+
   if (viewer?.owner) {
     const data = loadHealthData();
     const strava = await loadStravaFeed(data.game.activities);
     return wrap(<Dashboard data={data} strava={strava} viewer={viewer} canInvite={storeReady()} />);
   }
-  if (viewer) return wrap(<GuestDashboard viewer={{ id: viewer.id, name: await guestName(viewer.id) }} />);
+  if (viewer) {
+    const [name, strava, link] = await Promise.all([guestName(viewer.id), loadPlayerFeed(viewer.id), stravaStatus(viewer.id)]);
+    return wrap(<GuestDashboard viewer={{ id: viewer.id, name }} strava={strava} stravaLink={link} linkResult={linkResult} />);
+  }
 
-  const raw = (await searchParams).convite;
+  const raw = params.convite;
   const token = typeof raw === "string" ? raw : undefined;
   const inviteId = token ? readInvite(token) : null;
   const invite = token && inviteId ? { token, id: inviteId } : null;

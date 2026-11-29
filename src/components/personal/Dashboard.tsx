@@ -17,6 +17,7 @@ import { DossierTab } from "./DossierTab";
 import { DailyMissions } from "./DailyMissions";
 import { GoalsSetup } from "./GoalsSetup";
 import { Scoreboard } from "./Scoreboard";
+import { ConnectApps } from "./ConnectApps";
 
 const TABS = [
   { id: "missions", label: "Missões" },
@@ -171,6 +172,7 @@ export function Dashboard({ data, strava, viewer, canInvite }: Props) {
           <div className="pz-stack">
             <DailyMissions state={state} update={update} celebrate={celebrate} canLogMove={false} onOpenCali={() => openTab("cali")} onEditGoals={() => setEditingGoals(true)} />
             <Scoreboard state={state} compact />
+            <ConnectApps status={{ linked: strava.status !== "off", name: null, owner: true }} result={null} syncedCount={strava.activities.length} feedStatus={strava.status} />
             <MissionsTab data={data} state={state} update={update} celebrate={celebrate} stravaStatus={strava.status} syncedCount={strava.activities.length} />
           </div>
         )

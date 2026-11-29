@@ -14,7 +14,7 @@ export const MIN_PASSWORD = 6;
 export type Account = { id: string; name: string; salt: string; hash: string; createdAt: number };
 
 // Local dev writes to its own folder so tests never touch real accounts or progress.
-const ROOT = process.env.NODE_ENV === "production" ? "personal" : "personal-dev";
+export const ROOT = process.env.NODE_ENV === "production" ? "personal" : "personal-dev";
 const accountPath = (id: string) => `${ROOT}/accounts/${id}.json`;
 const statePath = (id: string) => `${ROOT}/state/${id}.json`;
 

@@ -109,6 +109,17 @@ export function readInvite(token: string | undefined, now = Date.now()): string 
   return verify("inv", token, now);
 }
 
+// The OAuth "state" for linking Strava: proves the callback belongs to the player who started it.
+const STRAVA_STATE_TTL_MS = 15 * 60 * 1000;
+
+export function createStravaState(user: string, now = Date.now()): string | null {
+  return issue("sv", user, STRAVA_STATE_TTL_MS, now);
+}
+
+export function readStravaState(token: string | undefined, now = Date.now()): string | null {
+  return verify("sv", token, now);
+}
+
 export function loadHealthData(): HealthData {
   const key = dataKey();
   if (!key) throw new Error("PERSONAL_DATA_KEY is not configured");

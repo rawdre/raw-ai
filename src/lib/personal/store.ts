@@ -2,7 +2,7 @@
 // Vercel Blob store (needs BLOB_READ_WRITE_TOKEN). Without the token everything still works,
 // but progress lives only on each phone and invites are disabled.
 import "server-only";
-import { get, list, put } from "@vercel/blob";
+import { del, get, list, put } from "@vercel/blob";
 
 const MAX_LISTED = 100; // a handful of family and friends, never more
 
@@ -19,6 +19,11 @@ export async function readJson<T>(pathname: string): Promise<T | null> {
   const text = await new Response(res.stream).text();
   if (text.length > MAX_JSON_BYTES) throw new Error(`stored blob too large: ${pathname}`);
   return JSON.parse(text) as T;
+}
+
+export async function deleteBlob(pathname: string): Promise<void> {
+  if (!storeReady()) return;
+  await del(pathname);
 }
 
 /** Pathnames stored under a prefix (empty when the store is not configured). */

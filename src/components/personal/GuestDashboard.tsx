@@ -3,7 +3,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { LogOut } from "lucide-react";
-import { levelInfo } from "./game";
+import { levelInfo, withSynced, type LogEntry } from "./game";
+import type { StravaFeed } from "@/lib/personal/types";
+import { ConnectApps } from "./ConnectApps";
 import { scoreOf } from "./score";
 import { useGameState } from "./useGameState";
 import { CalisthenicsTab } from "./CalisthenicsTab";
@@ -21,11 +23,22 @@ const TABS = [
 type TabId = (typeof TABS)[number]["id"];
 
 /** What an invited person sees: their own missions, the calisthenics challenge and the scoreboard. */
-export function GuestDashboard({ viewer }: { viewer: { id: string; name: string } }) {
+type Props = {
+  viewer: { id: string; name: string };
+  strava: StravaFeed;
+  stravaLink: { linked: boolean; name: string | null; owner: boolean };
+  linkResult: string | null;
+};
+
+export function GuestDashboard({ viewer, strava, stravaLink, linkResult }: Props) {
   const router = useRouter();
   const { state: saved, update, ready, saveFailed, sync } = useGameState(viewer.id, false);
   // The doctor-clearance lock is about André's health: it never applies to guests.
-  const state = useMemo(() => ({ ...saved, cleared: true }), [saved]);
+  // Their Strava walks and rides are layered on top for display and points; never saved.
+  const state = useMemo(() => {
+    const synced: LogEntry[] = strava.activities.map((a) => ({ ...a, source: "strava" }));
+    return withSynced({ ...saved, cleared: true }, synced);
+  }, [saved, strava]);
   const [toast, setToast] = useState<{ title: string; detail: string } | null>(null);
   const [tab, setTab] = useState<TabId>("today");
   const [editingGoals, setEditingGoals] = useState(false);
@@ -100,6 +113,7 @@ export function GuestDashboard({ viewer }: { viewer: { id: string; name: string 
           {tab === "today" && (
             <div className="pz-stack">
               <DailyMissions state={state} update={save} celebrate={celebrate} canLogMove scope={viewer.id} onOpenCali={() => setTab("cali")} onEditGoals={() => setEditingGoals(true)} />
+              <ConnectApps status={stravaLink} result={linkResult} syncedCount={strava.activities.length} feedStatus={strava.status} />
               <Scoreboard state={state} compact />
             </div>
           )}
