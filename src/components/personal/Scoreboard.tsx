@@ -1,9 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { Crown, Dumbbell, Flame, Footprints, RefreshCw, Utensils } from "lucide-react";
+import { Crown, Flame, RefreshCw, Utensils } from "lucide-react";
 import { dateKey, type GameState } from "./game";
 import { scoreOf, type Score } from "./score";
+import { SPORT_ICONS } from "./GoalsSetup";
 
 type Row = { id: string; name: string; me: boolean; score: Score };
 type Status = "loading" | "ok" | "error" | "off";
@@ -96,12 +97,15 @@ function Today({ score }: { score: Score }) {
   const mealsDone = m.meals.filter((x) => x.done).length;
   return (
     <p className="gz-ticks" aria-label="Missões de hoje">
-      <span className={m.cali ? "on" : ""}>
-        <Dumbbell size={12} aria-hidden="true" /> treino
-      </span>
-      <span className={m.move.done ? "on" : ""}>
-        <Footprints size={12} aria-hidden="true" /> {m.move.minutes}/{m.move.goal} min
-      </span>
+      {m.missions.map((s) => {
+        const Icon = SPORT_ICONS[s.mission.kind];
+        const text = s.mission.kind === "cali" ? "treino" : `${s.progress}/${s.mission.target} ${s.mission.unit}`;
+        return (
+          <span key={s.mission.kind} className={s.done ? "on" : ""}>
+            <Icon size={12} aria-hidden="true" /> {text}
+          </span>
+        );
+      })}
       {m.meals.length > 0 && (
         <span className={mealsDone === m.meals.length ? "on" : ""}>
           <Utensils size={12} aria-hidden="true" /> {mealsDone}/{m.meals.length}

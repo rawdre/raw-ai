@@ -170,7 +170,7 @@ export function Dashboard({ data, strava, viewer, canInvite }: Props) {
       ) : (
         tab === "missions" && (
           <div className="pz-stack">
-            <DailyMissions state={state} update={update} celebrate={celebrate} canLogMove={false} onOpenCali={() => openTab("cali")} onEditGoals={() => setEditingGoals(true)} />
+            <DailyMissions state={state} update={update} celebrate={celebrate} onOpenCali={() => openTab("cali")} onEditGoals={() => setEditingGoals(true)} />
             <Scoreboard state={state} compact />
             <ConnectApps status={{ linked: strava.status !== "off", name: null, owner: true }} result={null} syncedCount={strava.activities.length} feedStatus={strava.status} />
             <MissionsTab data={data} state={state} update={update} celebrate={celebrate} stravaStatus={strava.status} syncedCount={strava.activities.length} />

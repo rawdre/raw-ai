@@ -21,6 +21,11 @@ const SPORT_TO_ACTIVITY: Record<string, string> = {
   Walk: "walk",
   Hike: "walk",
   Run: "walk",
+  TrailRun: "walk",
+  WeightTraining: "gym",
+  Crossfit: "gym",
+  Workout: "gym",
+  HighIntensityIntervalTraining: "gym",
   Ride: "bike",
   VirtualRide: "bike",
   EBikeRide: "bike",
@@ -30,7 +35,7 @@ const SPORT_TO_ACTIVITY: Record<string, string> = {
 };
 const FALLBACK_ACTIVITY = "walk";
 /** Guests have no dossier: these are the movement ids their missions understand. */
-export const GUEST_ACTIVITY_IDS = ["walk", "bike", "mtb"];
+export const GUEST_ACTIVITY_IDS = ["walk", "bike", "mtb", "gym", "fight"];
 
 type App = { clientId: string; clientSecret: string };
 type AccessToken = { value: string; expiresAt: number };
@@ -186,6 +191,7 @@ export async function loadFeedFor(refreshToken: string | null, knownIds: string[
 
 /** André's feed (his link lives in the env, set up once with scripts/strava-connect.mjs). */
 export async function loadStravaFeed(activities: Activity[]): Promise<StravaFeed> {
-  const { status, activities: rows } = await loadFeedFor(ownerRefreshToken(), activities.map((a) => a.id));
+  // Gym/fight are game sports, not dossier activities: keep them instead of folding them into walks.
+  const { status, activities: rows } = await loadFeedFor(ownerRefreshToken(), [...activities.map((a) => a.id), "gym", "fight"]);
   return { status, activities: rows };
 }

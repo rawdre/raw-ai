@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Camera, Check, Dumbbell, Footprints, Sparkles, Utensils } from "lucide-react";
+import { Camera, Check, Plus, Sparkles, Utensils } from "lucide-react";
 import { dateKey, parseNumber, type GameState, type LogEntry } from "./game";
-import { MEALS, POINTS, dayMissions, dayPoints, type MealId } from "./score";
+import { MEALS, POINTS, SPORTS, SPORT_IDS, dayMissions, dayPoints, missionLabel, type MealId, type MissionStatus, type SportId } from "./score";
+import { SPORT_ICONS } from "./GoalsSetup";
 
 // Meal photos stay on this phone (resized, today's only). The account just records that the
 // photo was taken, which is what earns the points.
@@ -11,6 +12,7 @@ const PHOTO_KEY = "raw-personal-meal-photos-v1";
 const MAX_SIDE = 480;
 const JPEG_QUALITY = 0.75;
 const MAX_MINUTES = 600;
+const MAX_KM = 300;
 
 type TodayPhotos = { day: string; src: Partial<Record<MealId, string>> };
 
@@ -51,26 +53,25 @@ type Props = {
   state: GameState;
   update: (change: (prev: GameState) => GameState) => void;
   celebrate: (title: string, detail: string) => void;
-  /** Guests log walks here; André logs them in the Missões cards and Strava. */
-  canLogMove: boolean;
   /** Per-person storage scope for photos on a shared phone (undefined = André). */
   scope?: string;
   onOpenCali: () => void;
   onEditGoals: () => void;
 };
 
-export function DailyMissions({ state, update, celebrate, canLogMove, scope, onOpenCali, onEditGoals }: Props) {
+export function DailyMissions({ state, update, celebrate, scope, onOpenCali, onEditGoals }: Props) {
   const today = dateKey();
-  const missions = dayMissions(state, today);
+  const day = dayMissions(state, today);
   const points = dayPoints(state, today);
   const key = `${PHOTO_KEY}:${scope ?? "andre"}`;
   const [photos, setPhotos] = useState<TodayPhotos>({ day: today, src: {} });
   const [error, setError] = useState<string | null>(null);
+  const [extraOpen, setExtraOpen] = useState(false);
 
   useEffect(() => setPhotos(readPhotos(key, today)), [key, today]);
 
-  function finishCheck(next: GameState) {
-    if (!dayMissions(state, today).allDone && dayMissions(next, today).allDone) {
+  function finishCheck(change: (prev: GameState) => GameState) {
+    if (!day.allDone && dayMissions(change(state), today).allDone) {
       celebrate("Dia completo", `Todas as missões de hoje · +${POINTS.combo} bônus`);
     }
   }
@@ -93,22 +94,25 @@ export function DailyMissions({ state, update, celebrate, canLogMove, scope, onO
       update(change);
       if (!had) {
         celebrate("Refeição registrada", `${MEALS.find((m) => m.id === id)?.label} · +${POINTS.meal}`);
-        finishCheck(change(state));
+        finishCheck(change);
       }
     } catch {
       setError("Não consegui ler essa foto. Tente outra.");
     }
   }
 
-  function addMove(minutes: number, km: number | null) {
-    const entry: LogEntry = { id: `${Date.now()}`, date: today, activity: "walk", minutes, km };
+  function addSport(sport: SportId, minutes: number, km: number | null) {
+    const entry: LogEntry = { id: `${Date.now()}`, date: today, activity: sport, minutes, km };
     const change = (prev: GameState): GameState => ({ ...prev, log: [...prev.log, entry] });
     update(change);
-    celebrate("Caminhada registrada", `${minutes} min · +${Math.min(POINTS.moveDayCap, minutes * POINTS.movePerMin)}`);
-    finishCheck(change(state));
+    celebrate(`${SPORTS[sport].label} registrada`, `${minutes} min${km ? ` · ${km} km` : ""} · +${minutes * POINTS.movePerMin}`);
+    finishCheck(change);
+    setExtraOpen(false);
   }
 
-  const left = [!missions.cali, !missions.move.done, ...missions.meals.map((m) => !m.done)].filter(Boolean).length;
+  const chosen = new Set(day.missions.map((m) => m.mission.kind));
+  const extras = SPORT_IDS.filter((s) => !chosen.has(s));
+  const left = [...day.missions.filter((m) => !m.done), ...day.meals.filter((m) => !m.done)].length;
 
   return (
     <section className="gz-today" aria-labelledby="gz-today-title">
@@ -116,7 +120,7 @@ export function DailyMissions({ state, update, celebrate, canLogMove, scope, onO
         <div>
           <p className="pz-kicker">Missões de hoje</p>
           <h2 id="gz-today-title" className="pz-poster pz-h2">
-            {missions.allDone ? "Dia completo" : `${left} ${left === 1 ? "missão" : "missões"} na rua`}
+            {day.allDone ? "Dia completo" : `${left} ${left === 1 ? "missão" : "missões"} na rua`}
           </h2>
         </div>
         <p className="gz-today-points">
@@ -126,45 +130,31 @@ export function DailyMissions({ state, update, celebrate, canLogMove, scope, onO
       </header>
 
       <ul className="gz-missions">
-        <li className={missions.cali ? "gz-mission done" : "gz-mission"}>
-          <Dumbbell size={20} aria-hidden="true" />
-          <div>
-            <strong>Treino de 15 minutos</strong>
-            <span>+{POINTS.cali} pontos</span>
-          </div>
-          {missions.cali ? (
-            <Check size={18} aria-label="Feito" />
+        {day.missions.map((m) =>
+          m.mission.kind === "cali" ? (
+            <CaliRow key="cali" done={m.done} onOpen={onOpenCali} />
           ) : (
-            <button type="button" className="pz-btn pz-btn-hot" onClick={onOpenCali}>
-              Treinar
-            </button>
-          )}
-        </li>
-
-        <li className={missions.move.done ? "gz-mission done" : "gz-mission"}>
-          <Footprints size={20} aria-hidden="true" />
-          <div>
-            <strong>
-              Caminhada · {missions.move.minutes}/{missions.move.goal} min
-            </strong>
-            <span>+{POINTS.movePerMin} ponto por minuto</span>
-            <div className="pz-bar gz-bar" role="progressbar" aria-valuemin={0} aria-valuemax={missions.move.goal} aria-valuenow={Math.min(missions.move.minutes, missions.move.goal)} aria-label="Minutos de caminhada hoje">
-              <div className="pz-bar-fill pz-bar-cyan" style={{ width: `${Math.min(100, (missions.move.minutes / missions.move.goal) * 100)}%` }} />
-            </div>
-            {canLogMove && <MoveForm onLog={addMove} />}
-          </div>
-          {missions.move.done && <Check size={18} aria-label="Feito" />}
-        </li>
-
-        {missions.meals.map((m) => (
+            <SportRow key={m.mission.kind} status={m} onLog={(min, km) => addSport(m.mission.kind as SportId, min, km)} />
+          ),
+        )}
+        {day.meals.map((m) => (
           <MealSlot key={m.id} id={m.id} done={m.done} src={photos.src[m.id]} onPick={(f) => addMeal(m.id, f)} />
         ))}
       </ul>
 
+      {extras.length > 0 &&
+        (extraOpen ? (
+          <ExtraForm sports={extras} onLog={addSport} onCancel={() => setExtraOpen(false)} />
+        ) : (
+          <button type="button" className="pz-link gz-extra-btn" onClick={() => setExtraOpen(true)}>
+            <Plus size={14} aria-hidden="true" /> Fez outra coisa hoje? Registrar ({extras.map((s) => SPORTS[s].label.toLowerCase()).join(", ")}) · também dá pontos
+          </button>
+        ))}
+
       <p className="gz-today-foot">
-        <Sparkles size={13} aria-hidden="true" /> Tudo feito no dia: +{POINTS.combo} de bônus.{" "}
+        <Sparkles size={13} aria-hidden="true" /> Tudo o que você registra dá pontos ({POINTS.movePerMin} por minuto). Missões completas: +{POINTS.combo} de bônus.{" "}
         <button type="button" className="pz-link" onClick={onEditGoals}>
-          Mudar minhas metas
+          Mudar minhas missões
         </button>
       </p>
       {error && (
@@ -173,6 +163,119 @@ export function DailyMissions({ state, update, celebrate, canLogMove, scope, onO
         </p>
       )}
     </section>
+  );
+}
+
+function CaliRow({ done, onOpen }: { done: boolean; onOpen: () => void }) {
+  const Icon = SPORT_ICONS.cali;
+  return (
+    <li className={done ? "gz-mission done" : "gz-mission"}>
+      <Icon size={20} aria-hidden="true" />
+      <div>
+        <strong>Treino de 15 minutos</strong>
+        <span>+{POINTS.cali} pontos · libera o próximo capítulo</span>
+      </div>
+      {done ? (
+        <Check size={18} aria-label="Feito" />
+      ) : (
+        <button type="button" className="pz-btn pz-btn-hot" onClick={onOpen}>
+          Treinar
+        </button>
+      )}
+    </li>
+  );
+}
+
+function SportRow({ status, onLog }: { status: MissionStatus; onLog: (minutes: number, km: number | null) => void }) {
+  const { mission, done, progress } = status;
+  const sport = mission.kind as SportId;
+  const Icon = SPORT_ICONS[sport];
+  const [open, setOpen] = useState(false);
+  return (
+    <li className={done ? "gz-mission done" : "gz-mission"}>
+      <Icon size={20} aria-hidden="true" />
+      <div>
+        <strong>
+          {missionLabel(mission)} · {progress}/{mission.target} {mission.unit}
+        </strong>
+        <span>{SPORTS[sport].hint} Strava entra sozinho.</span>
+        <div className="pz-bar gz-bar" role="progressbar" aria-valuemin={0} aria-valuemax={mission.target} aria-valuenow={Math.min(progress, mission.target)} aria-label={`Progresso: ${SPORTS[sport].label}`}>
+          <div className="pz-bar-fill pz-bar-cyan" style={{ width: `${Math.min(100, (progress / mission.target) * 100)}%` }} />
+        </div>
+        {open && (
+          <LogForm
+            needsKm={mission.unit === "km"}
+            label={SPORTS[sport].label}
+            onLog={(min, km) => {
+              onLog(min, km);
+              setOpen(false);
+            }}
+          />
+        )}
+      </div>
+      {done ? (
+        <Check size={18} aria-label="Feito" />
+      ) : (
+        !open && (
+          <button type="button" className="pz-btn" onClick={() => setOpen(true)} aria-label={`Registrar ${SPORTS[sport].label}`}>
+            <Plus size={16} aria-hidden="true" />
+          </button>
+        )
+      )}
+    </li>
+  );
+}
+
+function ExtraForm({ sports, onLog, onCancel }: { sports: SportId[]; onLog: (sport: SportId, minutes: number, km: number | null) => void; onCancel: () => void }) {
+  const [sport, setSport] = useState<SportId>(sports[0]);
+  return (
+    <div className="gz-extra">
+      <div className="gz-chips" role="group" aria-label="Qual atividade">
+        {sports.map((s) => (
+          <button key={s} type="button" className={sport === s ? "gz-chip on" : "gz-chip"} aria-pressed={sport === s} onClick={() => setSport(s)}>
+            {SPORTS[s].label}
+          </button>
+        ))}
+      </div>
+      <LogForm needsKm={false} label={SPORTS[sport].label} onLog={(min, km) => onLog(sport, min, km)} />
+      <button type="button" className="pz-link" onClick={onCancel}>
+        Cancelar
+      </button>
+    </div>
+  );
+}
+
+function LogForm({ needsKm, label, onLog }: { needsKm: boolean; label: string; onLog: (minutes: number, km: number | null) => void }) {
+  const [minutes, setMinutes] = useState("");
+  const [km, setKm] = useState("");
+  const [error, setError] = useState<string | null>(null);
+
+  function submit(e: React.FormEvent) {
+    e.preventDefault();
+    const mins = parseNumber(minutes);
+    if (mins === null || mins > MAX_MINUTES) return setError(`Minutos entre 1 e ${MAX_MINUTES}.`);
+    const distance = km.trim() ? parseNumber(km) : null;
+    if (km.trim() && (distance === null || distance > MAX_KM)) return setError("Km inválido.");
+    if (needsKm && distance === null) return setError("Sua meta é em km: informe a distância.");
+    onLog(Math.round(mins), distance === null ? null : Math.round(distance * 10) / 10);
+    setMinutes("");
+    setKm("");
+    setError(null);
+  }
+
+  return (
+    <form onSubmit={submit} className="pz-act-form gz-move-form">
+      <input className="pz-input" inputMode="numeric" placeholder="min" aria-label={`Minutos de ${label}`} value={minutes} onChange={(e) => setMinutes(e.target.value)} />
+      <input className="pz-input" inputMode="decimal" placeholder={needsKm ? "km" : "km (opc.)"} aria-label={`Quilômetros de ${label}`} value={km} onChange={(e) => setKm(e.target.value)} />
+      <button type="submit" className="pz-btn pz-btn-hot">
+        Registrar
+      </button>
+      {error && (
+        <p className="pz-err" role="alert">
+          {error}
+        </p>
+      )}
+    </form>
   );
 }
 
@@ -210,38 +313,5 @@ function MealSlot({ id, done, src, onPick }: { id: MealId; done: boolean; src?: 
         }}
       />
     </li>
-  );
-}
-
-function MoveForm({ onLog }: { onLog: (minutes: number, km: number | null) => void }) {
-  const [minutes, setMinutes] = useState("");
-  const [km, setKm] = useState("");
-  const [error, setError] = useState<string | null>(null);
-
-  function submit(e: React.FormEvent) {
-    e.preventDefault();
-    const mins = parseNumber(minutes);
-    if (mins === null || mins > MAX_MINUTES) return setError(`Minutos entre 1 e ${MAX_MINUTES}.`);
-    const distance = km.trim() ? parseNumber(km) : null;
-    if (km.trim() && distance === null) return setError("Km inválido.");
-    onLog(Math.round(mins), distance);
-    setMinutes("");
-    setKm("");
-    setError(null);
-  }
-
-  return (
-    <form onSubmit={submit} className="pz-act-form gz-move-form">
-      <input className="pz-input" inputMode="numeric" placeholder="min" aria-label="Minutos de caminhada" value={minutes} onChange={(e) => setMinutes(e.target.value)} />
-      <input className="pz-input" inputMode="decimal" placeholder="km (opc.)" aria-label="Quilômetros" value={km} onChange={(e) => setKm(e.target.value)} />
-      <button type="submit" className="pz-btn pz-btn-hot">
-        Registrar
-      </button>
-      {error && (
-        <p className="pz-err" role="alert">
-          {error}
-        </p>
-      )}
-    </form>
   );
 }

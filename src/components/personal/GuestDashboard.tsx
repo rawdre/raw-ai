@@ -112,7 +112,7 @@ export function GuestDashboard({ viewer, strava, stravaLink, linkResult }: Props
 
           {tab === "today" && (
             <div className="pz-stack">
-              <DailyMissions state={state} update={save} celebrate={celebrate} canLogMove scope={viewer.id} onOpenCali={() => setTab("cali")} onEditGoals={() => setEditingGoals(true)} />
+              <DailyMissions state={state} update={save} celebrate={celebrate} scope={viewer.id} onOpenCali={() => setTab("cali")} onEditGoals={() => setEditingGoals(true)} />
               <ConnectApps status={stravaLink} result={linkResult} syncedCount={strava.activities.length} feedStatus={strava.status} />
               <Scoreboard state={state} compact />
             </div>

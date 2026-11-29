@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Check, Lock, RefreshCw, Trash2 } from "lucide-react";
 import type { Activity, HealthData, StravaFeed } from "@/lib/personal/types";
 import { dateKey, lastDays, parseNumber, weekMinutes, type GameState, type LogEntry } from "./game";
+import { SPORTS, type SportId } from "./score";
 
 export type TabProps = {
   data: HealthData;
@@ -48,7 +49,7 @@ export function MissionsTab({ data, state, update, celebrate, stravaStatus, sync
   }
 
   const removeLog = (id: string) => update((prev) => ({ ...prev, log: prev.log.filter((e) => e.id !== id) }));
-  const activityName = (id: string) => game.activities.find((a) => a.id === id)?.name ?? id;
+  const activityName = (id: string) => game.activities.find((a) => a.id === id)?.name ?? (id in SPORTS ? SPORTS[id as SportId].label : id);
   const recent = state.log.slice(-RECENT_LOG_COUNT).reverse();
 
   return (

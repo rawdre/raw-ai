@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { EMPTY_STATE, type GameState } from "./game";
-import { POINTS, dayMissions, dayPoints, parseMeals, parseProfile, scoreOf, weekDays } from "./score";
+import { EMPTY_STATE, type GameState, type LogEntry } from "./game";
+import { POINTS, dayMissions, dayPoints, parseMeals, parseProfile, scoreOf, sportTotals, weekDays, type Profile } from "./score";
 import { mergeSaved, parseState } from "./sync";
 
 const DAY = "2026-11-25"; // a Wednesday
@@ -9,6 +9,17 @@ const NOW = new Date(2026, 10, 25, 15, 0, 0); // local time, same day
 function stateWith(patch: Partial<GameState>): GameState {
   return { ...EMPTY_STATE, ...patch };
 }
+const log = (activity: string, minutes: number, km: number | null = null, date = DAY): LogEntry => ({ id: `${activity}-${minutes}-${km}`, date, activity, minutes, km });
+
+const CYCLIST: Profile = {
+  goal: "forca",
+  missions: [
+    { kind: "bike", unit: "km", target: 20 },
+    { kind: "gym", unit: "min", target: 45 },
+  ],
+  meals: "none",
+  at: 0,
+};
 
 describe("dayPoints", () => {
   it("is zero on an empty day", () => {
@@ -19,31 +30,38 @@ describe("dayPoints", () => {
     expect(dayPoints(stateWith({ cali: { [DAY]: 1 } }), DAY)).toBe(POINTS.cali);
   });
 
-  it("caps movement points per day", () => {
-    const log = [{ id: "a", date: DAY, activity: "walk", minutes: 300, km: null }];
-    expect(dayPoints(stateWith({ log }), DAY)).toBe(POINTS.moveDayCap);
+  it("scores everything logged, chosen mission or not", () => {
+    // Cyclist did a ride, the gym, a fight class AND the calistenia: all of it counts.
+    const state = stateWith({ profile: CYCLIST, cali: { [DAY]: 1 }, log: [log("bike", 60, 22), log("gym", 50), log("fight", 40)] });
+    expect(dayPoints(state, DAY)).toBe(POINTS.cali + 60 + 50 + 40 + POINTS.combo);
   });
 
-  it("adds the combo bonus when every mission of the day is done", () => {
-    const state = stateWith({
-      profile: { goal: "saude", walkMin: 20, meals: "lunch", at: 0 },
-      cali: { [DAY]: 1 },
-      log: [{ id: "a", date: DAY, activity: "walk", minutes: 20, km: null }],
-      meals: { [DAY]: ["almoco"] },
-    });
-    expect(dayMissions(state, DAY).allDone).toBe(true);
-    expect(dayPoints(state, DAY)).toBe(POINTS.cali + 20 + POINTS.meal + POINTS.combo);
+  it("caps movement points per day only against typos", () => {
+    expect(dayPoints(stateWith({ log: [log("walk", 3000)] }), DAY)).toBe(POINTS.moveDayCap);
   });
 
-  it("withholds the combo while a required meal photo is missing", () => {
-    const state = stateWith({
-      profile: { goal: "saude", walkMin: 20, meals: "all", at: 0 },
-      cali: { [DAY]: 1 },
-      log: [{ id: "a", date: DAY, activity: "walk", minutes: 25, km: null }],
-      meals: { [DAY]: ["almoco"] },
-    });
-    expect(dayMissions(state, DAY).allDone).toBe(false);
-    expect(dayPoints(state, DAY)).toBe(POINTS.cali + 25 + POINTS.meal);
+  it("counts André's road and MTB rides toward the bike mission", () => {
+    const state = stateWith({ profile: CYCLIST, log: [log("road", 40, 15), log("mtb", 30, 8)] });
+    expect(sportTotals(state.log, DAY, "bike")).toEqual({ minutes: 70, km: 23 });
+    expect(dayMissions(state, DAY).missions[0].done).toBe(true);
+  });
+});
+
+describe("dayMissions", () => {
+  it("measures km missions in km and minute missions in minutes", () => {
+    const state = stateWith({ profile: CYCLIST, log: [log("bike", 90, 18), log("gym", 45)] });
+    const [bike, gym] = dayMissions(state, DAY).missions;
+    expect(bike).toMatchObject({ progress: 18, done: false });
+    expect(gym).toMatchObject({ progress: 45, done: true });
+  });
+
+  it("gives the combo only when every chosen mission and meal photo is done", () => {
+    const profile: Profile = { goal: "saude", missions: [{ kind: "cali", unit: "min", target: 15 }, { kind: "walk", unit: "min", target: 20 }], meals: "lunch", at: 0 };
+    const missing = stateWith({ profile, cali: { [DAY]: 1 }, log: [log("walk", 20)] });
+    expect(dayMissions(missing, DAY).allDone).toBe(false);
+    const complete = { ...missing, meals: { [DAY]: ["almoco" as const] } };
+    expect(dayMissions(complete, DAY).allDone).toBe(true);
+    expect(dayPoints(complete, DAY)).toBe(POINTS.cali + 20 + POINTS.meal + POINTS.combo);
   });
 });
 
@@ -69,18 +87,26 @@ describe("scoreOf", () => {
 });
 
 describe("parsing untrusted progress", () => {
-  it("rejects bad profiles", () => {
-    expect(parseProfile({ goal: "peso", walkMin: 20, meals: "all" })).not.toBeNull();
-    expect(parseProfile({ goal: "hack", walkMin: 20, meals: "all" })).toBeNull();
-    expect(parseProfile({ goal: "peso", walkMin: 9999, meals: "all" })).toBeNull();
+  it("accepts chosen missions and rejects bad ones", () => {
+    expect(parseProfile(CYCLIST)).toEqual(CYCLIST);
+    expect(parseProfile({ ...CYCLIST, goal: "hack" })).toBeNull();
+    expect(parseProfile({ ...CYCLIST, missions: [{ kind: "gym", unit: "km", target: 5 }] })).toBeNull(); // gym has no km
+    expect(parseProfile({ ...CYCLIST, missions: [{ kind: "bike", unit: "km", target: 99999 }] })).toBeNull();
+  });
+
+  it("upgrades the first goals format (daily walk minutes)", () => {
+    expect(parseProfile({ goal: "peso", walkMin: 30, meals: "all", at: 1 })?.missions).toEqual([
+      { kind: "cali", unit: "min", target: 15 },
+      { kind: "walk", unit: "min", target: 30 },
+    ]);
   });
 
   it("keeps only known meals on valid dates", () => {
-    expect(parseMeals({ [DAY]: ["cafe", "pizza", "cafe"], "nope": ["almoco"] })).toEqual({ [DAY]: ["cafe"] });
+    expect(parseMeals({ [DAY]: ["cafe", "pizza", "cafe"], nope: ["almoco"] })).toEqual({ [DAY]: ["cafe"] });
   });
 
   it("round-trips meals and profile through parseState", () => {
-    const state = stateWith({ meals: { [DAY]: ["jantar"] }, profile: { goal: "forca", walkMin: 30, meals: "all", at: 1 } });
+    const state = stateWith({ meals: { [DAY]: ["jantar"] }, profile: CYCLIST });
     expect(parseState(JSON.parse(JSON.stringify(state)))).toEqual(state);
   });
 });
@@ -93,9 +119,8 @@ describe("mergeSaved", () => {
   });
 
   it("does not lose goals answered only on the older phone", () => {
-    const profile = { goal: "peso" as const, walkMin: 15, meals: "none" as const, at: 1 };
     const a = { updatedAt: 2, state: stateWith({}) };
-    const b = { updatedAt: 1, state: stateWith({ profile }) };
-    expect(mergeSaved(a, b).state.profile).toEqual(profile);
+    const b = { updatedAt: 1, state: stateWith({ profile: CYCLIST }) };
+    expect(mergeSaved(a, b).state.profile).toEqual(CYCLIST);
   });
 });
