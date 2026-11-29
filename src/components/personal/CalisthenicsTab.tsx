@@ -24,6 +24,7 @@ import { WorkoutPlayer } from "./WorkoutPlayer";
 import { CaliPhotos } from "./CaliPhotos";
 import { CaliMusic } from "./CaliMusic";
 import { useSoundtrack } from "./music";
+import { Scoreboard } from "./Scoreboard";
 
 const STREAK_WINDOW = 120;
 type Boss = { name: string; role: string; face: string; todo: string[]; done: string[]; missed: string };
@@ -214,6 +215,7 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
           music={track}
           onFinish={() => finish(playing)}
           onClose={() => setPlaying(null)}
+          after={<Scoreboard state={state} compact />}
         />
       )}
     </div>

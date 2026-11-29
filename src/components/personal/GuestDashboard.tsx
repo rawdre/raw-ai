@@ -4,20 +4,31 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { LogOut } from "lucide-react";
 import { levelInfo } from "./game";
-import { caliXp } from "./calisthenics";
+import { scoreOf } from "./score";
 import { useGameState } from "./useGameState";
 import { CalisthenicsTab } from "./CalisthenicsTab";
+import { DailyMissions } from "./DailyMissions";
+import { GoalsSetup } from "./GoalsSetup";
+import { Scoreboard } from "./Scoreboard";
 import { SyncBadge } from "./SyncBadge";
 
 const TOAST_MS = 2600;
+const TABS = [
+  { id: "today", label: "Hoje" },
+  { id: "cali", label: "Calistenia" },
+  { id: "board", label: "Placar" },
+] as const;
+type TabId = (typeof TABS)[number]["id"];
 
-/** What an invited person sees: only the calisthenics challenge, with their own progress. */
+/** What an invited person sees: their own missions, the calisthenics challenge and the scoreboard. */
 export function GuestDashboard({ viewer }: { viewer: { id: string; name: string } }) {
   const router = useRouter();
   const { state: saved, update, ready, saveFailed, sync } = useGameState(viewer.id, false);
   // The doctor-clearance lock is about André's health: it never applies to guests.
   const state = useMemo(() => ({ ...saved, cleared: true }), [saved]);
   const [toast, setToast] = useState<{ title: string; detail: string } | null>(null);
+  const [tab, setTab] = useState<TabId>("today");
+  const [editingGoals, setEditingGoals] = useState(false);
 
   useEffect(() => {
     if (!toast) return;
@@ -25,8 +36,10 @@ export function GuestDashboard({ viewer }: { viewer: { id: string; name: string 
     return () => window.clearTimeout(timer);
   }, [toast]);
 
-  const xp = caliXp(state);
-  const { level, into, span } = levelInfo(xp);
+  const score = scoreOf(state);
+  const { level, into, span } = levelInfo(score.total);
+  const celebrate = (title: string, detail: string) => setToast({ title, detail });
+  const save = (change: Parameters<typeof update>[0]) => update((prev) => change({ ...prev, cleared: true }));
 
   async function signOut() {
     try {
@@ -35,6 +48,8 @@ export function GuestDashboard({ viewer }: { viewer: { id: string; name: string 
       router.refresh();
     }
   }
+
+  const askGoals = ready && (!state.profile || editingGoals);
 
   return (
     <main className="pz-shell">
@@ -53,19 +68,49 @@ export function GuestDashboard({ viewer }: { viewer: { id: string; name: string 
 
       <div className="pz-guest-xp">
         <span className="pz-chip">Nível {level}</span>
-        <div className="pz-bar" role="progressbar" aria-valuemin={0} aria-valuemax={span} aria-valuenow={into} aria-label="XP do nível">
+        <div className="pz-bar" role="progressbar" aria-valuemin={0} aria-valuemax={span} aria-valuenow={into} aria-label="Pontos do nível">
           <div className="pz-bar-fill pz-bar-xp" style={{ width: `${(into / span) * 100}%` }} />
         </div>
-        <span className="pz-hud-xp">{ready ? `${xp} XP` : "Carregando…"}</span>
+        <span className="pz-hud-xp">{ready ? `${score.total} pontos` : "Carregando…"}</span>
       </div>
 
       {saveFailed && <p className="pz-warn-line">Não consegui salvar neste celular — confira se o navegador não está em modo anônimo.</p>}
 
-      <CalisthenicsTab state={state} update={(change) => update((prev) => change({ ...prev, cleared: true }))} celebrate={(title, detail) => setToast({ title, detail })} viewer={{ id: viewer.id, owner: false }} />
+      {askGoals ? (
+        <GoalsSetup
+          name={viewer.name}
+          current={state.profile}
+          onSave={(profile) => {
+            save((prev) => ({ ...prev, profile }));
+            setEditingGoals(false);
+            celebrate("Metas salvas", "Suas missões de hoje estão prontas");
+          }}
+          onCancel={state.profile ? () => setEditingGoals(false) : undefined}
+        />
+      ) : (
+        <>
+          <nav className="pz-tabs" aria-label="Seções">
+            {TABS.map((t) => (
+              <button key={t.id} type="button" onClick={() => setTab(t.id)} className={tab === t.id ? "pz-tab on" : "pz-tab"} aria-current={tab === t.id}>
+                {t.label}
+              </button>
+            ))}
+          </nav>
+
+          {tab === "today" && (
+            <div className="pz-stack">
+              <DailyMissions state={state} update={save} celebrate={celebrate} canLogMove scope={viewer.id} onOpenCali={() => setTab("cali")} onEditGoals={() => setEditingGoals(true)} />
+              <Scoreboard state={state} compact />
+            </div>
+          )}
+          {tab === "cali" && <CalisthenicsTab state={state} update={save} celebrate={celebrate} viewer={{ id: viewer.id, owner: false }} />}
+          {tab === "board" && <Scoreboard state={state} />}
+        </>
+      )}
 
       <footer className="pz-foot">
         Treino geral de peso corporal, não é orientação médica. Sentiu dor, tontura ou falta de ar: pare. O progresso fica no seu celular e é copiado
-        para a sua conta.
+        para a sua conta. As fotos das refeições ficam só no seu celular.
       </footer>
 
       {toast && (

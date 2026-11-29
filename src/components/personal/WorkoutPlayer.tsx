@@ -22,9 +22,11 @@ type Props = {
   music: Track | null;
   onFinish: () => void;
   onClose: () => void;
+  /** Shown under "Missão cumprida": the scoreboard. */
+  after?: React.ReactNode;
 };
 
-export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music, onFinish, onClose }: Props) {
+export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music, onFinish, onClose, after }: Props) {
   // Frozen at start: finishing logs today's session, which flips the parent's props mid-celebration.
   const [counts] = useState(startCounts);
   const [day] = useState(startDay);
@@ -124,6 +126,7 @@ export function WorkoutPlayer({ week, day: startDay, counts: startCounts, music,
           <h2 className="pz-poster cz-passed">{counts ? "Missão cumprida" : "Treino extra"}</h2>
           <p className="cz-done-xp">{counts ? `+${XP_PER_SESSION} XP · Respeito +1` : "Hoje já estava valendo. Esse foi de bônus, sem XP."}</p>
           <p className="pz-fine">15 minutos feitos. Amanhã a Chefe liga de novo.</p>
+          {after}
           <button type="button" className="pz-btn pz-btn-hot cz-big-btn" onClick={onClose}>
             Voltar ao mapa
           </button>

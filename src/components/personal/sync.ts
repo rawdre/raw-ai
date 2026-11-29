@@ -1,6 +1,7 @@
 // Pure helpers shared by the browser and the server to keep one person's progress in step
 // across phones. Whole-state last-write-wins, except finished workouts, which are never lost.
 import { EMPTY_STATE, type GameState } from "./game";
+import { parseMeals, parseProfile } from "./score";
 
 export type Saved = { state: GameState; updatedAt: number };
 
@@ -31,14 +32,28 @@ export function parseState(raw: unknown): GameState | null {
     bp: Array.isArray(raw.bp) ? (raw.bp as GameState["bp"]) : [],
     weightTarget: typeof raw.weightTarget === "number" ? raw.weightTarget : null,
     cali,
+    meals: parseMeals(raw.meals),
+    profile: parseProfile(raw.profile),
   };
 }
 
-/** Newer save wins; workouts from both sides are kept (a day trained on any phone counts). */
+/** Meals photographed on either phone both count. */
+function mergeMeals(a: GameState["meals"], b: GameState["meals"]): GameState["meals"] {
+  const out: GameState["meals"] = { ...a };
+  for (const [day, ids] of Object.entries(b)) out[day] = [...new Set([...(out[day] ?? []), ...ids])];
+  return out;
+}
+
+/** Newer save wins; workouts and meal photos from both sides are kept (done on any phone counts). */
 export function mergeSaved(a: Saved, b: Saved): Saved {
   const [newer, older] = a.updatedAt >= b.updatedAt ? [a, b] : [b, a];
   return {
     updatedAt: newer.updatedAt,
-    state: { ...newer.state, cali: { ...older.state.cali, ...newer.state.cali } },
+    state: {
+      ...newer.state,
+      cali: { ...older.state.cali, ...newer.state.cali },
+      meals: mergeMeals(older.state.meals, newer.state.meals),
+      profile: newer.state.profile ?? older.state.profile,
+    },
   };
 }

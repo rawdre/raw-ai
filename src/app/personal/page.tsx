@@ -10,6 +10,7 @@ import { Dashboard } from "@/components/personal/Dashboard";
 import { GuestDashboard } from "@/components/personal/GuestDashboard";
 import "./personal.css";
 import "./cali.css";
+import "./game.css";
 
 const poster = Anton({ variable: "--font-poster", subsets: ["latin"], weight: "400" });
 

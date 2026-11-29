@@ -14,10 +14,14 @@ import { InvitePanel } from "./InvitePanel";
 import { SyncBadge } from "./SyncBadge";
 import { FoodTab } from "./FoodTab";
 import { DossierTab } from "./DossierTab";
+import { DailyMissions } from "./DailyMissions";
+import { GoalsSetup } from "./GoalsSetup";
+import { Scoreboard } from "./Scoreboard";
 
 const TABS = [
   { id: "missions", label: "Missões" },
   { id: "cali", label: "Calistenia" },
+  { id: "board", label: "Placar" },
   { id: "bosses", label: "Chefões" },
   { id: "food", label: "Abastecimento" },
   { id: "dossier", label: "Dossiê" },
@@ -39,6 +43,7 @@ export function Dashboard({ data, strava, viewer, canInvite }: Props) {
   }, [saved, strava]);
   const [tab, setTab] = useState<TabId>("missions");
   const [toast, setToast] = useState<{ title: string; detail: string } | null>(null);
+  const [editingGoals, setEditingGoals] = useState(false);
 
   useEffect(() => {
     if (!toast) return;
@@ -63,6 +68,7 @@ export function Dashboard({ data, strava, viewer, canInvite }: Props) {
   }
 
   const celebrate = (title: string, detail: string) => setToast({ title, detail });
+  const askGoals = ready && (!state.profile || editingGoals);
 
   const tabsRef = useRef<HTMLElement>(null);
   function openTab(id: TabId) {
@@ -149,16 +155,36 @@ export function Dashboard({ data, strava, viewer, canInvite }: Props) {
         ))}
       </nav>
 
-      {tab === "missions" && <MissionsTab data={data} state={state} update={update} celebrate={celebrate} stravaStatus={strava.status} syncedCount={strava.activities.length} />}
-      {tab === "cali" && (
+      {askGoals ? (
+        <GoalsSetup
+          name="André"
+          current={state.profile}
+          onSave={(profile) => {
+            update((prev) => ({ ...prev, profile }));
+            setEditingGoals(false);
+            celebrate("Metas salvas", "Missões de hoje prontas");
+          }}
+          onCancel={state.profile ? () => setEditingGoals(false) : undefined}
+        />
+      ) : (
+        tab === "missions" && (
+          <div className="pz-stack">
+            <DailyMissions state={state} update={update} celebrate={celebrate} canLogMove={false} onOpenCali={() => openTab("cali")} onEditGoals={() => setEditingGoals(true)} />
+            <Scoreboard state={state} compact />
+            <MissionsTab data={data} state={state} update={update} celebrate={celebrate} stravaStatus={strava.status} syncedCount={strava.activities.length} />
+          </div>
+        )
+      )}
+      {!askGoals && tab === "board" && <Scoreboard state={state} />}
+      {!askGoals && tab === "cali" && (
         <>
           <CalisthenicsTab state={state} update={update} celebrate={celebrate} viewer={viewer} />
           <InvitePanel enabled={canInvite} />
         </>
       )}
-      {tab === "bosses" && <BossesTab data={data} state={state} update={update} celebrate={celebrate} />}
-      {tab === "food" && <FoodTab data={data} />}
-      {tab === "dossier" && <DossierTab data={data} />}
+      {!askGoals && tab === "bosses" && <BossesTab data={data} state={state} update={update} celebrate={celebrate} />}
+      {!askGoals && tab === "food" && <FoodTab data={data} />}
+      {!askGoals && tab === "dossier" && <DossierTab data={data} />}
 
       <footer className="pz-foot">{meta.disclaimer} O progresso fica salvo neste celular e é copiado para a sua conta, para continuar em outro aparelho.</footer>
 

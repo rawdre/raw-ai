@@ -2,6 +2,7 @@
 // everything specific comes from the decrypted dossier passed in as arguments.
 import type { Boss, HealthData } from "@/lib/personal/types";
 import { caliXp } from "./calisthenics";
+import type { MealId, Profile } from "./score";
 
 export type LogEntry = {
   id: string;
@@ -25,6 +26,8 @@ export type GameState = {
   bp: BpReading[];
   weightTarget: number | null;
   cali: Record<string, number>; // date → calisthenics week trained that day (one session per day counts)
+  meals: Record<string, MealId[]>; // date → meals photographed that day
+  profile: Profile | null; // goals asked on the first visit; null until answered
 };
 
 export const EMPTY_STATE: GameState = {
@@ -37,6 +40,8 @@ export const EMPTY_STATE: GameState = {
   bp: [],
   weightTarget: null,
   cali: {},
+  meals: {},
+  profile: null,
 };
 
 const XP_PER_LAB_READING = 50;

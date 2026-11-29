@@ -1,0 +1,68 @@
+/* Goals setup, daily missions and the scoreboard (shared by André and every invited player). */
+
+/* Goals setup */
+.personal .gz-setup { background: var(--pz-panel); border: 1px solid var(--pz-line); border-radius: 16px; padding: 20px 18px; display: grid; gap: 14px; margin: 18px 0; }
+.personal .gz-setup .pz-kicker { display: inline-flex; align-items: center; gap: 6px; }
+.personal .gz-setup-title { font-size: clamp(26px, 6vw, 38px); line-height: 1.05; margin: 0; background: var(--pz-sunset); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.personal .gz-field { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+.personal .gz-field legend { font-weight: 700; margin-bottom: 8px; color: var(--pz-yellow); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; }
+.personal .gz-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; }
+.personal .gz-opt { text-align: left; display: grid; gap: 2px; padding: 12px; border-radius: 12px; background: var(--pz-panel-2); border: 1px solid var(--pz-line); color: var(--pz-text); cursor: pointer; transition: border-color 0.15s, transform 0.15s; }
+.personal .gz-opt span { color: var(--pz-muted); font-size: 13px; }
+.personal .gz-opt:hover { border-color: var(--pz-hot); }
+.personal .gz-opt.on { border-color: var(--pz-hot); box-shadow: 0 0 0 1px var(--pz-hot), 0 6px 22px rgba(255, 45, 149, 0.25); }
+.personal .gz-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.personal .gz-chip { min-width: 72px; padding: 10px 14px; border-radius: 999px; background: var(--pz-panel-2); border: 1px solid var(--pz-line); color: var(--pz-text); font-weight: 700; cursor: pointer; }
+.personal .gz-chip.on { background: var(--pz-sunset); color: #1a0a12; border-color: transparent; }
+.personal .gz-setup-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.personal .gz-setup-actions .pz-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Daily missions */
+.personal .gz-today { background: linear-gradient(160deg, var(--pz-panel-2), var(--pz-panel)); border: 1px solid var(--pz-line); border-radius: 16px; padding: 16px; display: grid; gap: 12px; }
+.personal .gz-today-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+.personal .gz-today-head .pz-h2 { margin: 0; }
+.personal .gz-today-points { margin: 0; text-align: right; display: grid; line-height: 1; }
+.personal .gz-today-points strong { font-size: 40px; color: var(--pz-yellow); }
+.personal .gz-today-points span { font-size: 11px; color: var(--pz-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.personal .gz-missions { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.personal .gz-mission { display: grid; grid-template-columns: 36px 1fr auto; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: rgba(0, 0, 0, 0.22); border: 1px solid var(--pz-line); }
+.personal .gz-mission > svg:first-child { color: var(--pz-cyan); justify-self: center; }
+.personal .gz-mission > div { display: grid; gap: 2px; min-width: 0; }
+.personal .gz-mission > div > span { color: var(--pz-muted); font-size: 12.5px; }
+.personal .gz-mission.done { border-color: rgba(78, 240, 160, 0.45); background: rgba(78, 240, 160, 0.07); }
+.personal .gz-mission.done > svg:last-child { color: var(--pz-green); }
+.personal .gz-meal-thumb { width: 36px; height: 36px; border-radius: 8px; object-fit: cover; }
+.personal .gz-bar { height: 6px; margin-top: 4px; }
+.personal .gz-move-form { margin-top: 6px; }
+.personal .gz-today-foot { margin: 0; font-size: 13px; color: var(--pz-muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+/* Scoreboard */
+.personal .gz-board { background: var(--pz-panel); border: 1px solid var(--pz-line); border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+.personal .gz-board-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.personal .gz-board-head .pz-h2 { margin: 0; }
+.personal .gz-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.personal .gz-row { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--pz-panel-2); border: 1px solid var(--pz-line); }
+.personal .gz-row.me { border-color: var(--pz-hot); box-shadow: inset 3px 0 0 var(--pz-hot); }
+.personal .gz-rank { font-size: 22px; color: var(--pz-muted); display: grid; place-items: center; }
+.personal .gz-row:first-child .gz-rank { color: var(--pz-yellow); }
+.personal .gz-who { display: grid; gap: 3px; min-width: 0; }
+.personal .gz-who em { color: var(--pz-hot); font-style: normal; font-size: 12px; }
+.personal .gz-ticks { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+.personal .gz-ticks span { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--pz-line); color: var(--pz-muted); }
+.personal .gz-ticks span.on { color: var(--pz-green); border-color: rgba(78, 240, 160, 0.45); }
+.personal .gz-pts { text-align: right; display: grid; line-height: 1.1; }
+.personal .gz-pts strong { font-size: 28px; }
+.personal .gz-pts span { font-size: 11.5px; color: var(--pz-muted); display: inline-flex; align-items: center; gap: 3px; justify-content: flex-end; }
+.personal .gz-board.compact .gz-row { padding: 8px 10px; }
+.personal .gz-spin { animation: gz-spin 0.9s linear infinite; }
+@keyframes gz-spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .personal .gz-spin { animation: none; }
+  .personal .gz-opt { transition: none; }
+}
+
+/* Scoreboard inside the 'Missão cumprida' screen */
+.personal .cz-done-card { max-height: 100%; overflow-y: auto; }
+.personal .cz-done-card .gz-board { text-align: left; margin: 6px 0 4px; }
+
