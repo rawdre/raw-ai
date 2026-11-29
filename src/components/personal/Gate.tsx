@@ -78,7 +78,7 @@ export function Gate({ configured, invite, inviteBroken }: Props) {
         </div>
         <h1 className="pz-poster pz-gate-title">{creating ? "Seu acesso" : "Personal"}</h1>
         <p className="pz-gate-sub">
-          {creating ? "Crie sua senha. Seu progresso fica no seu celular e na sua conta." : "Entre com seu nome e sua senha."}
+          {creating ? "Crie sua senha. Seu progresso fica no seu celular e na sua conta." : "Entre com seu nome (ou e-mail) e sua senha."}
         </p>
         {configured ? (
           <>
@@ -87,8 +87,8 @@ export function Gate({ configured, invite, inviteBroken }: Props) {
               name="username"
               value={name}
               onChange={(e) => setName(e.target.value)}
-              placeholder="Seu nome"
-              aria-label="Seu nome"
+              placeholder="Seu nome ou e-mail"
+              aria-label="Seu nome ou e-mail"
               autoComplete="username"
               autoCapitalize="words"
               autoCorrect="off"

@@ -57,10 +57,18 @@ export const OWNER_ID = "andre";
 
 export type Viewer = { id: string; owner: boolean };
 
-/** "André Raw" → "andre", "Diana" → "diana". Returns null for anything unusable as an id. */
+/** Other names André types at the login that must open his own account, not a guest one. */
+const OWNER_ALIASES = new Set([OWNER_ID, "rawandre"]);
+
+/**
+ * "André Raw" → "andre", "Diana" → "diana", "Rawandre" or an email "rawandre@…" → "andre".
+ * An email logs in by the part before the @. Returns null for anything unusable as an id.
+ */
 export function userId(raw: string): string | null {
   const first = raw.normalize("NFD").replace(/\p{M}/gu, "").trim().toLowerCase().split(/\s+/)[0] ?? "";
-  return /^[a-z0-9-]{2,24}$/.test(first) ? first : null;
+  const local = first.split("@")[0];
+  if (!/^[a-z0-9-]{2,24}$/.test(local)) return null;
+  return OWNER_ALIASES.has(local) ? OWNER_ID : local;
 }
 
 // Signed "<purpose>.<user>.<expires>.<sig>" tokens: sessions and one-time invites share the format.
