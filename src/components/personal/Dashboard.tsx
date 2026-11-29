@@ -9,11 +9,13 @@ import { levelInfo, streak, totalXp, wantedStars, weekMinutes, withSynced, type 
 import { useGameState } from "./useGameState";
 import { MissionsTab } from "./MissionsTab";
 import { BossesTab } from "./BossesTab";
+import { CalisthenicsTab } from "./CalisthenicsTab";
 import { FoodTab } from "./FoodTab";
 import { DossierTab } from "./DossierTab";
 
 const TABS = [
   { id: "missions", label: "Missões" },
+  { id: "cali", label: "Calistenia" },
   { id: "bosses", label: "Chefões" },
   { id: "food", label: "Abastecimento" },
   { id: "dossier", label: "Dossiê" },
@@ -141,6 +143,7 @@ export function Dashboard({ data, strava }: { data: HealthData; strava: StravaFe
       </nav>
 
       {tab === "missions" && <MissionsTab data={data} state={state} update={update} celebrate={celebrate} stravaStatus={strava.status} syncedCount={strava.activities.length} />}
+      {tab === "cali" && <CalisthenicsTab data={data} state={state} update={update} celebrate={celebrate} />}
       {tab === "bosses" && <BossesTab data={data} state={state} update={update} celebrate={celebrate} />}
       {tab === "food" && <FoodTab data={data} />}
       {tab === "dossier" && <DossierTab data={data} />}

@@ -1,6 +1,7 @@
 // Pure game rules for the /personal dashboard. No personal content lives here —
 // everything specific comes from the decrypted dossier passed in as arguments.
 import type { Boss, HealthData } from "@/lib/personal/types";
+import { caliXp } from "./calisthenics";
 
 export type LogEntry = {
   id: string;
@@ -23,6 +24,7 @@ export type GameState = {
   labs: Record<string, Reading[]>; // boss id → new readings
   bp: BpReading[];
   weightTarget: number | null;
+  cali: Record<string, number>; // date → calisthenics week trained that day (one session per day counts)
 };
 
 export const EMPTY_STATE: GameState = {
@@ -34,6 +36,7 @@ export const EMPTY_STATE: GameState = {
   labs: {},
   bp: [],
   weightTarget: null,
+  cali: {},
 };
 
 const XP_PER_LAB_READING = 50;
@@ -70,7 +73,7 @@ export function totalXp(state: GameState, game: HealthData["game"]): number {
     .reduce((sum, id) => sum + (habitXp.get(id) ?? 0), 0);
   const fromStory = state.story.reduce((sum, id) => sum + (storyXp.get(id) ?? 0), 0);
   const fromLabs = Object.values(state.labs).flat().length * XP_PER_LAB_READING;
-  return Math.round(fromLog + fromHabits + fromStory + fromLabs);
+  return Math.round(fromLog + fromHabits + fromStory + fromLabs + caliXp(state));
 }
 
 /** Level n starts at 150·(n−1)² XP, so each level takes a little longer than the last. */
@@ -82,7 +85,7 @@ export function levelInfo(xp: number): { level: number; into: number; span: numb
 }
 
 function isActiveDay(state: GameState, day: string): boolean {
-  return state.log.some((e) => e.date === day) || (state.habits[day]?.length ?? 0) > 0;
+  return state.log.some((e) => e.date === day) || (state.habits[day]?.length ?? 0) > 0 || Boolean(state.cali[day]);
 }
 
 /** Consecutive active days ending today (or yesterday, so the streak survives until midnight). */
