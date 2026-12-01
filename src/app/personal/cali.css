@@ -232,3 +232,18 @@
 .cz-brief-play { align-self: start; justify-self: end; display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--pz-cyan); }
 .cz-brief details[open] .cz-brief-play { color: var(--pz-hot); }
 .cz-brief details > video.cz-brief-video { display: block; width: calc(100% - 28px); aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: #000; margin-top: 4px; }
+
+/* Avatar studio: photo in, game character out. */
+.az-card { display: grid; grid-template-columns: minmax(140px, 220px) 1fr; gap: 16px; padding: 14px; border-radius: 14px; background: linear-gradient(140deg, rgba(255, 45, 149, 0.12), var(--pz-panel) 55%); border: 1px solid var(--pz-line); }
+.az-art { position: relative; border-radius: 12px; overflow: hidden; background: var(--pz-panel-2); aspect-ratio: 3 / 4; }
+.az-art img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+.az-art img.az-sent { filter: saturate(0.4) brightness(0.75); }
+.az-empty { width: 100%; height: 100%; display: grid; place-items: center; color: var(--pz-hot); background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0 10px, transparent 10px 20px); }
+.az-badge { position: absolute; left: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 800; background: var(--pz-yellow); color: #231405; }
+.az-copy { display: grid; gap: 8px; align-content: start; font-size: 14px; }
+.az-copy p { margin: 0; }
+.az-title { font-size: 26px; line-height: 1; background: var(--pz-sunset); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.az-tips { margin: 0; padding-left: 18px; display: grid; gap: 2px; font-size: 12.5px; color: var(--pz-muted); }
+.az-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.az-actions .pz-btn { display: inline-flex; align-items: center; gap: 6px; }
+@media (max-width: 560px) { .az-card { grid-template-columns: 1fr; } .az-art { max-width: 240px; } }

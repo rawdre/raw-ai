@@ -24,6 +24,8 @@ import {
 } from "./calisthenics";
 import { WorkoutPlayer } from "./WorkoutPlayer";
 import { CaliPhotos } from "./CaliPhotos";
+import { AvatarStudioPanel } from "./AvatarStudioPanel";
+import { useAvatar } from "./useAvatar";
 import { CaliMusic } from "./CaliMusic";
 import { useSoundtrack } from "./music";
 import { Scoreboard } from "./Scoreboard";
@@ -82,6 +84,8 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
   const scope = viewer.owner ? undefined : viewer.id;
   const boss = viewer.owner ? BOSSES.owner : BOSSES.guest;
   const [playing, setPlaying] = useState<Week | null>(null);
+  // André already has his avatar; every invited player can request theirs from the studio.
+  const studio = useAvatar(!viewer.owner);
   const { track, save: saveTrack } = useSoundtrack(scope);
   const today = dateKey();
   const yesterday = lastDays(2)[0];
@@ -195,7 +199,8 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
 
       <StoryDiary unlocked={completedDays(state)} pending={pendingToday} />
 
-      <CaliPhotos today={today} avatarSrc={viewer.owner ? "/personal/cali/avatar.webp" : undefined} scope={scope} />
+      {!viewer.owner && <AvatarStudioPanel studio={studio} />}
+      <CaliPhotos today={today} avatarSrc={viewer.owner ? "/personal/cali/avatar.webp" : (studio.avatarSrc ?? undefined)} scope={scope} />
 
       {playing && (
         <WorkoutPlayer
