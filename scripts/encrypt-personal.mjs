@@ -8,7 +8,7 @@ function readKey() {
   if (process.env.PERSONAL_DATA_KEY) return process.env.PERSONAL_DATA_KEY.trim();
   const line = readFileSync(".env.local", "utf8").split(/\r?\n/).find((l) => l.startsWith("PERSONAL_DATA_KEY="));
   if (!line) throw new Error("PERSONAL_DATA_KEY not found in env or .env.local");
-  return line.slice("PERSONAL_DATA_KEY=".length).trim();
+  return line.slice("PERSONAL_DATA_KEY=".length).trim().replace(/^["']|["']$/g, "");
 }
 
 const key = Buffer.from(readKey(), "hex");

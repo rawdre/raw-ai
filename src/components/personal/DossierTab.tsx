@@ -1,4 +1,5 @@
 import type { HealthData, Level } from "@/lib/personal/types";
+import { DossierSaga } from "./DossierSaga";
 
 const LEVEL_LABEL: Record<Level, string> = { ok: "OK", warn: "Atenção", bad: "Fora" };
 
@@ -8,6 +9,8 @@ const CHART = { width: 640, height: 200, left: 34, right: 12, top: 14, bottom: 2
 export function DossierTab({ data }: { data: HealthData }) {
   return (
     <div className="pz-stack pz-dossier">
+      {data.saga && <DossierSaga saga={data.saga} />}
+
       <section>
         <h2 className="pz-poster pz-h2">Resumo para o médico — prioridades</h2>
         <ul className="pz-prios">
@@ -73,7 +76,7 @@ export function DossierTab({ data }: { data: HealthData }) {
       </section>
 
       <section>
-        <h2 className="pz-poster pz-h2">Cardiologia</h2>
+        <h2 className="pz-poster pz-h2">Coração e imagem</h2>
         {data.cardio.map((c) => (
           <details key={c.title} className="pz-details">
             <summary>{c.title}</summary>

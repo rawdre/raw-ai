@@ -299,3 +299,33 @@
   .pz-toast { animation: none; }
   .pz-bar-fill, .personal .pz-btn { transition: none; }
 }
+
+/* Dossiê as a season: episode rail, stats, achievements. */
+.pz-saga { display: grid; gap: 12px; }
+.pz-episodes { display: grid; gap: 10px; position: relative; padding-left: 0; list-style: none; }
+.pz-episodes::before { content: ""; position: absolute; left: 21px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--pz-hot), var(--pz-orange), var(--pz-cyan)); opacity: 0.5; }
+.pz-episode { display: grid; grid-template-columns: 44px 1fr; gap: 12px; position: relative; }
+.pz-ep-num { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-weight: 900; font-size: 15px; background: var(--pz-panel-2); border: 2px solid var(--pz-yellow); color: var(--pz-yellow); z-index: 1; }
+.pz-episode.bad .pz-ep-num { border-color: var(--pz-red); color: var(--pz-red); }
+.pz-episode.ok .pz-ep-num { border-color: var(--pz-green); color: var(--pz-green); }
+.pz-episode.next .pz-ep-num { border-style: dashed; border-color: var(--pz-cyan); color: var(--pz-cyan); }
+.pz-ep-body { padding: 12px 14px; border-radius: 12px; background: var(--pz-panel); border: 1px solid var(--pz-line); font-size: 14px; display: grid; gap: 6px; min-width: 0; }
+.pz-episode.next .pz-ep-body { border-style: dashed; border-color: rgba(45, 226, 230, 0.4); }
+.pz-ep-body p { margin: 0; color: #d9c8e0; }
+.pz-ep-kicker { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--pz-muted) !important; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.pz-ep-tag { padding: 1px 7px; border-radius: 999px; font-weight: 800; letter-spacing: 0.04em; background: rgba(255, 210, 63, 0.15); color: var(--pz-yellow); }
+.pz-ep-tag.bad { background: rgba(255, 90, 95, 0.15); color: var(--pz-red); }
+.pz-ep-tag.ok { background: rgba(78, 240, 160, 0.13); color: var(--pz-green); }
+.pz-ep-title { font-size: 24px; margin: 0; line-height: 1; }
+.pz-ep-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 0; }
+.pz-ep-stats div { padding: 5px 9px; border-radius: 8px; background: var(--pz-panel-2); border: 1px solid var(--pz-line); }
+.pz-ep-stats dt { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--pz-muted); }
+.pz-ep-stats dd { margin: 0; font-weight: 800; font-size: 14px; }
+.pz-ep-loot { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--pz-green) !important; }
+.pz-quests { margin: 0; padding-left: 18px; display: grid; gap: 4px; color: #d9c8e0; }
+.pz-badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; list-style: none; padding: 0; }
+.pz-badges li { display: grid; gap: 3px; padding: 12px; border-radius: 12px; background: var(--pz-panel); border: 1px solid var(--pz-line); font-size: 13px; }
+.pz-badges li.done { border-color: rgba(78, 240, 160, 0.4); background: linear-gradient(160deg, rgba(78, 240, 160, 0.1), var(--pz-panel)); }
+.pz-badges li.done svg { color: var(--pz-yellow); }
+.pz-badges li.locked { opacity: 0.55; }
+.pz-badges li span { color: var(--pz-muted); font-size: 12px; }

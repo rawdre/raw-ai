@@ -24,7 +24,20 @@ export type SyncedActivity = { id: string; date: string; activity: string; minut
 /** "off" = not configured, "error" = Strava unreachable or the token was rejected. */
 export type StravaFeed = { status: "off" | "ok" | "error"; activities: SyncedActivity[] };
 
+/** One chapter of the dossier told as a season episode. */
+export type SagaEpisode = { n: number; date: string; title: string; level: Level; text: string; stats: [string, string][]; loot: string | null };
+export type Achievement = { name: string; done: boolean; text: string };
+export type Saga = {
+  title: string;
+  intro: string;
+  episodes: SagaEpisode[];
+  next: { title: string; quests: string[] };
+  achievements: Achievement[];
+};
+
 export type HealthData = {
+  /** Optional so an older encrypted file without the story still renders. */
+  saga?: Saga;
   meta: { name: string; alias: string; updated: string; period: string; age: string; disclaimer: string };
   emergency: string;
   priorities: { title: string; text: string; level: Level }[];
