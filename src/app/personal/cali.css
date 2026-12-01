@@ -225,3 +225,10 @@
 }
 @media (prefers-reduced-motion: reduce) { .pz-sync.syncing svg { animation: none; } }
 .personal .cz-big-btn { max-width: 100%; white-space: normal; text-align: left; }
+
+/* Briefing demo: the opened card loops the move's video above the cues. */
+.cz-brief summary img, .cz-brief-name { grid-row: span 2; }
+.cz-brief-time { align-self: end; }
+.cz-brief-play { align-self: start; justify-self: end; display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--pz-cyan); }
+.cz-brief details[open] .cz-brief-play { color: var(--pz-hot); }
+.cz-brief details > video.cz-brief-video { display: block; width: calc(100% - 28px); aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: #000; margin-top: 4px; }

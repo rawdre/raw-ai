@@ -15,9 +15,11 @@ import {
   currentWeek,
   formatClock,
   movePoster,
+  moveVideo,
   sessionSeconds,
   weekMoves,
   weekStatus,
+  type MoveId,
   type Week,
 } from "./calisthenics";
 import { WorkoutPlayer } from "./WorkoutPlayer";
@@ -179,34 +181,8 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
         </h2>
         <ul className="cz-brief">
           {weekMoves(week).map((id) => {
-            const move = MOVES[id];
             const steps = session.filter((s) => s.move === id && s.kind !== "rest");
-            const note = week.notes?.[id];
-            return (
-              <li key={id}>
-                <details>
-                  <summary>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={movePoster(id)} alt="" loading="lazy" />
-                    <span className="cz-brief-name">
-                      <strong>{move.name}</strong>
-                      <span>{move.target}</span>
-                    </span>
-                    <span className="cz-brief-time">
-                      {steps.length > 1 ? `${steps.length} × ` : ""}
-                      {steps[0]?.seconds}s
-                    </span>
-                  </summary>
-                  <ol className="cz-cues">
-                    {move.cues.map((c) => (
-                      <li key={c}>{c}</li>
-                    ))}
-                  </ol>
-                  {note && <p className="cz-note">{note}</p>}
-                  <p className="pz-fine">Mais fácil: {move.easier}</p>
-                </details>
-              </li>
-            );
+            return <BriefMove key={id} id={id} reps={steps.length} seconds={steps[0]?.seconds ?? 0} note={week.notes?.[id]} />;
           })}
         </ul>
         <p className="cz-safety-line">Respire sempre, nunca prenda o ar. Tontura, dor no peito ou falta de ar: pare na hora.</p>
@@ -258,6 +234,56 @@ function WeekCard({ week, current, status }: { week: Week; current: boolean; sta
           <Lock size={13} aria-hidden="true" /> {status.lockReason}
         </p>
       )}
+    </li>
+  );
+}
+
+type BriefMoveProps = { id: MoveId; reps: number; seconds: number; note?: string };
+
+/** One briefing card: tap to open the looping demo video plus the form cues. The video only loads once opened. */
+function BriefMove({ id, reps, seconds, note }: BriefMoveProps) {
+  const [isOpen, setIsOpen] = useState(false);
+  const [hasVideoError, setHasVideoError] = useState(false);
+  const move = MOVES[id];
+  return (
+    <li>
+      <details onToggle={(e) => setIsOpen(e.currentTarget.open)}>
+        <summary>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={movePoster(id)} alt="" loading="lazy" />
+          <span className="cz-brief-name">
+            <strong>{move.name}</strong>
+            <span>{move.target}</span>
+          </span>
+          <span className="cz-brief-time">
+            {reps > 1 ? `${reps} × ` : ""}
+            {seconds}s
+          </span>
+          <span className="cz-brief-play" aria-hidden>
+            <Play size={12} /> {isOpen ? "fechar" : "ver"}
+          </span>
+        </summary>
+        {isOpen && !hasVideoError && (
+          <video
+            className="cz-brief-video"
+            src={moveVideo(id)}
+            poster={movePoster(id)}
+            autoPlay
+            muted
+            loop
+            playsInline
+            aria-label={`Demonstração: ${move.name}`}
+            onError={() => setHasVideoError(true)}
+          />
+        )}
+        <ol className="cz-cues">
+          {move.cues.map((c) => (
+            <li key={c}>{c}</li>
+          ))}
+        </ol>
+        {note && <p className="cz-note">{note}</p>}
+        <p className="pz-fine">Mais fácil: {move.easier}</p>
+      </details>
     </li>
   );
 }
