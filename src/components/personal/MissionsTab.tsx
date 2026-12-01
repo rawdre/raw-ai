@@ -5,6 +5,7 @@ import { Check, Lock, RefreshCw, Trash2 } from "lucide-react";
 import type { Activity, HealthData, StravaFeed } from "@/lib/personal/types";
 import { dateKey, lastDays, parseNumber, weekMinutes, type GameState, type LogEntry } from "./game";
 import { SPORTS, type SportId } from "./score";
+import { QuestsSection } from "./QuestsSection";
 
 export type TabProps = {
   data: HealthData;
@@ -52,8 +53,12 @@ export function MissionsTab({ data, state, update, celebrate, stravaStatus, sync
   const activityName = (id: string) => game.activities.find((a) => a.id === id)?.name ?? (id in SPORTS ? SPORTS[id as SportId].label : id);
   const recent = state.log.slice(-RECENT_LOG_COUNT).reverse();
 
+  const storyDone = game.story.filter((s) => state.story.includes(s.id)).length;
+
   return (
     <div className="pz-stack">
+      <QuestsSection quests={game.quests ?? []} state={state} update={update} celebrate={celebrate} />
+
       <section>
         <h2 className="pz-poster pz-h2">Rua · registrar atividade</h2>
         <div className="pz-lock-note">
@@ -155,7 +160,7 @@ export function MissionsTab({ data, state, update, celebrate, stravaStatus, sync
         <h2 className="pz-poster pz-h2">
           Missões da história{" "}
           <small>
-            {state.story.length}/{game.story.length}
+            {storyDone}/{game.story.length}
           </small>
         </h2>
         <ul className="pz-story">

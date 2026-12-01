@@ -329,3 +329,37 @@
 .pz-badges li.done svg { color: var(--pz-yellow); }
 .pz-badges li.locked { opacity: 0.55; }
 .pz-badges li span { color: var(--pz-muted); font-size: 12px; }
+
+/* Priority missions (Missões principais) */
+.pz-quests { display: grid; gap: 12px; }
+.pz-quest { border-radius: 12px; background: var(--pz-panel); border: 1px solid var(--pz-line); border-left: 5px solid #f5c542; padding: 14px 16px; }
+.pz-quest.done { border-left-color: var(--pz-green); opacity: 0.8; }
+.pz-quest > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.pz-quest > summary::-webkit-details-marker { display: none; }
+.pz-quest[open] > summary svg { transform: rotate(180deg); }
+.pz-quest-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.pz-quest-title strong { font-size: 16px; }
+.pz-quest-count { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--pz-muted); white-space: nowrap; }
+.pz-quest .pz-bar { margin: 12px 0 8px; }
+.pz-quest-goal { font-size: 14px; color: var(--pz-muted); }
+.pz-quest-step, .pz-quest-facts { margin-top: 14px; }
+.pz-quest h3 { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #f5c542; margin-bottom: 6px; }
+.pz-quest-facts ul { display: grid; gap: 4px; padding-left: 18px; list-style: disc; font-size: 14px; }
+.pz-quest-script { margin: 0; padding: 10px 12px; border-left: 3px solid var(--pz-line); font-style: italic; font-size: 14px; color: var(--pz-muted); }
+.pz-quest-note { display: grid; gap: 4px; margin-bottom: 8px; font-size: 13px; color: var(--pz-muted); }
+.pz-quest-done { margin-top: 14px; width: 100%; display: inline-flex; justify-content: center; align-items: center; gap: 8px; padding: 11px; border-radius: 10px; border: 1px solid #f5c542; background: transparent; color: #f5c542; font-weight: 700; cursor: pointer; }
+.pz-quest-done.on { border-color: var(--pz-green); color: var(--pz-green); }
+.pz-h2 svg { vertical-align: -2px; color: #f5c542; }
+.pz-fund { margin-top: 12px; padding: 12px; border-radius: 10px; background: rgba(245, 197, 66, 0.07); border: 1px solid rgba(245, 197, 66, 0.3); }
+.pz-fund-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; font-size: 14px; }
+.pz-fund-head strong { font-size: 18px; color: #f5c542; }
+.pz-fund-head strong span { font-size: 13px; font-weight: 400; color: var(--pz-muted); }
+.pz-fund .pz-bar { margin: 8px 0; }
+.pz-fund-fill { background: linear-gradient(90deg, #f5c542, var(--pz-green)); }
+.pz-fund-pace { font-size: 13px; color: var(--pz-muted); margin-bottom: 8px !important; }
+.pz-quest.boss { border: 2px solid #f5c542; border-left-width: 6px; padding: 18px; background: radial-gradient(120% 140% at 100% 0%, rgba(255, 77, 109, 0.22), transparent 55%), radial-gradient(90% 120% at 0% 100%, rgba(245, 197, 66, 0.16), transparent 60%), var(--pz-panel); box-shadow: 0 0 0 1px rgba(245, 197, 66, 0.25), 0 10px 40px -12px rgba(255, 77, 109, 0.55); }
+.pz-quest.boss .pz-quest-title strong { font-family: var(--font-poster), sans-serif; font-weight: 400; font-size: 24px; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.1; }
+.pz-quest.boss .pz-quest-title .pz-xp { font-size: 15px; }
+.pz-boss-badge { flex: 0 0 auto; margin-right: 100%; display: inline-block; padding: 3px 10px; border-radius: 999px; background: linear-gradient(90deg, #ff4d6d, #f5c542); color: #1a0710; font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+@media (prefers-reduced-motion: no-preference) { .pz-quest.boss:not(.done) { animation: pz-boss-pulse 3.2s ease-in-out infinite; } }
+@keyframes pz-boss-pulse { 50% { box-shadow: 0 0 0 1px rgba(245, 197, 66, 0.45), 0 14px 50px -10px rgba(255, 77, 109, 0.8); } }

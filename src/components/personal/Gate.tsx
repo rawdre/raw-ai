@@ -56,7 +56,7 @@ export function Gate({ configured, invite, inviteBroken }: Props) {
       }
       const json = await res.json().catch(() => ({}));
       if (creating) setError(INVITE_ERRORS[json.error] ?? "Não consegui criar a conta. Tente de novo.");
-      else setError(res.status === 401 ? "Nome ou senha incorretos." : "Área indisponível no momento.");
+      else setError(res.status === 401 ? "Nome ou senha incorretos." : res.status === 429 ? "Muitas tentativas erradas. Espere 30 minutos." : "Área indisponível no momento.");
       setPassword("");
       setConfirm("");
     } catch {

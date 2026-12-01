@@ -1,6 +1,6 @@
 // Pure game rules for the /personal dashboard. No personal content lives here —
 // everything specific comes from the decrypted dossier passed in as arguments.
-import type { Boss, HealthData } from "@/lib/personal/types";
+import type { Boss, HealthData, Quest } from "@/lib/personal/types";
 import { caliXp } from "./calisthenics";
 import type { MealId, Profile } from "./score";
 
@@ -28,6 +28,7 @@ export type GameState = {
   cali: Record<string, number>; // date → calisthenics week trained that day (one session per day counts)
   meals: Record<string, MealId[]>; // date → meals photographed that day
   profile: Profile | null; // goals asked on the first visit; null until answered
+  notes: Record<string, string>; // "<quest>:<field>" → what was written on the day
 };
 
 export const EMPTY_STATE: GameState = {
@@ -42,6 +43,7 @@ export const EMPTY_STATE: GameState = {
   cali: {},
   meals: {},
   profile: null,
+  notes: {},
 };
 
 const XP_PER_LAB_READING = 50;
@@ -70,7 +72,7 @@ export function withSynced(state: GameState, synced: LogEntry[]): GameState {
 export function totalXp(state: GameState, game: HealthData["game"]): number {
   const rate = new Map(game.activities.map((a) => [a.id, a.xpPerMin]));
   const habitXp = new Map(game.habits.map((h) => [h.id, h.xp]));
-  const storyXp = new Map(game.story.map((s) => [s.id, s.xp]));
+  const storyXp = new Map([...game.story, ...(game.quests ?? [])].map((s) => [s.id, s.xp]));
 
   const fromLog = state.log.reduce((sum, e) => sum + e.minutes * (rate.get(e.activity) ?? 0), 0);
   const fromHabits = Object.values(state.habits)
@@ -149,4 +151,32 @@ export function formatNumber(n: number): string {
 export function parseNumber(raw: string): number | null {
   const n = Number(raw.trim().replace(",", "."));
   return Number.isFinite(n) && n > 0 ? n : null;
+}
+
+/** Checklist item ids live in state.story as "<quest>:<item>" (worth 0 XP; the quest itself pays). */
+export const questItemKey = (quest: Quest, itemId: string): string => `${quest.id}:${itemId}`;
+
+export function questProgress(quest: Quest, state: GameState): { done: number; total: number } {
+  const ids = quest.steps.flatMap((s) => s.items.map((i) => questItemKey(quest, i.id)));
+  return { done: ids.filter((id) => state.story.includes(id)).length, total: ids.length };
+}
+
+export const FUND_NOTE = "juntado";
+
+/** "7.140,50" / "7140.5" / "R$ 2.000" → number (0 when empty or unreadable). */
+export function parseMoney(raw: string | undefined): number {
+  const clean = (raw ?? "").replace(/[^\d.,]/g, "");
+  if (!clean) return 0;
+  const lastComma = clean.lastIndexOf(",");
+  const normalized = lastComma >= 0 ? clean.slice(0, lastComma).replace(/[.,]/g, "") + "." + clean.slice(lastComma + 1) : clean.replace(/\.(?=\d{3}(\D|$))/g, "");
+  const n = Number(normalized);
+  return Number.isFinite(n) && n > 0 ? n : 0;
+}
+
+/** Saved vs target, days left (deadline day included) and what is still needed per day. */
+export function fundStatus(fund: NonNullable<Quest["fund"]>, savedRaw: string | undefined, today: string): { saved: number; left: number; days: number; perDay: number } {
+  const saved = parseMoney(savedRaw);
+  const left = Math.max(0, fund.target - saved);
+  const days = Math.max(0, Math.round((Date.parse(`${fund.deadline}T12:00:00`) - Date.parse(`${today}T12:00:00`)) / DAY_MS) + 1);
+  return { saved, left, days, perDay: days > 0 ? left / days : left };
 }

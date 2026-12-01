@@ -12,6 +12,18 @@ function isRecord(v: unknown): v is Record<string, unknown> {
   return typeof v === "object" && v !== null && !Array.isArray(v);
 }
 
+const MAX_NOTES = 100;
+const MAX_NOTE_LENGTH = 500;
+
+function parseNotes(raw: unknown): Record<string, string> {
+  if (!isRecord(raw)) return {};
+  const out: Record<string, string> = {};
+  for (const [k, v] of Object.entries(raw).slice(0, MAX_NOTES)) {
+    if (/^[a-z0-9-]{1,24}:[a-z0-9-]{1,24}$/.test(k) && typeof v === "string") out[k] = v.slice(0, MAX_NOTE_LENGTH);
+  }
+  return out;
+}
+
 /** Validates untrusted JSON into a GameState (unknown keys dropped), or null. */
 export function parseState(raw: unknown): GameState | null {
   if (!isRecord(raw) || raw.v !== 1) return null;
@@ -34,6 +46,7 @@ export function parseState(raw: unknown): GameState | null {
     cali,
     meals: parseMeals(raw.meals),
     profile: parseProfile(raw.profile),
+    notes: parseNotes(raw.notes),
   };
 }
 

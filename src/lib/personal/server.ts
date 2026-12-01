@@ -48,7 +48,9 @@ export function checkPassword(password: string): boolean {
 
 // Sessions are signed with a key derived from the data key, never the data key itself.
 function sign(payload: string, key: Buffer): string {
-  const sessionKey = createHmac("sha256", key).update("personal-session-key-v1").digest();
+  // Changing PERSONAL_SESSION_EPOCH in Vercel signs every phone out (sessions and open invites).
+  const epoch = (process.env.PERSONAL_SESSION_EPOCH || "").trim();
+  const sessionKey = createHmac("sha256", key).update(`personal-session-key-v1${epoch ? `:${epoch}` : ""}`).digest();
   return createHmac("sha256", sessionKey).update(payload).digest("hex");
 }
 

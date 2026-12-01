@@ -17,6 +17,26 @@ export type Boss = {
 export type Activity = { id: string; name: string; xpPerMin: number; art: string; locked: boolean; tip: string };
 export type Habit = { id: string; name: string; xp: number };
 export type StoryMission = { id: string; name: string; when: string; xp: number; text: string };
+
+/** A priority mission with its own checklist, shown at the top of Missões. */
+export type Quest = {
+  id: string;
+  name: string;
+  when: string;
+  xp: number;
+  goal: string;
+  steps: { title: string; items: { id: string; text: string }[] }[];
+  /** Reference info to have at hand (addresses, record numbers, phone numbers). */
+  facts?: { title: string; lines: string[] }[];
+  /** What to say at the desk, read straight from the phone. */
+  script?: string;
+  /** Short fields to fill in on the day (protocol number, what is missing…). */
+  notes?: { id: string; label: string }[];
+  /** A money goal: the amount saved so far is typed into the "<quest>:juntado" note. */
+  fund?: { target: number; deadline: string; currency: "BRL" | "USD" };
+  /** The big boss of the season: drawn bigger, with its own badge. */
+  boss?: boolean;
+};
 export type LabRow = [name: string, july: string, november: string, note: string, level: Level];
 
 /** One activity pulled from Strava, already mapped onto a dashboard activity id. */
@@ -54,6 +74,8 @@ export type HealthData = {
     activities: Activity[];
     habits: Habit[];
     story: StoryMission[];
+    /** Optional so an older encrypted file without priority missions still renders. */
+    quests?: Quest[];
     questions: string[];
     food: { go: string[]; stop: string[]; never: string[]; note: string };
   };
