@@ -46,3 +46,4 @@
   .personal .sz-turn, .personal .sz-passed, .personal .sz-day-old, .personal .sz-day-new, .personal .sz-sun, .personal .sz-art, .personal .sz-title, .personal .sz-caret { animation: none; }
   .personal .sz-next { transition: none; }
 }
+.sz-diary-pending { display: block; margin-top: 4px; font-size: 12px; color: var(--pz-yellow); }

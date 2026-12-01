@@ -8,8 +8,9 @@ import { useCoachVoice } from "./useCoachVoice";
 import { useCueAudio } from "./playerEffects";
 import { STORY_LINES } from "./voice";
 
-/** Every chapter unlocked so far (one per completed day), to watch again with André's narration. */
-export function StoryDiary({ unlocked }: { unlocked: number }) {
+/** Every chapter unlocked so far (one per completed day), to watch again with André's narration.
+ * `pending` names what is still missing today, so the lock says exactly what opens the next chapter. */
+export function StoryDiary({ unlocked, pending = [] }: { unlocked: number; pending?: string[] }) {
   const [open, setOpen] = useState<Chapter | null>(null);
   const next = CHAPTERS[unlocked];
 
@@ -32,7 +33,10 @@ export function StoryDiary({ unlocked }: { unlocked: number }) {
           <li>
             <p className="sz-diary-item locked">
               <span className="pz-poster">{next.day}</span>
-              <span>Próximo capítulo: complete todas as missões de hoje</span>
+              <span>
+                Próximo capítulo: complete todas as missões de hoje
+                {pending.length > 0 && <small className="sz-diary-pending">Falta: {pending.join(" · ")}</small>}
+              </span>
               <Lock size={14} aria-hidden="true" />
             </p>
           </li>

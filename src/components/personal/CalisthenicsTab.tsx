@@ -29,7 +29,7 @@ import { useSoundtrack } from "./music";
 import { Scoreboard } from "./Scoreboard";
 import { StoryDiary } from "./StoryDiary";
 import { chapterFor } from "./story";
-import { completedDays, dayMissions } from "./score";
+import { MEALS, completedDays, dayMissions, missionLabel } from "./score";
 
 const STREAK_WINDOW = 120;
 type Boss = { name: string; role: string; face: string; todo: string[]; done: string[]; missed: string };
@@ -94,6 +94,11 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
   const missedYesterday = totalSessions > 0 && !doneToday && !state.cali[yesterday];
   const bossLine = doneToday ? pick(boss.done, today) : missedYesterday ? boss.missed : pick(boss.todo, today);
   const session = buildSession(week);
+  const todayMissions = dayMissions(state, today);
+  const pendingToday = [
+    ...todayMissions.missions.filter((m) => !m.done).map((m) => missionLabel(m.mission)),
+    ...todayMissions.meals.filter((m) => !m.done).map((m) => `Foto: ${MEALS.find((meal) => meal.id === m.id)?.label ?? m.id}`),
+  ];
   // The story is the end-of-day mission: the workout plays a chapter only if it closes the day.
   const afterWorkout = { ...state, cali: { ...state.cali, [today]: week.n } };
   const closesDay = !doneToday && !dayMissions(state, today).allDone && dayMissions(afterWorkout, today).allDone;
@@ -188,7 +193,7 @@ export function CalisthenicsTab({ state, update, celebrate, viewer }: Props) {
         <p className="cz-safety-line">Respire sempre, nunca prenda o ar. Tontura, dor no peito ou falta de ar: pare na hora.</p>
       </section>
 
-      <StoryDiary unlocked={completedDays(state)} />
+      <StoryDiary unlocked={completedDays(state)} pending={pendingToday} />
 
       <CaliPhotos today={today} avatarSrc={viewer.owner ? "/personal/cali/avatar.webp" : undefined} scope={scope} />
 
