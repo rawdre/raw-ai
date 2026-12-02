@@ -1,6 +1,7 @@
 "use client";
 
-import { Check, ChevronDown, Crown } from "lucide-react";
+import { Check, ChevronDown, Crown, FileText } from "lucide-react";
+import { docUrl } from "@/lib/personal/docs";
 import type { Quest } from "@/lib/personal/types";
 import { FUND_NOTE, dateKey, fundStatus, questItemKey, questProgress } from "./game";
 import type { TabProps } from "./MissionsTab";
@@ -51,6 +52,8 @@ export function QuestsSection({ quests, state, update, celebrate }: Props) {
               </div>
               <p className="pz-quest-goal">{q.goal}</p>
               {q.fund && <FundMeter fund={q.fund} saved={state.notes[`${q.id}:${FUND_NOTE}`]} onSaved={(v) => setNote(`${q.id}:${FUND_NOTE}`, v)} />}
+
+              {q.docs && q.docs.length > 0 && <QuestDocs docs={q.docs} />}
 
               {q.steps.map((step) => (
                 <div key={step.title} className="pz-quest-step">
@@ -147,6 +150,23 @@ function FundMeter({ fund, saved, onSaved }: FundProps) {
         <span>Quanto já juntei</span>
         <input className="pz-input" inputMode="decimal" placeholder="Ex.: 1.500" value={saved ?? ""} maxLength={20} onChange={(e) => onSaved(e.target.value)} />
       </label>
+    </div>
+  );
+}
+
+/** Links to the quest's private PDFs (open in a new tab; only the owner's session can load them). */
+function QuestDocs({ docs }: { docs: NonNullable<Quest["docs"]> }) {
+  return (
+    <div className="pz-quest-docs">
+      {docs.map((d) => {
+        const href = docUrl(d.id);
+        if (!href) return null;
+        return (
+          <a key={d.id} className="pz-quest-doc" href={href} target="_blank" rel="noopener noreferrer">
+            <FileText size={16} aria-hidden="true" /> {d.label}
+          </a>
+        );
+      })}
     </div>
   );
 }

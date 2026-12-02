@@ -32,6 +32,8 @@ export type Quest = {
   script?: string;
   /** Short fields to fill in on the day (protocol number, what is missing…). */
   notes?: { id: string; label: string }[];
+  /** Private PDFs to open from the card (served owner-only from the private Blob store). */
+  docs?: { id: string; label: string }[];
   /** A money goal: the amount saved so far is typed into the "<quest>:juntado" note. */
   fund?: { target: number; deadline: string; currency: "BRL" | "USD" };
   /** The big boss of the season: drawn bigger, with its own badge. */
