@@ -1,0 +1,162 @@
+{
+ "label": "",
+ "title": "Páginas Finais",
+ "scenes": {
+  "00-acknowledgments": {
+   "body": [
+    "Nenhum livro é um pedal solo.",
+    "Primeiro, à comunidade de mountain bike de Brasília — os ciclistas, construtores de trilha, organizadores de eventos e guerreiros de fim de semana que transformaram o cerrado num dos grandes destinos de ciclismo do Brasil. Vocês construíram essa cena com suor, paixão e uma quantidade absurda de mensagens de WhatsApp. Este livro existe por causa de vocês.",
+    "Ao Rebas do Cerrado — por mapear as trilhas, organizar os pedais, manter as rotas e ser o tecido que conecta o MTB no DF. O que vocês fazem por esta comunidade não tem medida.",
+    "Aos construtores e mantenedores de trilha — as pessoas que aparecem com pá e facão pra abrir caminho, colocar sinalização e manter as trilhas pedaláveis na seca e na chuva. Vocês são os heróis anônimos.",
+    "Às lojas de bike de Brasília — por consertar nossas bikes em horários impossíveis, patrocinar eventos e ser a sala de estar da nossa comunidade."
+   ],
+   "heading": "Agradecimentos"
+  },
+  "01-cont": {
+   "body": [
+    "À minha família — por entender quando eu sumo de madrugada num sábado e volto coberto de terra vermelha, sorrindo feito bobo. Por aguentar as bikes na sala, o equipamento na garagem e as intermináveis histórias de trilha no jantar. A paciência de vocês é o meu maior luxo.",
+    "À própria Brasília — a cidade que me surpreendeu. Saí do Brasil jovem e voltei dezesseis anos depois pra descobrir que o lugar que eu tinha ignorado tinha virado o lugar que eu mais amo. O cerrado conquistou minha devoção uma trilha de cada vez.",
+    "E a você, leitor — por pegar este livro, por ter curiosidade sobre esta cidade estranha e linda, e por querer explorá-la sobre duas rodas. Espero que estas páginas te sirvam bem na trilha.",
+    "*Valeu, galera.*"
+   ]
+  },
+  "02-about-the-author": {
+   "body": [
+    "André Raw é ciclista, empreendedor e *brasiliense* de coração, por escolha. Nascido no Brasil, passou dezesseis anos morando nos Estados Unidos — oito em Massachusetts e oito na Flórida — antes de voltar para Brasília, onde hoje mora no Grande Colorado, na região da Fercal, na porta de algumas das melhores trilhas do DF.",
+    "André pedala o ano inteiro, registrando rotas de 17 a mais de 46 quilômetros pelo cerrado, pela FLONA e pelo interior ao redor de Brasília. É membro ativo da comunidade local de MTB, presença constante nos pedais em grupo e eventos, e defensor do acesso às trilhas e do cuidado com o meio ambiente.",
+    "Quando não está em cima da bike, André toca um negócio de buffet e passa tempo demais discutindo pressão de pneu na internet.",
+    "*Mountain Biking in Brasília: The Ultimate Guide* é seu primeiro livro — nascido de uma frustração simples: não existia nenhum material em inglês sobre o pedal incrível do DF, e de um amor profundo pela paisagem e pela comunidade que o tornam especial."
+   ],
+   "heading": "Sobre o Autor"
+  },
+  "03-cont": {
+   "body": [
+    "Acompanhe os pedais do André no Strava e siga no Instagram pra ver atualizações de trilha, relatos de pedal e uma ou outra foto de pôr do sol que vai te fazer comprar uma passagem pra Brasília."
+   ]
+  },
+  "04-cont": {
+   "body": [
+    "*Distâncias e dificuldades são aproximadas. As condições das trilhas variam conforme a estação. Sempre confira as condições atuais antes de pedalar.*"
+   ],
+   "table": {
+    "head": [
+     "Trilha",
+     "Distância",
+     "Dificuldade",
+     "Destaques"
+    ],
+    "rows": [
+     [
+      "FLONA Rota 1",
+      "5 km",
+      "Iniciante",
+      "Introdução tranquila, bem sinalizada"
+     ],
+     [
+      "FLONA Rota 2",
+      "12 km",
+      "Iniciante",
+      "Travessias de córrego, paisagem de cerrado"
+     ],
+     [
+      "FLONA Rota 3",
+      "18 km",
+      "Intermediário",
+      "Mata de galeria, terreno variado"
+     ],
+     [
+      "FLONA Rota 4",
+      "25 km",
+      "Intermediário",
+      "Ganho de altitude, vistas incríveis"
+     ],
+     [
+      "FLONA Rota 5",
+      "32 km",
+      "Avançado",
+      "Singletrack técnico, trechos isolados"
+     ],
+     [
+      "FLONA Rota 6",
+      "38 km",
+      "Avançado",
+      "Compromisso de dia inteiro, acesso a cachoeira"
+     ],
+     [
+      "FLONA Rota 7",
+      "44 km",
+      "Expert",
+      "O desafio máximo da FLONA"
+     ],
+     [
+      "Córrego do Ouro",
+      "48 km",
+      "Difícil",
+      "980 m de altimetria, largada na CIPLAN/Fercal"
+     ],
+     [
+      "Catingueiro",
+      "27 km",
+      "Moderado",
+      "Treino de resistência, largada na Vila Boa Vista"
+     ],
+     [
+      "Trilha 3 Riachos",
+      "~30 km",
+      "Desafiador",
+      "Cortes profundos no cerrado, Sobradinho II"
+     ],
+     [
+      "Trilha União",
+      "45 km",
+      "Avançado",
+      "Liga a FLONA à Serrinha do Paranoá"
+     ],
+     [
+      "Trilha Olaria",
+      "41 km",
+      "Moderado",
+      "Fazenda Xangui, Cachoeira Três Quedas"
+     ],
+     [
+      "Trilha Pé D’Serra",
+      "100 km",
+      "Expert",
+      "Volta épica ao redor de Brazlândia"
+     ],
+     [
+      "Parque Nacional trails",
+      "7-10 km",
+      "Intermediário-Avançado",
+      "Fauna, paisagens icônicas"
+     ]
+    ]
+   }
+  },
+  "05-useful-portuguese-phrases-for-th": {
+   "body": [
+    "Cumprimentos e Básico - *Bora pedalar!* — o grito de guerra pra começar o pedal - *E aí, beleza?* — cumprimento casual - *Valeu!* — obrigado, do jeito informal - *Obrigado / Obrigada* — agradecimento (quem fala homem / mulher) - *Com licença* — pra pedir passagem na trilha - *Bom pedal!* — pra desejar uma boa pedalada",
+    "Na Trilha - *Trilha* — o caminho em si - *Subida* — trecho em aclive - *Descida* — trecho em declive - *Morrinho* — elevação pequena - *Atoleiro* — buraco de lama - *Cachoeira* — queda d’água - *Córrego / Riacho* — curso d’água pequeno - *Ponte* — travessia sobre a água - *Porteira* — portão de fazenda - *Curva* — mudança de direção na trilha",
+    "Emergências e Ajuda - *Preciso de ajuda* — pra pedir socorro - *Estou perdido/a* — quando você não sabe onde está - *Tem água?* — pra pedir água - *Furou o pneu* — pneu furado - *Quebrou a corrente* — corrente partida - *Cadê a saída?* — pra perguntar onde fica a saída"
+   ],
+   "heading": "Frases Úteis em Português para a Trilha"
+  },
+  "06-cont": {
+   "body": [
+    "Na Loja de Bike - *Câmara de ar* — o tubo dentro do pneu - *Pneu* — a borracha da roda - *Freio* — o que faz a bike parar - *Câmbio* — o que troca as marchas - *Corrente* — transmite a força do pedal - *Suspensão* — o garfo que absorve impactos - *Revisão* — manutenção geral",
+    "Depois do Pedal - *Cerveja gelada, por favor* — o pedido mais importante do dia - *Que trilha incrível!* — elogio obrigatório - *Tô destruído/a* — exausto depois do pedal - *Confraternização* — encontro / comemoração - *Churrasco* — o encerramento perfeito"
+   ]
+  },
+  "07-resources-links": {
+   "body": [
+    "Informações de Trilhas - Rebas do Cerrado — pedal.rebas.com.br - Wikiloc (busque “Brasília MTB”) — wikiloc.com - Caminhos do Planalto Central — caminhosdoplanaltocentral.com.br - FLONA de Brasília (oficial) — gov.br/icmbio",
+    "Apps - Strava — strava.com - Wikiloc — wikiloc.com - Komoot — komoot.com - TrailForks — trailforks.com",
+    "Eventos - Desafio das Capivaras — siga no Instagram pras novidades de cada ano - BSB500 — bsb500.com.br - Ticket Sports (inscrições em eventos) — ticketsports.com.br",
+    "Comunidade - Rebas do Cerrado (Instagram e grupos de WhatsApp) - Grupos de MTB de Brasília no Facebook e no WhatsApp - Murais e redes sociais das lojas de bike locais",
+    "Mapas e Navegação - Tracks de GPS no Wikiloc para todas as principais trilhas do DF - Vista de satélite do Google Maps para planejar rotas - Guia de Trilhas da Fercal: *Trilhando o Caminho da Beleza e do Turismo Local* (Instituto Urucuia, 2025)",
+    "Emergência - SAMU (ambulância): 192 - Bombeiros (incêndio/resgate): 193 - ICMBio (emergências nos parques): confira os avisos no início das trilhas"
+   ],
+   "heading": "Recursos e Links"
+  }
+ }
+}

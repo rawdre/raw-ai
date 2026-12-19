@@ -1,0 +1,160 @@
+{
+ "label": "Capítulo 3",
+ "title": "O Básico do Mountain Bike — Escolhendo Sua Bike",
+ "scenes": {
+  "00-mountain-biking-basics-choosing-": {
+   "body": [
+    "Você já viu as fotos. Já leu sobre as trilhas, as cachoeiras, os pores do sol. Você topou. Quer pedalar em Brasília.",
+    "Agora vem a pergunta que trava a maioria das pessoas: *Qual bike eu compro?*",
+    "Vou simplificar. Não porque o assunto seja simples — tem livro inteiro escrito sobre escolha de bike — mas porque pensar demais nessa decisão é o motivo número um que impede as pessoas de pedalar de verdade. Já vi amigo passar seis meses pesquisando bike enquanto eu rodava 2.000 quilômetros na minha bike “que dava pro gasto”. Não seja essa pessoa.",
+    "Bora te colocar em cima de uma bike."
+   ],
+   "heading": "O Básico do Mountain Bike — Escolhendo Sua Bike"
+  },
+  "01-mountain-bike-categories-what-s-": {
+   "body": [
+    "O mundo do mountain bike tem uma classificação que parece ter sido inventada por um comitê de engenheiros que odeia o pessoal do marketing. Deixa eu descomplicar.",
+    "*Hardtail*",
+    "A hardtail tem suspensão dianteira (um garfo com amortecimento), mas não tem suspensão traseira. O triângulo traseiro é rígido — “rabo duro”, sacou?",
+    "Por que você vai querer uma: - Mais leve que uma full suspension na mesma faixa de preço - Mais eficiente nas subidas — a energia da pedalada vira movimento pra frente, não fica balançando o amortecedor traseiro - Mecânica mais simples = menos manutenção = menos coisa pra quebrar - Te obriga a desenvolver mais técnica (não dá pra contar com a suspensão traseira pra disfarçar seus erros) - Bem mais barata que uma full equivalente",
+    "Por que talvez não: - Menos confortável em terreno pedregoso e acidentado - Menos tração em descida solta - Seu corpo absorve todo impacto que a roda traseira pega - Em pedal longo e pesado, o cansaço acumula mais rápido",
+    "Ideal para: Iniciantes, quem tem orçamento apertado, quem pedala pra condicionamento, atletas de XC, quem anda em trilha mais lisa"
+   ],
+   "heading": "Categorias de Mountain Bike: O Que É O Quê"
+  },
+  "02-full-suspension": {
+   "body": [
+    "Uma bike full suspension (a famosa “full”) tem suspensão dianteira e amortecedor traseiro, ligados por um sistema de articulação. As duas rodas absorvem impacto de forma independente.",
+    "Por que você vai querer uma: - Muito mais confortável em terreno acidentado - Mais tração em descida solta ou cheia de pedra - Perdoa mais os erros — a bike trabalha junto com você - Menos desgaste físico em pedal longo e técnico - Encara melhor trilha avançada",
+    "Por que talvez não: - Mais pesada - Mais cara (bem mais) - Manutenção mais complexa - A suspensão traseira absorve parte da energia da pedalada (o tal do “pedal bob”), embora os projetos modernos minimizem isso - Pode mascarar técnica ruim — você não aprende a ler o terreno tão bem",
+    "Ideal para: Ciclistas intermediários a avançados, terreno pedregoso e acidentado, enduro e trail, quem prioriza conforto e descida"
+   ],
+   "heading": "Full Suspension"
+  },
+  "03-gravel-adventure-bikes": {
+   "body": [
+    "Não são mountain bikes tradicionais, mas merecem menção porque estão cada vez mais populares em Brasília. Gravel é basicamente uma speed com pneu mais largo, freio a disco e geometria mais relaxada. Foi feita pra *estradas de terra*, estradões e trilha lisa.",
+    "Por que talvez você queira uma: Se o seu pedal vai ser mais nas muitas estradas de terra e trilhas largas de Brasília do que em singletrack técnico, a gravel é mais rápida e eficiente. Algumas das rotas mais longas da rede *Caminhos do Planalto Central* têm trechos enormes perfeitos pra gravel.",
+    "Por que talvez não: Ela não foi feita pra singletrack técnico. Leva uma gravel numa trilha cheia de pedra da FLONA e você vai sofrer."
+   ],
+   "heading": "Gravel/Adventure",
+   "tip": "Pra 90% de quem chega em Brasília, a hardtail é a primeira bike certa. A maioria das trilhas daqui — principalmente as de iniciante e intermediário — rende lindamente numa boa hardtail. Pedalei meu primeiro ano inteiro de hardtail e me diverti como nunca. Guarda o dinheiro da full pra quando você tiver certeza de que é isso mesmo e souber que tipo de pedal você curte."
+  },
+  "04-understanding-suspension-travel": {
+   "body": [
+    "O curso da suspensão é medido em milímetros (mm) e diz quanto o garfo ou o amortecedor consegue comprimir. Mais curso = mais amortecimento = mais capacidade em terreno acidentado, mas também mais peso e menos eficiência na pedalada.",
+    "Aqui vai um guia aproximado pras trilhas de Brasília:"
+   ],
+   "heading": "Entendendo o Curso da Suspensão"
+  },
+  "05-cont": {
+   "body": [
+    "Pra Brasília, 100-130mm é o ponto ideal. A maioria das trilhas aqui mistura subida e descida com obstáculos técnicos moderados. Uma trail de 120mm é o canivete suíço — encara de uma *estrada de terra* tranquila até uma descida de pedra na FLONA sem ser bike demais pro terreno."
+   ],
+   "table": {
+    "head": [
+     "Curso",
+     "Categoria",
+     "Ideal Para"
+    ],
+    "rows": [
+     [
+      "80-100mm",
+      "Cross-Country (XC)",
+      "Trilha lisa, estrada de terra, competição, pedal de condicionamento"
+     ],
+     [
+      "100-120mm",
+      "Trail",
+      "Pedal pra tudo, a maioria das trilhas de Brasília"
+     ],
+     [
+      "130-150mm",
+      "All-Mountain/Enduro",
+      "Trilha técnica e acidentada, descidas grandes"
+     ],
+     [
+      "160mm+",
+      "Enduro/Downhill",
+      "Terreno extremo, bike parks"
+     ]
+    ]
+   }
+  },
+  "06-wheel-size": {
+   "body": [
+    "As mountain bikes vêm em três tamanhos principais de roda, e isso importa mais do que você imagina:",
+    "29\" (aro 29): O padrão atual. Roda maior passa por cima de obstáculo com mais facilidade, mantém melhor o embalo e dá mais estabilidade em velocidade. A grande maioria das mountain bikes modernas vem aro 29“. Pro terreno ondulado de Brasília, com raiz, pedra e travessia de córrego, aro 29” é o ideal.",
+    "27.5\" (também chamada de 650b): Um pouco menor, um pouco mais ágil. Popular entre quem tem menos de 1,70m ou prefere manobrabilidade a embalo. Você vai ver uma galera de 27.5\" em Brasília, e funciona bem.",
+    "Mullet (29\" na frente, 27.5\" atrás): Uma configuração híbrida que junta a capacidade de passar obstáculo da roda 29\" na frente com a agilidade da 27.5\" atrás. Cada vez mais popular, principalmente em bikes de enduro.",
+    "Minha recomendação: Vai de aro 29“. A não ser que você seja bem mais baixo que a média ou tenha um motivo específico pra preferir roda menor, o padrão 29” é a escolha certa pro terreno de Brasília."
+   ],
+   "heading": "Tamanho da Roda"
+  },
+  "07-what-to-spend-budget-reality": {
+   "body": [
+    "Vamos falar de dinheiro. Vou usar reais (R$), que é o que você vai gastar se comprar em Brasília, com o equivalente aproximado em dólar.",
+    "*Entrada: R$2.000-5.000 (US$400-1.000)*",
+    "O que você leva: Uma hardtail de alumínio com suspensão básica, freio a disco mecânico e componentes de entrada. Marcas como GTS, Absolute, Oggi e Rava têm opções sólidas nessa faixa.",
+    "Avaliação sincera: Essas bikes te levam pra trilha. Não vão ser leves, a suspensão não vai ser macia e os componentes vão precisar de troca mais cedo. Mas funcionam. Conheço gente rodando mais de 100 km por semana em bike dessa faixa de preço."
+   ],
+   "heading": "Quanto Gastar: A Realidade do Bolso"
+  },
+  "08-mid-range-r-5-000-12-000-us-1-00": {
+   "body": [
+    "O que você leva: Uma hardtail de alumínio ou carbono com suspensão melhor (garfo a ar), freio a disco hidráulico e componentes confiáveis. Ou uma full de entrada. É aqui que pedalar começa a ficar gostoso de verdade. Marcas como Sense, Caloi, Audax e a linha Trail da Cannondale moram aqui.",
+    "Avaliação sincera: Esse é o ponto ideal pra maioria. Uma hardtail de R$8.000 de marca confiável encara 95% das trilhas de Brasília com folga e dura anos com manutenção básica."
+   ],
+   "heading": "Intermediária: R$5.000-12.000 (US$1.000-2.500)"
+  },
+  "09-high-end-r-12-000-30-000-us-2-50": {
+   "body": [
+    "O que você leva: Quadro de carbono, suspensão top (Fox, RockShox), transmissão de ponta (Shimano Deore XT/XTR, SRAM GX/X01) e plataformas full suspension que são uma revelação em terreno acidentado. Marcas como Specialized, Trek, Scott e Canyon nessa faixa.",
+    "Avaliação sincera: Essas bikes são incríveis e, se você tem o orçamento, vai amar cada pedal. Mas não deixa o perfeito ser inimigo do bom. Uma bike de R$30.000 não vai te fazer três vezes melhor que uma de R$10.000. Perna é perna."
+   ],
+   "heading": "Topo de Linha: R$12.000-30.000+ (US$2.500-6.000+)",
+   "tip": "Se você está visitando Brasília e não quer comprar, várias lojas alugam bike pra trilha. O Brasília Bike Camp e algumas lojas locais arrumam um aluguel de qualidade por R$100-250 a diária. Só liga antes — a oferta é limitada. Dá uma olhada na *bicicletaria* perto de onde você estiver hospedado."
+  },
+  "10-buying-in-bras-lia": {
+   "body": [
+    "Se você vai comprar bike em Brasília, tem várias opções:",
+    "Bicicletarias locais: Brasília tem uma boa rede de lojas de bike, concentradas principalmente na Asa Norte e no Lago Sul. A vantagem da bicicletaria é que dá pra fazer test ride, ajustar a bike e criar relação com um mecânico. Você paga um pouco mais que na internet, mas o atendimento vale a pena.",
+    "Lojas online: Sites como Netshoes, Bike Plus e a compra direto do fabricante (Sense, Oggi, Absolute) podem economizar 10-20%. A contrapartida: sem test ride, e a montagem/regulagem fica por sua conta, a não ser que você pague uma loja.",
+    "Usadas: OLX, Mercado Livre e Facebook Marketplace têm um mercado de bike usada bem ativo em Brasília. Dá pra achar negócio da China — já vi full de carbono que custa R$20.000+ nova saindo por R$8.000-12.000 usada. O risco: você precisa saber o que está olhando. Leva um amigo que entende ou pede pra uma loja inspecionar a bike antes de pagar."
+   ],
+   "heading": "Comprando em Brasília"
+  },
+  "11-bike-fit-matters": {
+   "body": [
+    "Seja qual for a bike, faz o ajuste. Uma bike do tamanho errado ou mal regulada transforma todo pedal num sofrimento de joelho doendo, costas travadas e mão dormente. A maioria das lojas de Brasília faz um ajuste básico na compra, e algumas oferecem *bike fit* profissional por R$200-500.",
+    "O básico: em pé por cima do tubo superior, você deve ter 5-10cm de folga. Sentado, com o calcanhar no pedal no ponto mais baixo da pedalada, a perna deve ficar quase totalmente esticada. Pedalando com a planta do pé no pedal, o joelho deve ficar levemente dobrado."
+   ],
+   "heading": "O Ajuste da Bike Importa"
+  },
+  "12-electric-mountain-bikes-e-mtbs": {
+   "body": [
+    "Não dá pra escrever um capítulo sobre bike em 2026 sem falar das e-MTBs, porque elas estão em todo lugar.",
+    "Mountain bikes elétricas usam um motor (geralmente central, montado no movimento central) pra ajudar na pedalada. Elas não andam sozinhas — você ainda tem que pedalar — mas o motor multiplica seu esforço, deixando as subidas mais fáceis e os pedais longos mais acessíveis.",
+    "O argumento a favor das e-MTBs em Brasília: As trilhas aqui têm MUITA subida. Se você não está no auge da forma, uma e-MTB abre trilhas que de outro jeito iam acabar com você. Também são ótimas pra quem está se recuperando de lesão, pra galera mais velha que quer acompanhar o grupo e pra qualquer um que só quer pedalar mais e sofrer menos.",
+    "O argumento contra: Os puristas vão te encher o saco (ignora). Elas são mais pesadas — 20-25 kg contra 12-15 kg de uma bike comum — o que dificulta nos trechos técnicos. E são caras: uma e-MTB decente começa em R$15.000 e sobe rapidinho."
+   ],
+   "heading": "Mountain Bikes Elétricas (e-MTBs)"
+  },
+  "13-cont": {
+   "body": [
+    "Minha opinião: Sem julgamento. Se uma e-MTB te leva pra trilha, é uma boa bike. Só fica ligado que alguns pedais organizados e provas separam as categorias e-MTB e tradicional, e alguns grupos de trilha têm regras específicas."
+   ]
+  },
+  "14-the-most-important-advice-in-thi": {
+   "body": [
+    "Taí, a coisa que eu mais quero que você lembre:",
+    "A melhor bike é a que você pedala.",
+    "Não é a que você pesquisa por seis meses. Não é a que você junta dinheiro pra comprar enquanto seu condicionamento vai pro saco. Não é a que o fórum diz que é o “mínimo” pra fazer mountain bike de verdade. É a que você de fato monta e sai pedalando.",
+    "Comecei a pedalar nas trilhas de Brasília numa hardtail de R$3.500 que qualquer esnobe de bike ia dar risada. Rodei 2.000 quilômetros nela. Passei pela FLONA, subi o Córrego do Ouro, enfrentei a lama da época das chuvas e a poeira da seca. Caí com ela, consertei, caí de novo, e amei cada quilômetro.",
+    "Não era a melhor bike. Era a *minha* bike, e ela me levou a lugares que mudaram a minha vida.",
+    "Arruma uma bike. Qualquer bike. E começa a pedalar."
+   ],
+   "heading": "O Conselho Mais Importante Deste Capítulo"
+  }
+ }
+}

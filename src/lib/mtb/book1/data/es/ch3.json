@@ -1,0 +1,160 @@
+{
+ "label": "Capítulo 3",
+ "title": "Lo Básico del Mountain Bike — Cómo Elegir Tu Bici",
+ "scenes": {
+  "00-mountain-biking-basics-choosing-": {
+   "body": [
+    "Ya viste las fotos. Ya leíste sobre los senderos, las cascadas, los atardeceres. Te convenciste. Quieres rodar en Brasília.",
+    "Ahora viene la pregunta que paraliza a casi todos: *¿Qué bici me compro?*",
+    "Te lo voy a hacer simple. No porque el tema no sea complejo — se han escrito libros enteros sobre cómo elegir una bici — sino porque darle demasiadas vueltas a esta decisión es la razón número uno por la que la gente nunca termina rodando. He visto amigos pasar seis meses investigando bicis mientras yo le metía 2.000 kilómetros a mi bici “suficientemente buena”. No seas esa persona.",
+    "Vamos a subirte a una bici."
+   ],
+   "heading": "Lo Básico del Mountain Bike — Cómo Elegir Tu Bici"
+  },
+  "01-mountain-bike-categories-what-s-": {
+   "body": [
+    "El mundo del mountain bike tiene una clasificación que parece diseñada por un comité de ingenieros que odia a la gente de marketing. Déjame simplificarla.",
+    "*Rígida (hardtail)*",
+    "Una rígida tiene suspensión delantera (una horquilla con amortiguación) pero no tiene suspensión trasera. El triángulo trasero es rígido — de ahí el nombre en inglés, “hard tail”, cola dura.",
+    "Por qué querrías una: - Más liviana que una doble suspensión del mismo precio - Más eficiente en las subidas — la energía de tu pedaleo se va hacia adelante, no a hacer rebotar el amortiguador trasero - Mecánica más simple = menos mantenimiento = menos cosas que se rompen - Te obliga a desarrollar mejor técnica (no puedes depender de la suspensión trasera para disimular tus errores) - Bastante más barata que una doble suspensión comparable",
+    "Por qué quizás no: - Menos cómoda en terreno rocoso y accidentado - Menos tracción en bajadas sueltas - Tu cuerpo absorbe todos los golpes que recibe la rueda trasera - En salidas largas y duras, el cansancio se acumula más rápido",
+    "Ideal para: Principiantes, ciclistas con presupuesto ajustado, quienes ruedan por condición física, corredores de XC, quienes andan en senderos más lisos"
+   ],
+   "heading": "Categorías de Mountain Bike: Qué Es Cada Cosa"
+  },
+  "02-full-suspension": {
+   "body": [
+    "Una bici de doble suspensión (en inglés le dicen “full-sus”) tiene suspensión delantera y un amortiguador trasero, conectados por un sistema de bieletas. Ambas ruedas pueden absorber impactos de forma independiente.",
+    "Por qué querrías una: - Muchísimo más cómoda en terreno accidentado - Mejor tracción en bajadas sueltas o rocosas - Perdona más los errores — la bici trabaja contigo - Menos fatiga física en salidas largas y técnicas - Más capaz en senderos avanzados",
+    "Por qué quizás no: - Más pesada - Más cara (bastante) - Mantenimiento más complejo - La suspensión trasera absorbe parte de la energía del pedaleo (el famoso “pedal bob”), aunque los diseños modernos lo minimizan - Puede ocultar una mala técnica — no aprendes a leer el terreno igual de bien",
+    "Ideal para: Ciclistas intermedios a avanzados, terreno rocoso y accidentado, enduro y trail, quienes priorizan la comodidad y las bajadas"
+   ],
+   "heading": "Doble Suspensión"
+  },
+  "03-gravel-adventure-bikes": {
+   "body": [
+    "No son mountain bikes tradicionales, pero merecen mención porque cada vez son más populares en Brasília. Las gravel son básicamente bicis de ruta con neumáticos más anchas, frenos de disco y una geometría más relajada. Están pensadas para *estradas de terra* (caminos de tierra), caminos forestales y senderos lisos.",
+    "Por qué podrías querer una: Si vas a rodar sobre todo por los muchos caminos de tierra y senderos anchos de Brasília en lugar de singletrack técnico, una gravel es más rápida y eficiente. Algunas de las rutas más largas de la red *Caminhos do Planalto Central* tienen tramos grandes que son perfectos para gravel.",
+    "Por qué quizás no: No están hechas para singletrack técnico. Lleva una gravel a un sendero rocoso de la FLONA y la vas a pasar mal."
+   ],
+   "heading": "Bicis Gravel/Aventura",
+   "tip": "Para el 90% de los ciclistas que llegan a Brasília, una rígida es la primera bici correcta. La mayoría de los senderos de aquí — sobre todo los de nivel principiante e intermedio — se disfrutan muchísimo en una buena rígida. Rodé todo mi primer año en una rígida y la pasé increíble. Guarda tu dinero para una doble suspensión cuando ya sepas que esto va en serio y qué tipo de rodada te gusta."
+  },
+  "04-understanding-suspension-travel": {
+   "body": [
+    "El recorrido de la suspensión se mide en milímetros (mm) y te dice cuánto puede comprimirse la horquilla o el amortiguador. Más recorrido = más amortiguación = más capacidad en terreno accidentado, pero también más peso y menos eficiencia al pedalear.",
+    "Aquí tienes una guía aproximada para los senderos de Brasília:"
+   ],
+   "heading": "Cómo Entender el Recorrido de la Suspensión"
+  },
+  "05-cont": {
+   "body": [
+    "Para Brasília, 100-130mm es el punto ideal. La mayoría de los senderos de aquí mezclan subidas y bajadas con obstáculos técnicos moderados. Una trail de 120mm es la navaja suiza — aguanta desde una *estrada de terra* (camino de tierra) tranquila hasta una bajada rocosa en la FLONA sin ser demasiada bici para el terreno."
+   ],
+   "table": {
+    "head": [
+     "Recorrido",
+     "Categoría",
+     "Ideal Para"
+    ],
+    "rows": [
+     [
+      "80-100mm",
+      "Cross-Country (XC)",
+      "Senderos lisos, caminos de tierra, competencias, salidas de condición física"
+     ],
+     [
+      "100-120mm",
+      "Trail",
+      "Rodada todoterreno, la mayoría de los senderos de Brasília"
+     ],
+     [
+      "130-150mm",
+      "All-Mountain/Enduro",
+      "Senderos técnicos y accidentados, bajadas grandes"
+     ],
+     [
+      "160mm+",
+      "Enduro/Downhill",
+      "Terreno extremo, bike parks"
+     ]
+    ]
+   }
+  },
+  "06-wheel-size": {
+   "body": [
+    "Las mountain bikes vienen en tres tamaños principales de rueda, y esto importa más de lo que crees:",
+    "29\" (rodado 29): El estándar actual. Las ruedas más grandes pasan sobre los obstáculos con más facilidad, mantienen mejor el impulso y dan más estabilidad a velocidad. La gran mayoría de las mountain bikes modernas vienen en 29“. Para el terreno ondulado de Brasília, con sus raíces, rocas y cruces de arroyo, 29” es lo ideal.",
+    "27.5\" (también llamado 650b): Un poco más pequeña, un poco más ágil. Popular entre ciclistas de menos de 170cm de estatura, o quienes priorizan el manejo rápido sobre el rodamiento. Vas a ver algunos ciclistas en 27.5\" en Brasília, y funciona bien.",
+    "Mullet (29\" adelante, 27.5\" atrás): Una configuración híbrida que combina la capacidad de pasar obstáculos de una rueda delantera 29\" con la agilidad de una trasera 27.5\". Cada vez más popular, sobre todo en bicis de enduro.",
+    "Mi recomendación: Ve por 29“. A menos que seas bastante más bajo que el promedio o tengas una razón específica para preferir ruedas más pequeñas, el estándar 29” es la elección correcta para el terreno de Brasília."
+   ],
+   "heading": "Tamaño de Rueda"
+  },
+  "07-what-to-spend-budget-reality": {
+   "body": [
+    "Hablemos de dinero. Voy a usar reales brasileños (R$), porque es con lo que vas a comprar si compras en Brasília, con su equivalente aproximado en dólares.",
+    "*Gama de entrada: R$2.000-5.000 (US$400-1.000)*",
+    "Qué obtienes: Una rígida de aluminio con suspensión básica, frenos de disco mecánicos y componentes de entrada. Marcas como GTS, Absolute, Oggi y Rava ofrecen opciones sólidas en este rango.",
+    "Evaluación honesta: Estas bicis te van a llevar a los senderos. No van a ser livianas, la suspensión no va a ser suave y los componentes habrá que cambiarlos antes. Pero funcionan. Conozco ciclistas que le meten más de 100 km por semana a bicis de este precio."
+   ],
+   "heading": "Cuánto Gastar: La Realidad del Presupuesto"
+  },
+  "08-mid-range-r-5-000-12-000-us-1-00": {
+   "body": [
+    "Qué obtienes: Una rígida de aluminio o carbono con mejor suspensión (horquillas de aire), frenos de disco hidráulicos y componentes confiables. O una doble suspensión de entrada. Aquí es donde rodar empieza a sentirse realmente bien. Marcas como Sense, Caloi, Audax y la serie Trail de Cannondale viven aquí.",
+    "Evaluación honesta: Este es el punto ideal para la mayoría. Una rígida de R$8.000 de una marca confiable maneja el 95% de los senderos de Brasília con soltura y dura años con un mantenimiento básico."
+   ],
+   "heading": "Gama Media: R$5.000-12.000 (US$1.000-2.500)"
+  },
+  "09-high-end-r-12-000-30-000-us-2-50": {
+   "body": [
+    "Qué obtienes: Cuadros de carbono, suspensión premium (Fox, RockShox), transmisiones de primer nivel (Shimano Deore XT/XTR, SRAM GX/X01) y plataformas de doble suspensión que son una revelación en terreno accidentado. Marcas como Specialized, Trek, Scott y Canyon en este nivel.",
+    "Evaluación honesta: Estas bicis son increíbles y, si tienes el presupuesto, vas a disfrutar cada salida. Pero no dejes que lo perfecto sea enemigo de lo bueno. Una bici de R$30.000 no te va a hacer tres veces mejor ciclista que una de R$10.000. Las piernas son las piernas."
+   ],
+   "heading": "Gama Alta: R$12.000-30.000+ (US$2.500-6.000+)",
+   "tip": "Si estás de visita en Brasília y no quieres comprar, varias tiendas rentan bicis para sendero. Brasília Bike Camp y algunas tiendas locales te pueden conseguir una bici de buena calidad por R$100-250 al día. Solo llama antes — la oferta es limitada. Pregunta en la *bicicletaria* (tienda de bicis) cerca de donde te hospedes."
+  },
+  "10-buying-in-bras-lia": {
+   "body": [
+    "Si vas a comprar una bici en Brasília, tienes varias opciones:",
+    "Tiendas de bicis locales: Brasília tiene una buena red de tiendas de bicis, concentradas sobre todo en Asa Norte y Lago Sul. La ventaja de una tienda local es que puedes probar la bici, ajustarla y crear una relación con un mecánico. Vas a pagar un poco más que en línea, pero el servicio lo vale.",
+    "Tiendas en línea: Sitios como Netshoes, Bike Plus y la compra directa al fabricante (Sense, Oggi, Absolute) pueden ahorrarte un 10-20%. La contra: no hay prueba, y el armado/ajuste corre por tu cuenta a menos que le pagues a una tienda.",
+    "Mercado de usadas: OLX, Mercado Livre y Facebook Marketplace tienen un mercado de bicis usadas muy activo en Brasília. Puedes encontrar verdaderas gangas — he visto doble suspensión de carbono que nuevas cuestan R$20.000+ vendiéndose usadas por R$8.000-12.000. El riesgo: necesitas saber qué estás mirando. Lleva a un amigo que sepa o haz que una tienda revise la bici antes de pagar."
+   ],
+   "heading": "Comprar en Brasília"
+  },
+  "11-bike-fit-matters": {
+   "body": [
+    "Compres lo que compres, haz que te la ajusten. Una bici de talla equivocada o mal ajustada convierte cada salida en un martirio de rodillas adoloridas, espalda cargada y manos dormidas. La mayoría de las tiendas de Brasília hacen un ajuste básico cuando compras, y algunas ofrecen servicio profesional de *bike fit* por R$200-500.",
+    "Lo básico: parado sobre el tubo superior, debes tener 5-10cm de espacio libre. Sentado, con el talón en el pedal en el punto más bajo de la pedalada, la pierna debe quedar casi completamente extendida. Pedaleando con la planta del pie sobre el pedal, la rodilla debe quedar ligeramente flexionada."
+   ],
+   "heading": "El Ajuste de la Bici Importa"
+  },
+  "12-electric-mountain-bikes-e-mtbs": {
+   "body": [
+    "No puedo escribir un capítulo sobre bicis en 2026 sin mencionar las e-MTB, porque ahora están en todas partes.",
+    "Las mountain bikes eléctricas usan un motor (normalmente central, montado en el eje de pedalier) para asistir tu pedaleo. No andan solas — igual tienes que pedalear — pero el motor multiplica tu esfuerzo, haciendo las subidas más fáciles y las salidas largas más accesibles.",
+    "A favor de las e-MTB en Brasília: Los senderos aquí tienen MUCHA subida. Si no estás en tu mejor forma, una e-MTB te abre senderos que de otro modo te destrozarían. También son geniales para quienes se recuperan de lesiones, ciclistas mayores que quieren seguirle el ritmo al grupo y cualquiera que solo quiera rodar más y sufrir menos.",
+    "En contra: Los puristas te van a molestar (ignóralos). Son más pesadas — 20-25 kg contra 12-15 kg de una bici normal — lo que las hace más difíciles de manejar en tramos técnicos. Y son caras: una e-MTB decente empieza en R$15.000 y sube rápido."
+   ],
+   "heading": "Mountain Bikes Eléctricas (e-MTB)"
+  },
+  "13-cont": {
+   "body": [
+    "Mi opinión: Cero juicio. Si una e-MTB te lleva a los senderos, es una buena bici. Solo ten en cuenta que algunas rodadas organizadas y carreras separan las categorías e-MTB y tradicional, y algunos grupos de sendero tienen reglas específicas."
+   ]
+  },
+  "14-the-most-important-advice-in-thi": {
+   "body": [
+    "Aquí está, lo que más quiero que recuerdes:",
+    "La mejor bici es la que usas.",
+    "No la que investigas durante seis meses. No la que ahorras para comprar mientras tu condición física se va al piso. No la que el foro dice que es lo “mínimo” para hacer mountain bike de verdad. La que de verdad te montas y sales a rodar.",
+    "Empecé a rodar los senderos de Brasília en una rígida de R$3.500 de la que cualquier snob de las bicis se habría reído. Le metí 2.000 kilómetros. La llevé por la FLONA, subí el Córrego do Ouro, pasé por el lodo de la temporada de lluvias y el polvo de la temporada seca. Me caí con ella, la arreglé, me volví a caer, y amé cada kilómetro.",
+    "No era la mejor bici. Era *mi* bici, y me llevó a lugares que me cambiaron la vida.",
+    "Consigue una bici. Cualquier bici. Y empieza a rodar."
+   ],
+   "heading": "El Consejo Más Importante de Este Capítulo"
+  }
+ }
+}

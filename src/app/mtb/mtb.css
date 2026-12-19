@@ -220,3 +220,10 @@
 .mtb-facts div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .mtb-map__center { transform: translate(-50%, 60%); background: rgba(243, 227, 201, .85); padding: 0 .25rem; }
 .mtb-map__list button > span { flex: 1; min-width: 0; }
+
+/* Wide content (tables) scrolls inside its own box; nothing may widen the page on phones. */
+.mtb-scene > * { min-width: 0; max-width: min(34rem, 100%); }
+.mtb-scene--trail > .mtb-caption { max-width: min(38rem, 100%); }
+.mtb-scene--title > .mtb-caption { max-width: min(44rem, 100%); }
+@media (min-width: 700px) and (max-width: 1100px) { .mtb-scene > .mtb-caption, .mtb-scene > .mtb-director { max-width: min(40rem, 100%); } }
+.mtb-root { overflow-x: clip; }

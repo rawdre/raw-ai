@@ -1,0 +1,162 @@
+{
+ "label": "",
+ "title": "Páginas Finales",
+ "scenes": {
+  "00-acknowledgments": {
+   "body": [
+    "Ningún libro es una rodada en solitario.",
+    "Primero, a la comunidad de mountain bike de Brasília — los ciclistas, constructores de senderos, organizadores de eventos y guerreros de fin de semana que convirtieron el cerrado en uno de los grandes destinos de ciclismo de Brasil. Ustedes construyeron esta escena con sudor, pasión y una cantidad absurda de mensajes de WhatsApp. Este libro existe gracias a ustedes.",
+    "A Rebas do Cerrado — por mapear los senderos, organizar las rodadas, mantener las rutas y ser el tejido que conecta al MTB en el DF. Lo que hacen por esta comunidad no tiene medida.",
+    "A los constructores y mantenedores de senderos — las personas que llegan con palas y machetes para abrir rutas, poner señalización y mantener los senderos rodables en temporadas de lluvia y de sequía. Ustedes son los héroes anónimos.",
+    "A las tiendas de bicis de Brasília — por arreglar nuestras bicis a horas imposibles, patrocinar eventos y ser la sala de estar de nuestra comunidad."
+   ],
+   "heading": "Agradecimientos"
+  },
+  "01-cont": {
+   "body": [
+    "A mi familia — por entender cuando desaparezco al amanecer un sábado y regreso cubierto de tierra roja, sonriendo como tonto. Por tolerar las bicis en la sala, el equipo en el garaje y las interminables historias de senderos en la cena. Su paciencia es mi mayor lujo.",
+    "A la propia Brasília — la ciudad que me sorprendió. Me fui de Brasil siendo joven y volví dieciséis años después para descubrir que el lugar que había pasado por alto se había convertido en el lugar que más amo. El cerrado se ganó mi devoción un sendero a la vez.",
+    "Y a ti, lector — por tomar este libro, por tener curiosidad sobre esta ciudad extraña y hermosa, y por querer explorarla sobre dos ruedas. Espero que estas páginas te sirvan bien en el sendero.",
+    "*Valeu, galera.* Gracias a todos."
+   ]
+  },
+  "02-about-the-author": {
+   "body": [
+    "André Raw es ciclista, emprendedor y orgulloso *brasiliense* (habitante de Brasília) por elección. Nacido en Brasil, pasó dieciséis años viviendo en Estados Unidos — ocho en Massachusetts y ocho en Florida — antes de regresar a Brasília, donde hoy vive en Grande Colorado, en la región de Fercal, a las puertas de algunos de los mejores senderos del DF.",
+    "André rueda todo el año, registrando rutas de 17 a más de 46 kilómetros por el cerrado, la FLONA y el campo que rodea Brasília. Es miembro activo de la comunidad local de MTB, asiduo de las rodadas grupales y los eventos, y defensor del acceso a los senderos y del cuidado del medio ambiente.",
+    "Cuando no está sobre una bici, André maneja un negocio de catering y pasa demasiado tiempo discutiendo sobre presión de neumáticos en internet.",
+    "*Mountain Biking in Brasília: The Ultimate Guide* es su primer libro — nacido de una frustración simple: no existía ningún recurso en inglés sobre el increíble ciclismo de montaña del DF, y de un profundo amor por el paisaje y la comunidad que lo hacen especial."
+   ],
+   "heading": "Sobre el Autor"
+  },
+  "03-cont": {
+   "body": [
+    "Sigue las rodadas de André en Strava y conecta en Instagram para ver actualizaciones de senderos, crónicas de salidas y alguna que otra foto de atardecer que te hará comprar un vuelo a Brasília."
+   ]
+  },
+  "04-cont": {
+   "body": [
+    "*Las distancias y dificultades son aproximadas. Las condiciones de los senderos varían según la temporada. Siempre verifica las condiciones actuales antes de rodar.*"
+   ],
+   "table": {
+    "head": [
+     "Sendero",
+     "Distancia",
+     "Dificultad",
+     "Lo Destacado"
+    ],
+    "rows": [
+     [
+      "FLONA Rota 1",
+      "5 km",
+      "Principiante",
+      "Introducción suave, bien señalizada"
+     ],
+     [
+      "FLONA Rota 2",
+      "12 km",
+      "Principiante",
+      "Cruces de arroyos, paisaje de cerrado"
+     ],
+     [
+      "FLONA Rota 3",
+      "18 km",
+      "Intermedio",
+      "Bosque de galería, terreno variado"
+     ],
+     [
+      "FLONA Rota 4",
+      "25 km",
+      "Intermedio",
+      "Desnivel positivo, vistas espectaculares"
+     ],
+     [
+      "FLONA Rota 5",
+      "32 km",
+      "Avanzado",
+      "Singletrack técnico, tramos remotos"
+     ],
+     [
+      "FLONA Rota 6",
+      "38 km",
+      "Avanzado",
+      "Compromiso de día completo, acceso a cascada"
+     ],
+     [
+      "FLONA Rota 7",
+      "44 km",
+      "Experto",
+      "El desafío máximo de la FLONA"
+     ],
+     [
+      "Córrego do Ouro",
+      "48 km",
+      "Difícil",
+      "980 m de desnivel, salida en CIPLAN/Fercal"
+     ],
+     [
+      "Catingueiro",
+      "27 km",
+      "Moderado",
+      "Entrenamiento de resistencia, salida en Vila Boa Vista"
+     ],
+     [
+      "Trilha 3 Riachos",
+      "~30 km",
+      "Exigente",
+      "Cortes profundos en el cerrado, Sobradinho II"
+     ],
+     [
+      "Trilha União",
+      "45 km",
+      "Avanzado",
+      "Conecta la FLONA con la Serrinha do Paranoá"
+     ],
+     [
+      "Trilha Olaria",
+      "41 km",
+      "Moderado",
+      "Fazenda Xangui, Cachoeira Três Quedas"
+     ],
+     [
+      "Trilha Pé D’Serra",
+      "100 km",
+      "Experto",
+      "Circuito épico alrededor de Brazlândia"
+     ],
+     [
+      "Parque Nacional trails",
+      "7-10 km",
+      "Intermedio-Avanzado",
+      "Fauna silvestre, paisajes icónicos"
+     ]
+    ]
+   }
+  },
+  "05-useful-portuguese-phrases-for-th": {
+   "body": [
+    "Saludos y Básicos - *Bora pedalar!* — ¡Vamos a rodar! - *E aí, beleza?* — ¿Qué onda, todo bien? - *Valeu!* — ¡Gracias! (informal) - *Obrigado / Obrigada* — Gracias (si lo dice un hombre / una mujer) - *Com licença* — Con permiso (para pasar a alguien) - *Bom pedal!* — ¡Buena rodada!",
+    "En el Sendero - *Trilha* — Sendero - *Subida* — Subida / cuesta arriba - *Descida* — Bajada / cuesta abajo - *Morrinho* — Lomita - *Atoleiro* — Lodazal - *Cachoeira* — Cascada - *Córrego / Riacho* — Arroyo / riachuelo - *Ponte* — Puente - *Porteira* — Portón de finca - *Curva* — Curva",
+    "Emergencias y Ayuda - *Preciso de ajuda* — Necesito ayuda - *Estou perdido/a* — Estoy perdido/a - *Tem água?* — ¿Tienes agua? - *Furou o pneu* — Se me pinchó el neumático - *Quebrou a corrente* — Se me rompió la cadena - *Cadê a saída?* — ¿Dónde está la salida?"
+   ],
+   "heading": "Frases Útiles en Portugués para el Sendero"
+  },
+  "06-cont": {
+   "body": [
+    "En la Tienda de Bicis - *Câmara de ar* — Cámara - *Pneu* — Llanta - *Freio* — Freno - *Câmbio* — Desviador - *Corrente* — Cadena - *Suspensão* — Horquilla de suspensión - *Revisão* — Afinación / servicio",
+    "Después de Rodar - *Cerveja gelada, por favor* — Una cerveza fría, por favor - *Que trilha incrível!* — ¡Qué sendero increíble! - *Tô destruído/a* — Estoy destrozado/a (agotado) - *Confraternização* — Convivio / celebración - *Churrasco* — Asado"
+   ]
+  },
+  "07-resources-links": {
+   "body": [
+    "Información de Senderos - Rebas do Cerrado — pedal.rebas.com.br - Wikiloc (busca “Brasília MTB”) — wikiloc.com - Caminhos do Planalto Central — caminhosdoplanaltocentral.com.br - FLONA de Brasília (oficial) — gov.br/icmbio",
+    "Apps - Strava — strava.com - Wikiloc — wikiloc.com - Komoot — komoot.com - TrailForks — trailforks.com",
+    "Eventos - Desafio das Capivaras — síguelo en Instagram para las novedades de cada año - BSB500 — bsb500.com.br - Ticket Sports (inscripción a eventos) — ticketsports.com.br",
+    "Comunidad - Rebas do Cerrado (Instagram y grupos de WhatsApp) - Grupos de MTB de Brasília en Facebook y WhatsApp - Tableros de anuncios y redes sociales de las tiendas de bicis locales",
+    "Mapas y Navegación - Tracks GPS de Wikiloc para todos los senderos principales del DF - Vista satelital de Google Maps para planear rutas - Guía de Senderos de Fercal: *Trilhando o Caminho da Beleza e do Turismo Local* (Instituto Urucuia, 2025)",
+    "Emergencias - SAMU (ambulancia): 192 - Bombeiros (bomberos/rescate): 193 - ICMBio (emergencias en parques): consulta los avisos locales al inicio de los senderos"
+   ],
+   "heading": "Recursos y Enlaces"
+  }
+ }
+}

@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import { ASSETS } from "./assets";
 import { BOOK1_ART, BOOK1_CHAPTERS, BOOK1_EN as EN } from "./book1/chapters";
 import { chapterText, parseInline, parseLang } from "./i18n";
+import { BOOK1_ES, BOOK1_PT } from "./book1/translations";
 import { LANGS } from "./types";
 
 const PUBLIC = join(process.cwd(), "public");
@@ -32,6 +33,23 @@ describe("Book 1 content", () => {
 
   it("titles every chapter in all three languages", () => {
     for (const ch of BOOK1_CHAPTERS) for (const l of LANGS) expect(ch.title[l].trim(), `${ch.id}/${l}`).not.toBe("");
+  });
+});
+
+describe("translations", () => {
+  const shape = (x: unknown): unknown =>
+    Array.isArray(x) ? x.map(shape) : x && typeof x === "object" ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, shape(v)])) : typeof x;
+
+  it.each([["pt", BOOK1_PT], ["es", BOOK1_ES]] as const)("%s has every chapter with the same scenes and structure as English", (_l, book) => {
+    for (const ch of BOOK1_CHAPTERS) {
+      expect(book[ch.id], ch.id).toBeDefined();
+      expect(shape(book[ch.id]), ch.id).toEqual(shape(EN[ch.id]));
+    }
+  });
+
+  it("never leaves an unbalanced italic marker", () => {
+    const strings = (x: unknown): string[] => (typeof x === "string" ? [x] : Array.isArray(x) ? x.flatMap(strings) : x && typeof x === "object" ? Object.values(x).flatMap(strings) : []);
+    for (const book of [EN, BOOK1_PT, BOOK1_ES]) for (const s of strings(book)) expect((s.match(/\*/g) ?? []).length % 2, s).toBe(0);
   });
 });
 

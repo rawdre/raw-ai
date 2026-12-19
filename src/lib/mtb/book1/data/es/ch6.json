@@ -1,0 +1,367 @@
+{
+ "label": "Capítulo 6",
+ "title": "Guía de Senderos — Senderos para Principiantes",
+ "scenes": {
+  "00-trail-guide-beginner-trails": {
+   "body": [
+    "Aquí es donde empieza todo.",
+    "Olvida lo que has visto en YouTube — los drops desde acantilados, los rock gardens, los ciclistas saliendo disparados de rampas mientras los fotógrafos capturan la perfección en el aire. Ahí no empieza el mountain bike. El mountain bike empieza en un camino de terracería con una pendiente suave, un poco de grava y la sensación de que estás dejando atrás el pavimento — y lo ordinario.",
+    "Brasília tiene algunos de los mejores senderos para principiantes que he rodado en cualquier parte. Lo bastante anchos para sentirte seguro, lo bastante bonitos para sentirte recompensado y con el reto justo para sentir que lograste algo. En estos senderos me enamoré de este deporte. Quizá sea donde te enamores tú también."
+   ],
+   "heading": "Guía de Senderos — Senderos para Principiantes"
+  },
+  "01-how-to-read-the-trail-descriptio": {
+   "body": [
+    "Cada sendero de este libro sigue un formato estándar:",
+    "También incluyo mi calificación personal — una evaluación totalmente subjetiva y parcial, basada en cuánto disfruté la rodada y en qué tan probable es que arrastre a mis amigos hasta ahí."
+   ],
+   "heading": "Cómo Leer las Descripciones de los Senderos",
+   "list": [
+    "Distancia: Distancia total de la rodada en kilómetros",
+    "Desnivel positivo: Total de subida en metros",
+    "Dificultad: Principiante / Intermedio / Avanzado",
+    "Tiempo: Tiempo estimado de rodada (sin contar paradas)",
+    "Superficie: Sobre qué vas a rodar",
+    "Agua: ¿Hay agua disponible en el sendero?",
+    "GPS del punto de salida: Coordenadas de inicio",
+    "Mejor temporada: Cuándo está el sendero en su mejor momento",
+    "Lo mejor: Los mejores momentos de la rodada"
+   ]
+  },
+  "02-trail-1-flona-rota-1-circuito-in": {
+   "body": [
+    "*La Rodada*",
+    "La FLONA — la *Floresta Nacional de Brasília* (Bosque Nacional de Brasília) — es la joya de la corona del sistema de senderos de Brasília, y la Rota 1 es la puerta de entrada.",
+    "Este circuito de 5 kilómetros está diseñado especialmente para principiantes y familias. El sendero sigue brechas cortafuego anchas de tierra compactada entre vegetación clásica de cerrado, con pendientes suaves que nunca se ponen lo bastante empinadas como para asustar. Cada cruce tiene señalización con el número de ruta, el nivel de dificultad y las distancias. Los códigos QR en los postes enlazan a tracks GPS que puedes seguir en tu celular.",
+    "Lo bonito de la Rota 1 no es el reto técnico — no lo hay. Lo bonito es el *cerrado* en sí. A los pocos minutos de salir, estás rodeado de árboles retorcidos de *pau-terra*, pastos dorados y esa tierra roja tan característica que le da su personalidad a la región. Mantén la vista arriba: los tucanes rondan las orillas del bosque de galería, y he visto capibaras en los cruces de arroyo incluso en este circuito corto.",
+    "Aquí traigo a todas mis visitas en su primera rodada. Sin excepción."
+   ],
+   "heading": "Sendero 1: FLONA Rota 1 — Circuito Iniciante",
+   "tip": "Llega temprano — antes de las 7:00 AM los fines de semana. La FLONA se llena, y la luz de la mañana en el cerrado es increíblemente hermosa. El aire está fresco, los pájaros están activos y tendrás el sendero casi para ti solo. Además, terminarás antes de que el calor llegue a su punto máximo.",
+   "rating": "⭐⭐⭐⭐ — *La primera rodada perfecta en Brasília*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "5 km"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~80m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Principiante"
+    },
+    {
+     "label": "Tiempo",
+     "value": "30-45 minutos"
+    },
+    {
+     "label": "Superficie",
+     "value": "Camino de tierra compactada, algo de grava"
+    },
+    {
+     "label": "Agua",
+     "value": "No hay agua en el sendero; lleva la tuya"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.748, -47.955 (entrada principal de la FLONA, lado de Lago Oeste)"
+    },
+    {
+     "label": "Mejor temporada",
+     "value": "Todo el año (algo de lodo en pleno temporal de lluvias)"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Inmersión en el cerrado, señalización profesional, fauna"
+    }
+   ]
+  },
+  "03-trail-2-parque-da-cidade-sarah-k": {
+   "body": [
+    "*La Rodada*",
+    "Con 420 hectáreas, el *Parque da Cidade* (Parque de la Ciudad) es uno de los parques urbanos más grandes de América Latina, y está atravesado por caminos que son una introducción perfecta y tranquila al ciclismo fuera del pavimento.",
+    "El parque combina caminos pavimentados y senderos de tierra, con un terreno de lomas suaves apto para principiantes absolutos y familias con niños. La icónica *Torre de TV* (Torre de Televisión) es un punto de referencia constante, así que no hay forma de perderse. Hay bebederos por todas partes, *lanchonetes* (puestos de comida rápida) repartidas por el parque, y el ambiente en las mañanas de fin de semana es pura alegría brasileña — corredores, ciclistas, familias con niños, perros, *forró* sonando en la altavoz de alguien.",
+    "Esto no es mountain bike en plena naturaleza. Pero si nunca has rodado fuera del pavimento, este es el lugar para agarrar confianza antes de ir al cerrado."
+   ],
+   "heading": "Sendero 2: Parque da Cidade Sarah Kubitschek — Rodada Urbana",
+   "rating": "⭐⭐⭐ — *No es realmente mountain bike, pero es una gran introducción al ciclismo en Brasília*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "5-15 km (varios circuitos)"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "Mínimo (50-100m)"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Principiante"
+    },
+    {
+     "label": "Tiempo",
+     "value": "30-90 minutos según la ruta"
+    },
+    {
+     "label": "Superficie",
+     "value": "Mixta — caminos pavimentados y tierra compactada"
+    },
+    {
+     "label": "Agua",
+     "value": "Bebederos y vendedores en el parque"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.802, -47.913 (entrada principal del parque, Asa Sul)"
+    },
+    {
+     "label": "Mejor temporada",
+     "value": "Todo el año"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Ubicación céntrica, ideal para familias, vistas de la Torre de TV"
+    }
+   ]
+  },
+  "04-trail-3-lago-parano-circuit-the-": {
+   "body": [
+    "*La Rodada*",
+    "El Lago Paranoá es el lago artificial que ocupa el centro del *Plano Piloto* (Plan Piloto) de Brasília, y rodar alrededor de partes de él es una de las grandes experiencias ciclistas de la ciudad.",
+    "La vuelta completa al lago mide aproximadamente 80 kilómetros, pero varias rutas más cortas te permiten disfrutar de la orilla sin dedicarle el día entero. El tramo más popular para principiantes recorre la orilla este, donde una mezcla de caminos de tierra y senderos ofrece vistas del agua, del puente Ponte JK y — si tomas el tramo correcto — del Palácio da Alvorada, la residencia oficial del presidente.",
+    "El terreno es suave, con cambios de altitud muy ligeros. La superficie es principalmente tierra compactada y grava, con algunos tramos pavimentados. Hay sombra de árboles en partes de la ruta, y nunca estás lejos de la civilización — restaurantes, gasolineras y *quiosques* (quioscos) salpican la orilla.",
+    "Esta es una rodada por las vistas, no por el reto. Hazla al atardecer para la experiencia completa."
+   ],
+   "heading": "Sendero 3: Circuito del Lago Paranoá — La Vuelta por la Orilla",
+   "tip": "El tramo cerca de la Ermida Dom Bosco — una pequeña capilla en la orilla sur del lago — tiene una de las mejores vistas del atardecer en Brasília. Calcula tu rodada para llegar ahí a la hora dorada. La combinación del lago, el cielo y los edificios de Niemeyer a lo lejos vale mil fotos.",
+   "rating": "⭐⭐⭐⭐ — *La rodada fácil más escénica de la ciudad*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "14-25 km (según la variante de la ruta)"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~150-250m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Principiante a Principiante+"
+    },
+    {
+     "label": "Tiempo",
+     "value": "1-2 horas"
+    },
+    {
+     "label": "Superficie",
+     "value": "Camino de tierra, algo de pavimento, sendero compactado"
+    },
+    {
+     "label": "Agua",
+     "value": "Restaurantes y gasolineras cerca del lago"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.823, -47.847 (varios puntos de acceso alrededor del lago)"
+    },
+    {
+     "label": "Mejor temporada",
+     "value": "Todo el año"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Vistas del lago, Ponte JK, Palácio da Alvorada, terreno casi plano"
+    }
+   ]
+  },
+  "05-trail-4-flona-rota-2-stepping-up": {
+   "body": [
+    "*La Rodada*",
+    "Si la Rota 1 es tu primera cita con el cerrado de Brasília, la Rota 2 es cuando te enamoras.",
+    "Esta ruta de 12 kilómetros usa la misma red de senderos, pero se adentra más en el área de conservación de la FLONA. Seguirás rodando sobre todo por caminos de tierra, pero algunos tramos de sendero más angosto te presentan la sensación del *singletrack* — un sendero con el ancho justo para una bici, serpenteando entre vegetación que te roza el manubrio.",
+    "El desnivel sigue siendo modesto, unos 180 metros, pero sentirás las subidas más que en la Rota 1. Las bajadas son divertidas sin dar miedo — pendientes suaves sobre tierra compactada donde puedes practicar a mantener la velocidad y a leer el sendero."
+   ],
+   "heading": "Sendero 4: FLONA Rota 2 — Subiendo de Nivel",
+   "rating": "⭐⭐⭐⭐⭐ — *La rodada que te engancha*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "12 km"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~180m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Principiante+"
+    },
+    {
+     "label": "Tiempo",
+     "value": "1-1.5 horas"
+    },
+    {
+     "label": "Superficie",
+     "value": "Camino de tierra y singletrack compactado"
+    },
+    {
+     "label": "Agua",
+     "value": "No hay agua en el sendero"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.748, -47.955 (entrada principal de la FLONA)"
+    },
+    {
+     "label": "Mejor temporada",
+     "value": "Mayo-noviembre (puede haber lodo con lluvias fuertes)"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Inmersión más larga en el cerrado, fauna, primera probada de singletrack"
+    }
+   ]
+  },
+  "06-cont": {
+   "body": [
+    "Aquí es donde el cerrado realmente se abre. La ruta pasa por varias zonas de vegetación: *campo limpo* (pastizal abierto) en las crestas con vistas amplias, bosque denso de *cerradão* en los valles y una preciosa *mata de galeria* (bosque de galería) cerca de los cruces de arroyo. Aquí es más común ver fauna — he visto venados, tucanes y una vez una pareja de guacamayos jacintos que me hizo frenar en seco."
+   ]
+  },
+  "07-trail-5-catingueiro-beginner-var": {
+   "body": [
+    "*La Rodada*",
+    "Catingueiro es técnicamente un sendero intermedio (la versión completa de 27 kilómetros está en el Capítulo 7), pero los primeros 15 kilómetros se pueden rodar como una ruta independiente de nivel principiante+ que se mantiene en los caminos de tierra más anchos y menos técnicos.",
+    "Saliendo de Vila Boa Vista, la ruta sigue *estradas de terra* (caminos de terracería) entre cerrado ondulado y tierras de cultivo. No hay nada técnicamente difícil — sin rock gardens, sin singletrack importante, sin bajadas empinadas. Lo que sí hay: subida honesta, paisajes hermosos y el tipo de rodada que construye la base de resistencia que vas a necesitar para aventuras más grandes.",
+    "Esta es una rodada de entrenamiento, no de destino. Es a donde vas para sumar kilómetros y fortalecer las piernas para los senderos que vienen."
+   ],
+   "heading": "Sendero 5: Catingueiro (Variante para Principiantes)",
+   "rating": "⭐⭐⭐ — *Trabajo honesto sobre tierra honesta*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "15 km (versión corta)"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~250m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Principiante+ (la versión corta evita los tramos más difíciles)"
+    },
+    {
+     "label": "Tiempo",
+     "value": "1-1.5 horas"
+    },
+    {
+     "label": "Superficie",
+     "value": "Camino de tierra, grava compactada"
+    },
+    {
+     "label": "Agua",
+     "value": "No hay agua en el sendero"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.585, -47.845 (concentração Vila Boa Vista)"
+    },
+    {
+     "label": "Mejor temporada",
+     "value": "Mayo-octubre"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Cerrado ondulado, paisaje rural, ideal para ganar resistencia"
+    }
+   ]
+  },
+  "08-trail-6-parque-vivencial-do-lago": {
+   "body": [
+    "*La Rodada*",
+    "Escondido en la zona residencial de Lago Norte, este pequeño parque ofrece una red de senderos que serpentean por un cerrado junto a humedales. Los senderos son casi todos planos, con buena sombra y tranquilos — un mundo aparte de la ciudad, aunque está a minutos de supermercados y restaurantes.",
+    "No es un sendero por el que valga la pena cruzar todo Brasília, pero si vives cerca o quieres una rodada rápida y fácil sin manejar hasta la FLONA, es perfecto. La observación de aves es sorprendentemente buena, con garzas, martines pescadores y, de vez en cuando, un *socó* (garza tigre) en las zonas pantanosas.",
+    "Ojo con las zonas de arena, sobre todo en temporada seca — pueden atrapar tu rueda delantera si no las esperas."
+   ],
+   "heading": "Sendero 6: Parque Vivencial do Lago Norte",
+   "rating": "⭐⭐⭐ — *Una escapada agradable sin salir de la ciudad*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "8 km (opciones de circuito)"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~100m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Principiante"
+    },
+    {
+     "label": "Tiempo",
+     "value": "45-60 minutos"
+    },
+    {
+     "label": "Superficie",
+     "value": "Tierra compactada, algo de arena"
+    },
+    {
+     "label": "Agua",
+     "value": "No hay agua en el sendero"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.724, -47.843 (entrada del parque, Lago Norte)"
+    },
+    {
+     "label": "Mejor temporada",
+     "value": "Mayo-septiembre (arena/lodo en temporada de lluvias)"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Paisaje de humedales, observación de aves, cerca de la zona residencial de Lago Norte"
+    }
+   ]
+  },
+  "09-general-tips-for-beginner-riders": {
+   "body": [
+    "*Sal Temprano*",
+    "En Brasília, las mejores horas para rodar son de 6:00 a 10:00 AM. La temperatura es más fresca, la luz es hermosa y los senderos están menos llenos. Al mediodía, el sol pega con todo. Para las 2:00 PM en temporada seca, vas a sentir que estás rodando dentro de un horno."
+   ],
+   "heading": "Consejos Generales para Principiantes"
+  },
+  "10-ride-with-someone": {
+   "body": [
+    "Tus primeras rodadas en sendero deberían ser con un ciclista experimentado o con un grupo. Te mostrarán la ruta, te avisarán de los peligros y te ayudarán si algo sale mal. Únete a una rodada grupal para principiantes con Rebas do Cerrado o pregunta en tu tienda de bicis local — alguien te llevará con mucho gusto."
+   ],
+   "heading": "Rueda Acompañado"
+  },
+  "11-walk-when-you-need-to": {
+   "body": [
+    "No hay ninguna vergüenza en bajarte y caminar un tramo que sientes por encima de tu nivel. Todos los ciclistas avanzados de Brasília caminaron tramos cuando estaban empezando. El sendero no te juzga. Empuja tu bici cuesta arriba, vuelve a montarte arriba y disfruta la bajada."
+   ],
+   "heading": "Camina Cuando lo Necesites"
+  },
+  "12-celebrate-small-wins": {
+   "body": [
+    "La primera vez que ruedas 10 kilómetros completos sin parar. La primera vez que cruzas un arroyo sin poner el pie en el suelo. La primera vez que ves una ruta de 20 kilómetros y piensas “yo puedo con eso”. Esos son logros. Celébralos. Ya eres ciclista de montaña."
+   ],
+   "heading": "Celebra las Pequeñas Victorias",
+   "tip": "Después de tus primeras rodadas, te van a doler partes que ni sabías que existían. La *bunda* (los glúteos), los antebrazos, la espalda baja. Es normal. Mejora rápido — para la quinta o sexta rodada, el dolor se va y empiezas a sentir la bici como una extensión de tu cuerpo. Aguanta la primera semana. Te prometo que vale la pena."
+  },
+  "map": {
+   "heading": "El Mapa de Senderos",
+   "body": [
+    "Todos los senderos de este libro, según dónde empiezan. Toca un marcador para ir a él."
+   ]
+  },
+  "quiz": {
+   "heading": "¿Qué Sendero Es para Ti?",
+   "body": [
+    "Cuatro preguntas. Un sendero para empezar."
+   ]
+  }
+ }
+}

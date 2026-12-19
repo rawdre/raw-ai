@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { BOOK1_ART, BOOK1_CHAPTERS, BOOK1_EN } from "@/lib/mtb/book1/chapters";
+import { BOOK1_ES, BOOK1_PT } from "@/lib/mtb/book1/translations";
 import { chapterText, HTML_LANG, LANG_LABEL, parseLang, UI } from "@/lib/mtb/i18n";
 import { LANGS, type Lang } from "@/lib/mtb/types";
 import { SITE_VERSION } from "@/lib/version";
@@ -9,7 +10,7 @@ import { Backdrop } from "./Backdrop";
 import { SceneCard } from "./SceneCard";
 import { SeasonToggle, TrailMap, TrailQuiz } from "./Widgets";
 
-const BOOKS = { en: BOOK1_EN };
+const BOOKS = { en: BOOK1_EN, pt: BOOK1_PT, es: BOOK1_ES };
 const LANG_KEY = "mtb-lang";
 
 function readStoredLang(): string | null {
@@ -19,10 +20,10 @@ function storeLang(l: Lang) {
   try { localStorage.setItem(LANG_KEY, l); } catch { /* private mode: the choice just isn't remembered */ }
 }
 
-function widgetFor(widget: string | undefined, setBg: (bg: string | null) => void) {
-  if (widget === "map") return <TrailMap />;
-  if (widget === "quiz") return <TrailQuiz />;
-  if (widget === "seasons") return <SeasonToggle onChange={setBg} />;
+function widgetFor(widget: string | undefined, lang: Lang, setBg: (bg: string | null) => void) {
+  if (widget === "map") return <TrailMap lang={lang} />;
+  if (widget === "quiz") return <TrailQuiz lang={lang} />;
+  if (widget === "seasons") return <SeasonToggle lang={lang} onChange={setBg} />;
   return undefined;
 }
 
@@ -122,7 +123,7 @@ export function MtbReader() {
           <div key={`${s.ch.id}-${s.art.id}`} id={s.art.kind === "chapter" || s.art.kind === "title" ? s.ch.id : `${s.ch.id}-${s.art.id}`}>
             <SceneCard
               index={i} art={s.art} text={s.text} lang={lang} chapterLabel={s.label} fallback={s.fallback} director={director}
-              widget={widgetFor(s.art.widget, (bg) => setBgOverride((o) => (bg ? { ...o, [i]: bg } : o)))}
+              widget={widgetFor(s.art.widget, lang, (bg) => setBgOverride((o) => (bg ? { ...o, [i]: bg } : o)))}
             />
           </div>
         ))}

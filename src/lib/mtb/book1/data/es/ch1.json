@@ -1,0 +1,129 @@
+{
+ "label": "Capítulo 1",
+ "title": "Por Qué Brasília Es un Paraíso del MTB",
+ "scenes": {
+  "climb": {
+   "heading": "Por Qué Brasília Es un Paraíso del MTB",
+   "body": [
+    "Hay un momento en cada salida que hace que todo valga la pena.",
+    "Para mí, llega unos cuarenta minutos después de empezar la subida saliendo de Fercal, cuando el sendero corona una cresta de piedra caliza y todo el Planalto Central se abre debajo de ti. El cerrado se extiende en todas direcciones, un mar ondulado de árboles retorcidos, pastos dorados y tierra roja que parece latir de calor. Y por encima de todo, ese cielo. Ese cielo de Brasília imposible, enorme, en llamas.",
+    "Estás ahí parado sobre la bici, con el pecho agitado y el sudor goteándote de la barbilla sobre la tierra roja, y piensas: *¿Cómo es que nadie conoce este lugar?*",
+    "Esa pregunta es la razón de que exista este libro."
+   ]
+  },
+  "secret": {
+   "heading": "La Capital Secreta",
+   "body": [
+    "Déjame contarte lo que la mayoría de la gente cree saber sobre Brasília.",
+    "Saben que es la capital de Brasil. Saben que se construyó en los años sesenta, levantada de la nada en medio del *cerrado* (sabana), diseñada por Oscar Niemeyer y Lúcio Costa para que desde el aire pareciera un avión. Saben que está llena de políticos y burócratas.",
+    "Y ahí se acaba lo que saben."
+   ]
+  },
+  "unknown": {
+   "body": [
+    "Lo que no saben, lo que yo tampoco sabía, es que Brasília está en el centro de uno de los paisajes naturales más extraordinarios de Sudamérica. El Distrito Federal son 5.802 kilómetros cuadrados de meseta ondulada, valles de piedra caliza, bosque de cerrado, arroyos cristalinos y escarpes espectaculares.",
+    "Está a unos 1.100 metros de altitud: días cálidos, mañanas frescas, humedad baja en la temporada seca y nada del calor sofocante de la costa.",
+    "Y alguien, en realidad mucha gente, ha ido construyendo en silencio una red de senderos de nivel mundial a través de todo eso."
+   ]
+  },
+  "numbers": {
+   "heading": "Los Números No Mienten",
+   "body": [
+    "Los senderos van desde *estradas de terra* (caminos de tierra) planas y lisas para tu primera salida en la vida hasta travesías de 100 kilómetros con casi 2.000 metros de desnivel positivo que te dejan muerto. Se puede llegar en bici a decenas de cascadas, y miles de ciclistas participan en salidas grupales organizadas varias veces por semana.",
+    "Cuando descubrí estos números, pensé que tenía que haber un error. Después empecé a pedalear. Y dejé de cuestionarlo."
+   ],
+   "stats": [
+    {
+     "value": 400,
+     "suffix": "+ km",
+     "label": "de senderos mapeados: los Caminhos do Planalto Central"
+    },
+    {
+     "value": 136,
+     "suffix": " km",
+     "label": "en un solo circuito conectado, el más grande de Brasil"
+    },
+    {
+     "value": 7,
+     "label": "rutas señalizadas solo en la FLONA"
+    },
+    {
+     "value": 2000,
+     "suffix": " m",
+     "label": "de desnivel positivo en las salidas más largas"
+    }
+   ]
+  },
+  "story-1": {
+   "heading": "Mi Historia",
+   "body": [
+    "Supongo que debería explicar cómo un tipo que pasó dieciséis años en Estados Unidos terminó escribiendo una guía de mountain bike sobre Brasília.",
+    "Crecí en Guará II. A los catorce años me fui a Estados Unidos a estudiar e hice la secundaria en Newton, Massachusetts.",
+    "Ocho años en Massachusetts: estado hermoso, inviernos terribles. Ocho años en Florida: playas hermosas, planicie terrible. Manejaba dos horas para encontrar un sendero de verdad y lo terminaba en cuarenta y cinco minutos.",
+    "Cuando volví en 2010, encontré una casa en Grande Colorado, un *condomínio* (barrio cerrado) en el borde de la región de Fercal, y me instalé."
+   ]
+  },
+  "story-2": {
+   "body": [
+    "Fercal resultó ser el accidente más feliz de mi vida.",
+    "Mi primer sendero de verdad fue Tonéis, con mi amigo Luizinho, de Guará. Antes de volver al carro ya estaba enganchado.",
+    "Mi patio trasero es básicamente la puerta de entrada a un sistema de senderos que se extiende por cientos de kilómetros. A veinte minutos de mi puerta estoy en un singletrack que parece Columbia Británica o Moab. A cuarenta, una cascada. En una hora, metido de lleno en la FLONA, sin nada más que cerrado, canto de pájaros y neumáticos sobre tierra roja compactada.",
+    "En pocos meses ya hacía salidas de 40 kilómetros con más de 800 metros de desnivel. Y en 2015 me formé en la línea de salida de mi primera carrera en Unaí, Minas Gerais: una carrera en la que no tenía nada que hacer."
+   ],
+   "tip": "¿Te mudas a Brasília? Vive en el norte: Sobradinho, Grande Colorado, Fercal o Lago Norte. Puedes salir pedaleando desde tu puerta directo a singletracks de nivel mundial."
+  },
+  "terrain": {
+   "heading": "Lo Que Hace Diferente a Brasília: el Terreno",
+   "body": [
+    "El Planalto Central se asienta sobre una geología antiquísima: karst de piedra caliza, laterita, afloramientos de cuarcita. En una sola salida pasas de arcilla roja compactada a bajadas de piedra suelta, a cruces de arroyo arenosos y a singletrack liso dentro del bosque de galería.",
+    "Brasília va de unos 750 a 1.350 metros de altitud, así que siempre estás subiendo o bajando. Lo plano es raro. Tus piernas lo saben."
+   ]
+  },
+  "climate": {
+   "heading": "El Clima",
+   "body": [
+    "La *seca* (temporada seca), de mayo a septiembre: cielos despejados, 18–28°C, prácticamente cero lluvia y una luz dorada que hace que todo parezca un set de cine. La humedad puede bajar del 15%, así que hidratarse no es opcional. Es supervivencia.",
+    "Las *chuvas* (temporada de lluvias), de octubre a abril, convierten el cerrado en una explosión de verde. Los ipês florecen en amarillo y morado, las cascadas corren con toda su fuerza y, si le atinas al momento, sales pedaleando de una tormenta hacia un atardecer que te hace frenar solo para quedarte mirando."
+   ]
+  },
+  "infrastructure": {
+   "heading": "La Infraestructura",
+   "body": [
+    "Esto no es un montón de senderos al azar abiertos en el monte. Rebas do Cerrado lleva años mapeando, señalizando y manteniendo senderos. La FLONA tiene señalización profesional con niveles de dificultad, distancias y códigos QR con los tracks de GPS. El proyecto Caminhos do Planalto Central ha mapeado tres arcos de senderos que suman más de 400 kilómetros.",
+    "No es una expedición a lo desconocido. Es un sistema de senderos maduro y mapeado que, casualmente, es totalmente desconocido fuera de Brasil."
+   ]
+  },
+  "community": {
+   "heading": "La Comunidad",
+   "body": [
+    "Dejé lo mejor para el final.",
+    "Hay una palabra, *pedalada* (salida en bici), que carga toda una cultura de experiencias compartidas. En una salida grupal aquí compartes historias, chistes, *rapadura* (dulce de panela) en la parada y guaraná bien frío al final del sendero. Te invitan al *churrasco* (asado) de alguien el fin de semana siguiente y te mandan la invitación al grupo de WhatsApp antes de terminar tu primera vuelta.",
+    "Mi primer grupo fue Bravos, los de jersey amarillo. Después vinieron Utopia Bike, de RK, e Império dos Nobres. Todos me adoptaron igual.",
+    "No importa si pedaleas una hardtail de R$2.000 o un cohete de carbono de R$50.000. Llega con una sonrisa y ganas de sufrir un poquito, y ya eres familia."
+   ],
+   "tip": "La forma más rápida de entrar: súmate a una salida grupal de Rebas do Cerrado (pedal.rebas.com.br). Solo aparece. Alguien te va a adoptar antes del primer kilómetro."
+  },
+  "who": {
+   "heading": "Para Quién Es Este Libro",
+   "body": [
+    "*El Viajero Internacional*, que quiere tierra bajo los neumáticos, aunque sea por uno o dos días. *El Expatriado*, que necesita algo para no volverse loco. El mountain bike me salvó a mí; a ti también te va a salvar. *El Ciclista Brasileño de Visita*, que escuchó los rumores. Son ciertos. *El Principiante Curioso*, que nunca ha pedaleado. El Capítulo 3 está escrito para ti."
+   ]
+  },
+  "how": {
+   "heading": "Cómo Usar Este Libro",
+   "body": [
+    "¿Principiante total? Empieza por el Capítulo 3. ¿Solo quieres la info de los senderos? Salta a la Parte III: cada sendero tiene distancia, desnivel, dificultad y mi opinión honesta. ¿Vienes por la cultura? La Parte IV es donde está la magia.",
+    "O léelo de principio a fin. Te prometo que al final vas a querer comprar un pasaje."
+   ]
+  },
+  "love": {
+   "heading": "Una Carta de Amor",
+   "body": [
+    "Este libro es parcial. Total y descaradamente parcial.",
+    "Amo esta ciudad. Su arquitectura rara de nave espacial. Su cielo absurdo. Que puedas pedalear de un ministerio a una cascada en menos de una hora. La tierra roja que mancha para siempre todo lo que tengo. Cómo huele el cerrado después de la lluvia, a tierra, a miel y a algo antiguo que no sabes nombrar.",
+    "Amo a los ciclistas de aquí. Los guerreros de fin de semana que llegan antes del amanecer. Los *velhos* (veteranos) que me dejan atrás en cada subida. Los grupos de mujeres que hacen crecer el deporte más rápido que nadie. Los niños haciendo caballitos en las ciclovías.",
+    "Esta es una carta de amor a Brasília, escrita con tierra roja, sudor y *saudade* (nostalgia). Vamos a pedalear."
+   ]
+  }
+ }
+}

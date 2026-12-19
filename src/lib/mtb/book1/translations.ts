@@ -1,0 +1,38 @@
+// Portuguese and Spanish text for Book 1 (translated from the English, one JSON per chapter).
+import type { ChapterText } from "../types";
+import pt_opening from "./data/pt/opening.json";
+import pt_ch1 from "./data/pt/ch1.json";
+import pt_ch2 from "./data/pt/ch2.json";
+import pt_ch3 from "./data/pt/ch3.json";
+import pt_ch4 from "./data/pt/ch4.json";
+import pt_ch5 from "./data/pt/ch5.json";
+import pt_ch6 from "./data/pt/ch6.json";
+import pt_ch7 from "./data/pt/ch7.json";
+import pt_ch8 from "./data/pt/ch8.json";
+import pt_ch9 from "./data/pt/ch9.json";
+import pt_ch10 from "./data/pt/ch10.json";
+import pt_ch11 from "./data/pt/ch11.json";
+import pt_ch12 from "./data/pt/ch12.json";
+import pt_ch13 from "./data/pt/ch13.json";
+import pt_ch14 from "./data/pt/ch14.json";
+import pt_back from "./data/pt/back.json";
+import es_opening from "./data/es/opening.json";
+import es_ch1 from "./data/es/ch1.json";
+import es_ch2 from "./data/es/ch2.json";
+import es_ch3 from "./data/es/ch3.json";
+import es_ch4 from "./data/es/ch4.json";
+import es_ch5 from "./data/es/ch5.json";
+import es_ch6 from "./data/es/ch6.json";
+import es_ch7 from "./data/es/ch7.json";
+import es_ch8 from "./data/es/ch8.json";
+import es_ch9 from "./data/es/ch9.json";
+import es_ch10 from "./data/es/ch10.json";
+import es_ch11 from "./data/es/ch11.json";
+import es_ch12 from "./data/es/ch12.json";
+import es_ch13 from "./data/es/ch13.json";
+import es_ch14 from "./data/es/ch14.json";
+import es_back from "./data/es/back.json";
+
+const asBook = (m: Record<string, unknown>) => m as Record<string, ChapterText>;
+export const BOOK1_PT = asBook({ opening: pt_opening, ch1: pt_ch1, ch2: pt_ch2, ch3: pt_ch3, ch4: pt_ch4, ch5: pt_ch5, ch6: pt_ch6, ch7: pt_ch7, ch8: pt_ch8, ch9: pt_ch9, ch10: pt_ch10, ch11: pt_ch11, ch12: pt_ch12, ch13: pt_ch13, ch14: pt_ch14, back: pt_back });
+export const BOOK1_ES = asBook({ opening: es_opening, ch1: es_ch1, ch2: es_ch2, ch3: es_ch3, ch4: es_ch4, ch5: es_ch5, ch6: es_ch6, ch7: es_ch7, ch8: es_ch8, ch9: es_ch9, ch10: es_ch10, ch11: es_ch11, ch12: es_ch12, ch13: es_ch13, ch14: es_ch14, back: es_back });

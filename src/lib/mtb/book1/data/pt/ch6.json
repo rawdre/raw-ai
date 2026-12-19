@@ -1,0 +1,367 @@
+{
+ "label": "Capítulo 6",
+ "title": "Guia de Trilhas — Trilhas para Iniciantes",
+ "scenes": {
+  "00-trail-guide-beginner-trails": {
+   "body": [
+    "É aqui que tudo começa.",
+    "Esqueça o que você viu no YouTube — os drops de penhasco, os rock gardens, os ciclistas voando de rampas com fotógrafos capturando a perfeição no ar. Não é ali que o mountain bike começa. O mountain bike começa numa estrada de terra com uma descida suave, um pouquinho de cascalho e aquela sensação de estar deixando o asfalto — e o comum — para trás.",
+    "Brasília tem algumas das melhores trilhas para iniciantes que eu já pedalei em qualquer lugar. Largas o bastante para você se sentir seguro, bonitas o bastante para valer a pena e desafiadoras na medida certa para dar aquela sensação de conquista. Foi nessas trilhas que eu me apaixonei por esse esporte. Talvez seja nelas que você se apaixone também."
+   ],
+   "heading": "Guia de Trilhas — Trilhas para Iniciantes"
+  },
+  "01-how-to-read-the-trail-descriptio": {
+   "body": [
+    "Cada trilha deste livro segue um formato padrão:",
+    "Também incluo a minha nota pessoal — uma avaliação totalmente subjetiva e parcial, baseada em quanto eu curti o pedal e na chance de eu arrastar os amigos para lá."
+   ],
+   "heading": "Como Ler as Descrições das Trilhas",
+   "list": [
+    "Distância: Distância total do pedal em quilômetros",
+    "Ganho de altitude: Total de subida em metros",
+    "Dificuldade: Iniciante / Intermediário / Avançado",
+    "Tempo: Tempo estimado de pedal (sem contar as paradas)",
+    "Terreno: Onde você vai pedalar",
+    "Água: Tem água disponível na trilha?",
+    "GPS do ponto de partida: Coordenadas de início",
+    "Melhor época: Quando a trilha está no seu melhor",
+    "Destaques: As melhores partes do pedal"
+   ]
+  },
+  "02-trail-1-flona-rota-1-circuito-in": {
+   "body": [
+    "*O Pedal*",
+    "A FLONA — a *Floresta Nacional de Brasília* — é a joia da coroa do sistema de trilhas de Brasília, e a Rota 1 é a porta de entrada.",
+    "Esse circuito de 5 quilômetros foi feito especialmente para iniciantes e famílias. A trilha segue por aceiros largos de terra batida no meio do cerrado clássico, com inclinações suaves que nunca ficam íngremes a ponto de assustar. Todo cruzamento tem placa com o número da rota, o nível de dificuldade e a distância. Os QR codes nos postes levam a trajetos GPS que você pode seguir no celular.",
+    "A graça da Rota 1 não é o desafio técnico — ele não existe. A graça é o próprio *cerrado*. Poucos minutos depois de sair do ponto de partida, você está cercado de *pau-terra* retorcido, capim dourado e aquela terra vermelha característica que dá a cara da região. Fique de olho: tucanos aparecem bastante nas bordas da mata de galeria, e já vi capivaras nas travessias de córrego até nesse circuito curtinho.",
+    "É para cá que eu levo toda visita no primeiro pedal. Sem exceção."
+   ],
+   "heading": "Trilha 1: FLONA Rota 1 — Circuito Iniciante",
+   "tip": "Chegue cedo — até as 7h nos fins de semana. A FLONA fica cheia, e a luz da manhã no cerrado é bonita demais. O ar está fresco, os passarinhos estão agitados e você vai ter a trilha quase só para você. E ainda termina antes do pico do calor.",
+   "rating": "⭐⭐⭐⭐ — *O primeiro pedal perfeito em Brasília*",
+   "facts": [
+    {
+     "label": "Distância",
+     "value": "5 km"
+    },
+    {
+     "label": "Ganho de altitude",
+     "value": "~80m"
+    },
+    {
+     "label": "Dificuldade",
+     "value": "Iniciante"
+    },
+    {
+     "label": "Tempo",
+     "value": "30-45 minutos"
+    },
+    {
+     "label": "Terreno",
+     "value": "Estrada de terra batida, um pouco de cascalho"
+    },
+    {
+     "label": "Água",
+     "value": "Sem água na trilha; leve a sua"
+    },
+    {
+     "label": "GPS do ponto de partida",
+     "value": "-15.748, -47.955 (entrada principal da FLONA, lado do Lago Oeste)"
+    },
+    {
+     "label": "Melhor época",
+     "value": "O ano todo (um pouco de lama no auge das chuvas)"
+    },
+    {
+     "label": "Destaques",
+     "value": "Imersão no cerrado, sinalização profissional, fauna"
+    }
+   ]
+  },
+  "03-trail-2-parque-da-cidade-sarah-k": {
+   "body": [
+    "*O Pedal*",
+    "Com 420 hectares, o *Parque da Cidade* é um dos maiores parques urbanos da América Latina, e é cortado por caminhos que são uma introdução perfeita e tranquila ao pedal fora do asfalto.",
+    "O parque mistura caminhos asfaltados e trilhas de terra, com um terreno levemente ondulado que serve para iniciantes absolutos e famílias com crianças. A *Torre de TV* é uma referência constante, então não tem como se perder. Tem bebedouro para todo lado, *lanchonetes* espalhadas pelo parque, e o clima nas manhãs de fim de semana é pura alegria brasileira — corredores, ciclistas, famílias com crianças, cachorros, *forró* tocando na caixinha de som de alguém.",
+    "Não é mountain bike raiz no meio do mato. Mas se você nunca pedalou fora do asfalto, este é o lugar para pegar confiança antes de partir para o cerrado."
+   ],
+   "heading": "Trilha 2: Parque da Cidade Sarah Kubitschek — Pedal Urbano",
+   "rating": "⭐⭐⭐ — *Não é bem mountain bike, mas é uma ótima introdução ao pedal em Brasília*",
+   "facts": [
+    {
+     "label": "Distância",
+     "value": "5-15 km (vários circuitos)"
+    },
+    {
+     "label": "Ganho de altitude",
+     "value": "Mínimo (50-100m)"
+    },
+    {
+     "label": "Dificuldade",
+     "value": "Iniciante"
+    },
+    {
+     "label": "Tempo",
+     "value": "30-90 minutos, dependendo da rota"
+    },
+    {
+     "label": "Terreno",
+     "value": "Misto — caminhos asfaltados e terra batida"
+    },
+    {
+     "label": "Água",
+     "value": "Bebedouros e vendedores no parque"
+    },
+    {
+     "label": "GPS do ponto de partida",
+     "value": "-15.802, -47.913 (entrada principal do parque, Asa Sul)"
+    },
+    {
+     "label": "Melhor época",
+     "value": "O ano todo"
+    },
+    {
+     "label": "Destaques",
+     "value": "Localização central, ideal para famílias, vista da Torre de TV"
+    }
+   ]
+  },
+  "04-trail-3-lago-parano-circuit-the-": {
+   "body": [
+    "*O Pedal*",
+    "O Lago Paranoá é o lago artificial que ocupa o centro do *Plano Piloto* de Brasília, e pedalar em volta de partes dele é uma das grandes experiências de ciclismo da cidade.",
+    "A volta completa no lago tem cerca de 80 quilômetros, mas várias rotas mais curtas permitem curtir a orla sem gastar o dia inteiro. O trecho mais popular para iniciantes fica na margem leste, onde uma mistura de estradas de terra e caminhos oferece vista da água, da Ponte JK e — se você pegar o trecho certo — do Palácio da Alvorada, a residência oficial do presidente.",
+    "O terreno é suave, com variações de altitude bem leves. O piso é principalmente terra batida e cascalho, com alguns trechos asfaltados. Tem sombra de árvores em partes do percurso, e você nunca fica longe da civilização — restaurantes, postos de gasolina e *quiosques* se espalham pela orla.",
+    "É um pedal pela vista, não pelo desafio. Faça no pôr do sol para a experiência completa."
+   ],
+   "heading": "Trilha 3: Circuito do Lago Paranoá — A Volta pela Orla",
+   "tip": "O trecho perto da Ermida Dom Bosco — uma capelinha na margem sul do lago — tem um dos melhores pores do sol de Brasília. Programe o pedal para chegar lá na hora dourada. A combinação do lago, do céu e dos prédios do Niemeyer ao fundo vale mil fotos.",
+   "rating": "⭐⭐⭐⭐ — *O pedal fácil mais bonito da cidade*",
+   "facts": [
+    {
+     "label": "Distância",
+     "value": "14-25 km (dependendo da variação da rota)"
+    },
+    {
+     "label": "Ganho de altitude",
+     "value": "~150-250m"
+    },
+    {
+     "label": "Dificuldade",
+     "value": "Iniciante a Iniciante+"
+    },
+    {
+     "label": "Tempo",
+     "value": "1-2 horas"
+    },
+    {
+     "label": "Terreno",
+     "value": "Estrada de terra, um pouco de asfalto, trilha batida"
+    },
+    {
+     "label": "Água",
+     "value": "Restaurantes e postos de gasolina perto do lago"
+    },
+    {
+     "label": "GPS do ponto de partida",
+     "value": "-15.823, -47.847 (vários pontos de acesso ao redor do lago)"
+    },
+    {
+     "label": "Melhor época",
+     "value": "O ano todo"
+    },
+    {
+     "label": "Destaques",
+     "value": "Vista do lago, Ponte JK, Palácio da Alvorada, terreno quase plano"
+    }
+   ]
+  },
+  "05-trail-4-flona-rota-2-stepping-up": {
+   "body": [
+    "*O Pedal*",
+    "Se a Rota 1 é o seu primeiro encontro com o cerrado de Brasília, a Rota 2 é quando você se apaixona.",
+    "Essa rota de 12 quilômetros usa a mesma rede de trilhas, mas entra mais fundo na área de conservação da FLONA. Você ainda pedala a maior parte do tempo em estrada de terra, mas trechos de trilha mais estreita te apresentam à sensação do *singletrack* — uma trilha com largura só para uma bike, serpenteando no meio da vegetação que roça no seu guidão.",
+    "O ganho de altitude ainda é modesto, uns 180 metros, mas você vai sentir as subidas mais do que na Rota 1. As descidas são divertidas sem dar medo — declives suaves em terra batida onde dá para treinar a manter a velocidade e a ler a trilha."
+   ],
+   "heading": "Trilha 4: FLONA Rota 2 — Subindo de Nível",
+   "rating": "⭐⭐⭐⭐⭐ — *O pedal que te vicia*",
+   "facts": [
+    {
+     "label": "Distância",
+     "value": "12 km"
+    },
+    {
+     "label": "Ganho de altitude",
+     "value": "~180m"
+    },
+    {
+     "label": "Dificuldade",
+     "value": "Iniciante+"
+    },
+    {
+     "label": "Tempo",
+     "value": "1-1,5 hora"
+    },
+    {
+     "label": "Terreno",
+     "value": "Estrada de terra e singletrack de terra batida"
+    },
+    {
+     "label": "Água",
+     "value": "Sem água na trilha"
+    },
+    {
+     "label": "GPS do ponto de partida",
+     "value": "-15.748, -47.955 (entrada principal da FLONA)"
+    },
+    {
+     "label": "Melhor época",
+     "value": "Maio-novembro (pode ter lama com chuva forte)"
+    },
+    {
+     "label": "Destaques",
+     "value": "Imersão mais longa no cerrado, fauna, primeiro gostinho de singletrack"
+    }
+   ]
+  },
+  "06-cont": {
+   "body": [
+    "É aqui que o cerrado se abre de verdade. A rota passa por várias fitofisionomias: *campo limpo* aberto nas cristas, com vistas amplas, *cerradão* denso nos vales e uma linda *mata de galeria* perto das travessias de córrego. Ver bicho é mais comum aqui — já vi veado, tucano e, uma vez, um casal de araras-azuis que me fez parar na hora."
+   ]
+  },
+  "07-trail-5-catingueiro-beginner-var": {
+   "body": [
+    "*O Pedal*",
+    "O Catingueiro é tecnicamente uma trilha intermediária (a versão completa de 27 quilômetros está no Capítulo 7), mas os primeiros 15 quilômetros podem ser feitos como uma rota independente de nível iniciante+, que fica nas estradas de terra mais largas e menos técnicas.",
+    "Saindo da Vila Boa Vista, a rota segue por *estradas de terra* no meio do cerrado ondulado e de áreas rurais. Não tem nada tecnicamente difícil — sem rock gardens, sem singletrack relevante, sem descidas íngremes. O que tem: subida honesta, paisagem bonita e aquele tipo de pedal que constrói a base de resistência que você vai precisar para aventuras maiores.",
+    "É um pedal de treino, não de destino. É onde você vai para acumular quilômetros e fortalecer as pernas para as trilhas que vêm pela frente."
+   ],
+   "heading": "Trilha 5: Catingueiro (Variação para Iniciantes)",
+   "rating": "⭐⭐⭐ — *Trabalho honesto em terra honesta*",
+   "facts": [
+    {
+     "label": "Distância",
+     "value": "15 km (versão encurtada)"
+    },
+    {
+     "label": "Ganho de altitude",
+     "value": "~250m"
+    },
+    {
+     "label": "Dificuldade",
+     "value": "Iniciante+ (a versão encurtada evita os trechos mais difíceis)"
+    },
+    {
+     "label": "Tempo",
+     "value": "1-1,5 hora"
+    },
+    {
+     "label": "Terreno",
+     "value": "Estrada de terra, cascalho batido"
+    },
+    {
+     "label": "Água",
+     "value": "Sem água na trilha"
+    },
+    {
+     "label": "GPS do ponto de partida",
+     "value": "-15.585, -47.845 (concentração Vila Boa Vista)"
+    },
+    {
+     "label": "Melhor época",
+     "value": "Maio-outubro"
+    },
+    {
+     "label": "Destaques",
+     "value": "Cerrado ondulado, paisagem rural, ótimo para ganhar resistência"
+    }
+   ]
+  },
+  "08-trail-6-parque-vivencial-do-lago": {
+   "body": [
+    "*O Pedal*",
+    "Escondido na área residencial do Lago Norte, esse parque pequeno tem uma rede de trilhas que serpenteiam por um cerrado vizinho a áreas alagadas. As trilhas são quase todas planas, bem sombreadas e tranquilas — um mundo à parte da cidade, mesmo ficando a minutos de supermercados e restaurantes.",
+    "Não é uma trilha para atravessar Brasília só para pedalar nela, mas se você mora perto ou quer um pedal rápido e fácil sem dirigir até a FLONA, é perfeita. A observação de aves é surpreendentemente boa, com garças, martins-pescadores e, de vez em quando, um *socó* nas áreas de brejo.",
+    "Cuidado com os bancos de areia, principalmente na seca — eles podem prender a roda da frente se você não estiver esperando."
+   ],
+   "heading": "Trilha 6: Parque Vivencial do Lago Norte",
+   "rating": "⭐⭐⭐ — *Uma fuga agradável sem sair da cidade*",
+   "facts": [
+    {
+     "label": "Distância",
+     "value": "8 km (opções de circuito)"
+    },
+    {
+     "label": "Ganho de altitude",
+     "value": "~100m"
+    },
+    {
+     "label": "Dificuldade",
+     "value": "Iniciante"
+    },
+    {
+     "label": "Tempo",
+     "value": "45-60 minutos"
+    },
+    {
+     "label": "Terreno",
+     "value": "Terra batida, um pouco de areia"
+    },
+    {
+     "label": "Água",
+     "value": "Sem água na trilha"
+    },
+    {
+     "label": "GPS do ponto de partida",
+     "value": "-15.724, -47.843 (entrada do parque, Lago Norte)"
+    },
+    {
+     "label": "Melhor época",
+     "value": "Maio-setembro (areia/lama na época das chuvas)"
+    },
+    {
+     "label": "Destaques",
+     "value": "Paisagem de áreas alagadas, observação de aves, perto da área residencial do Lago Norte"
+    }
+   ]
+  },
+  "09-general-tips-for-beginner-riders": {
+   "body": [
+    "*Comece Cedo*",
+    "Em Brasília, o melhor horário para pedalar é das 6h às 10h. A temperatura está mais amena, a luz é linda e as trilhas estão mais vazias. Ao meio-dia, o sol está castigando. Lá pelas 14h na seca, você vai sentir que está pedalando dentro de um forno."
+   ],
+   "heading": "Dicas Gerais para Iniciantes"
+  },
+  "10-ride-with-someone": {
+   "body": [
+    "Seus primeiros pedais de trilha devem ser com um ciclista experiente ou com um grupo. Eles vão te mostrar o caminho, avisar dos perigos e ajudar se algo der errado. Entre num pedal de grupo para iniciantes pelo Rebas do Cerrado ou pergunte na bicicletaria do seu bairro — alguém vai topar te levar com o maior prazer."
+   ],
+   "heading": "Pedale Acompanhado"
+  },
+  "11-walk-when-you-need-to": {
+   "body": [
+    "Não tem vergonha nenhuma em descer da bike e empurrar num trecho que parece acima do seu nível. Todo ciclista avançado de Brasília empurrou a bike em vários trechos quando estava começando. A trilha não te julga. Empurre a bike morro acima, monte de novo lá em cima e curta a descida."
+   ],
+   "heading": "Empurre Quando Precisar"
+  },
+  "12-celebrate-small-wins": {
+   "body": [
+    "A primeira vez que você pedala 10 quilômetros inteiros sem parar. A primeira vez que você atravessa um córrego sem colocar o pé no chão. A primeira vez que você olha uma rota de 20 quilômetros e pensa “eu consigo”. Esses são marcos. Comemore. Agora você é um mountain biker."
+   ],
+   "heading": "Comemore as Pequenas Vitórias",
+   "tip": "Depois dos primeiros pedais, você vai ficar dolorido em lugares que nem sabia que existiam. A *bunda*, os antebraços, a lombar. É normal. Melhora rápido — lá pelo quinto ou sexto pedal, a dor passa e você começa a sentir a bike como uma extensão do seu corpo. Aguente firme a primeira semana. Prometo que vale a pena."
+  },
+  "map": {
+   "heading": "O Mapa das Trilhas",
+   "body": [
+    "Todas as trilhas deste livro, pelo ponto de partida. Toque num marcador para ir até ela."
+   ]
+  },
+  "quiz": {
+   "heading": "Qual Trilha É a Sua?",
+   "body": [
+    "Quatro perguntas. Uma trilha para começar."
+   ]
+  }
+ }
+}

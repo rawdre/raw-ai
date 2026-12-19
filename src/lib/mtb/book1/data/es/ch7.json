@@ -1,0 +1,291 @@
+{
+ "label": "Capítulo 7",
+ "title": "Guía de Senderos — Senderos Intermedios",
+ "scenes": {
+  "00-trail-guide-intermediate-trails": {
+   "body": [
+    "Así que ya hiciste los senderos para principiantes. Las piernas ya no te arden después de 15 kilómetros. Dejaste de bajar cada descenso aferrado al manubrio como si te fuera la vida en ello. Te descubriste sonriendo en un tramo de singletrack y pensaste: *quiero más.*",
+    "Bienvenido al nivel intermedio.",
+    "Aquí es donde el sistema de senderos de Brasília empieza a brillar de verdad. Las rutas se alargan, el terreno se vuelve más variado, las subidas se ponen honestas y los descensos premian la buena técnica. Vas a necesitar condición física, concentración y ganas de salir de tu zona de confort. A cambio, vas a encontrar algunas de las mejores rutas de toda Sudamérica.",
+    "Estos senderos son mi pan de cada día. La mayoría de mis salidas habituales caen en esta categoría — lo bastante largas para ser entrenamiento, lo bastante técnicas para ser interesantes y lo bastante bonitas para que me olvide de que estoy haciendo ejercicio."
+   ],
+   "heading": "Guía de Senderos — Senderos Intermedios"
+  },
+  "01-trail-7-flona-rotas-3-5-the-hear": {
+   "body": [
+    "*La Ruta*",
+    "Las rutas intermedias de la FLONA — Rotas 3 a 5 — son donde descubres de qué se trata realmente este bosque.",
+    "Estas rutas se enlazan para crear opciones de 15 a 25 kilómetros, mezclando caminos anchos de tierra con singletrack de verdad que serpentea por el corazón del área de conservación. La señalización es impecable — postes con código de colores en cada cruce, marcadores de distancia y avisos de dificultad antes de los tramos técnicos. Tendrías que esforzarte mucho para perderte.",
+    "El terreno cambia todo el tiempo. Pedaleas por *campo limpo* (sabana abierta) con vistas que llegan hasta el horizonte y de pronto te metes en un bosque de *cerradão* (cerrado boscoso) tan cerrado que la temperatura baja cinco grados. Los cruces de arroyo aparecen cada vez más seguido; algunos se pasan pedaleando, otros te obligan a bajarte. Los tramos de piedra ponen a prueba tu elección de línea. Las subidas cortas y explosivas ponen a prueba tu potencia. Y los descensos fluidos por tierra roja premian tu técnica."
+   ],
+   "heading": "Sendero 7: FLONA Rotas 3-5 — El Corazón del Bosque",
+   "rating": "⭐⭐⭐⭐⭐ — *La ruta de mountain bike brasiliense por excelencia*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "15-25 km (según la combinación de rutas)"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "250-450m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Intermedio"
+    },
+    {
+     "label": "Tiempo",
+     "value": "1,5-3 horas"
+    },
+    {
+     "label": "Terreno",
+     "value": "Singletrack, camino de tierra, arcilla compactada, algunos tramos de piedra"
+    },
+    {
+     "label": "Agua",
+     "value": "Cruces de arroyo (no potable); lleva la tuya"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.748, -47.955 (entrada principal de la FLONA)"
+    },
+    {
+     "label": "Mejor época",
+     "value": "Mayo-octubre (se puede rodar todo el año, pero hay barro de dic a mar)"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Inmersión profunda en el cerrado, terreno variado, señalización excelente"
+    }
+   ]
+  },
+  "02-cont": {
+   "body": [
+    "La Rota 4, en particular, es mi ruta favorita de la FLONA. Sigue una cresta por el cerrado clásico y luego baja a un valle con uno de los tramos de bosque de galería más bonitos de todo el DF. El arroyo del fondo es cristalino y, en temporada seca, es la parada perfecta — llena tus caramañolas, mójate la cara, siéntate en una piedra cinco minutos y escucha a los *bem-te-vis* (benteveos) cantando desde las copas de los árboles."
+   ],
+   "tip": "Las rutas de la FLONA se pueden combinar y armar a tu gusto. Yo suelo hacer un circuito de “grandes éxitos”: empiezo en la Rota 3, conecto con la Rota 4 para el tramo de la cresta y el valle, y regreso por la Rota 5 para verlo todo desde otra perspectiva. Total: unos 22 km con 380m de subida. Es mi ruta fija de los miércoles."
+  },
+  "03-trail-8-catingueiro-full-loop": {
+   "body": [
+    "*La Ruta*",
+    "Catingueiro es lo que yo llamo una “ruta de ritmo”. No tiene ningún punto que destaque — nada de cascadas espectaculares, nada de descensos aterradores, nada de miradores hechos para Instagram. Lo que sí tiene: 27 kilómetros de cerrado ondulado y honesto que premia el pedaleo constante y castiga a quien sale demasiado fuerte demasiado pronto.",
+    "Saliendo de Vila Boa Vista, la ruta combina caminos de tierra y senderos de arcilla compactada por el cerrado rural. La subida no da tregua, pero nunca es brutal — rampas cortas de 5-8% que se van acumulando a lo largo del recorrido. Los 550 metros de desnivel positivo te llegan sin avisar. Para el kilómetro 20, tus piernas sabrán muy bien que han estado trabajando.",
+    "El paisaje es puro *Planalto Central* (meseta central de Brasil): horizontes amplios, granjas dispersas, vegetación de cerrado en distintas etapas de regeneración. No es espectacular como la FLONA, pero tiene una belleza tranquila que te va conquistando."
+   ],
+   "heading": "Sendero 8: Catingueiro — Circuito Completo",
+   "rating": "⭐⭐⭐⭐ — *La ruta que construye piernas*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "27 km"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~550m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Intermedio"
+    },
+    {
+     "label": "Tiempo",
+     "value": "2-3 horas"
+    },
+    {
+     "label": "Terreno",
+     "value": "Camino de tierra, arcilla compactada, algunos tramos de singletrack"
+    },
+    {
+     "label": "Agua",
+     "value": "No hay agua confiable en el sendero"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.585, -47.845 (concentração Vila Boa Vista)"
+    },
+    {
+     "label": "Mejor época",
+     "value": "Mayo-octubre"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Desarrolla resistencia, terreno ondulado, belleza del cerrado rural"
+    }
+   ]
+  },
+  "04-cont": {
+   "body": [
+    "Esta es una ruta de entrenamiento de resistencia. La uso para construir mi base física y mando ahí a los ciclistas intermedios para que descubran de qué están hechos. Si puedes hacer Catingueiro con comodidad, estás listo para los senderos avanzados del Capítulo 8."
+   ]
+  },
+  "05-trail-9-trilha-3-riachos-three-c": {
+   "body": [
+    "*La Ruta*",
+    "Tres Arroyos. El nombre lo dice todo.",
+    "Este sendero, que sale de la UPA (centro de atención de urgencias) de Sobradinho II, atraviesa cerrado y bosque de galería cruzando tres arroyos distintos que le dan identidad a la ruta. En temporada seca, los cruces son manejables — agua de la espinilla a la rodilla, con fondos de piedra que ponen a prueba tu equilibrio y tu elección de línea. En temporada de lluvias, pueden convertirse en obstáculos serios.",
+    "Entre un cruce y otro, el sendero ofrece un singletrack excelente por terreno de cerrado muy variado. Hay tramos de tierra rápida y fluida en el *campo sujo* (sabana con arbustos); tramos técnicos y llenos de raíces en el bosque de galería; y subidas cortas y explosivas que premian la potencia. Los descensos antes de cada cruce son especialmente divertidos — la pendiente y el largo justos para tomar velocidad y practicar el control de frenado."
+   ],
+   "heading": "Sendero 9: Trilha 3 Riachos — Tres Arroyos",
+   "rating": "⭐⭐⭐⭐⭐ — *El sendero intermedio más divertido de la región*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "22 km"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~400m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Intermedio+"
+    },
+    {
+     "label": "Tiempo",
+     "value": "2-3 horas"
+    },
+    {
+     "label": "Terreno",
+     "value": "Singletrack, cruces de arroyo, tierra compactada, algunos tramos de piedra"
+    },
+    {
+     "label": "Agua",
+     "value": "Tres cruces de arroyo (no potable)"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "Concentração en la UPA Sobradinho II"
+    },
+    {
+     "label": "Mejor época",
+     "value": "Mayo-septiembre (los cruces pueden ser intransitables con lluvias fuertes)"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Agua por todas partes, bosque de galería, cruces técnicos de arroyo"
+    }
+   ]
+  },
+  "06-cont": {
+   "body": [
+    "Los tramos de *mata de galeria* (bosque de galería) alrededor de los tres arroyos son impresionantes. Estos corredores verdes — frescos, sombreados y llenos de aves y mariposas — se sienten como pasadizos secretos a través del cerrado. El contraste entre el terreno abierto y seco y estos túneles verdes y frondosos es una de las experiencias que definen rodar en Brasília."
+   ],
+   "tip": "Si haces la Trilha 3 Riachos en las primeras semanas después de que termina la temporada de lluvias (mayo-junio), los arroyos todavía corren con fuerza y los bosques de galería están en su punto más verde. Es el momento ideal — lo bastante seco para rodar, lo bastante húmedo para ser espectacular. Lleva zapatos que no te importe empapar."
+  },
+  "07-trail-10-trilha-olaria-the-water": {
+   "body": [
+    "*La Ruta*",
+    "Esta es la buena.",
+    "Si vas a hacer un solo sendero intermedio en Brasília, que sea la Trilha Olaria. No porque sea el más técnico ni el más exigente — no es ninguna de las dos cosas. Sino porque es el matrimonio perfecto entre pedalear y recompensa.",
+    "La ruta de 41 kilómetros sigue caminos de tierra y senderos de granja por el cerrado ondulado hasta la Fazenda Xangui, una propiedad privada que alberga uno de los conjuntos de cascadas más hermosos del DF: la *Cachoeira Três Quedas* (Cascada de las Tres Caídas). La entrada cuesta R$10 por bici — los diez *reais* mejor gastados de todo Brasília.",
+    "La ruta en sí es un intermedio sólido: tramos largos de camino de tierra que ponen a prueba tu resistencia, algunos desvíos de singletrack que ponen a prueba tu técnica y suficiente subida como para que te ganes la recompensa. El paisaje pasa de las afueras de la ciudad a la zona rural y luego al cerrado profundo a medida que te alejas.",
+    "Y entonces llegas a las cascadas."
+   ],
+   "heading": "Sendero 10: Trilha Olaria — La Ruta de la Cascada",
+   "rating": "⭐⭐⭐⭐⭐ — *Mi ruta favorita en todo Brasília. Punto.*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "41 km"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "~600m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Intermedio+"
+    },
+    {
+     "label": "Tiempo",
+     "value": "3-4 horas (¡más el tiempo en la cascada!)"
+    },
+    {
+     "label": "Terreno",
+     "value": "Camino de tierra, singletrack, caminos de granja"
+    },
+    {
+     "label": "Agua",
+     "value": "Cascadas y arroyos en el sendero"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "Varía — consulta en Wikiloc los puntos de salida actuales"
+    },
+    {
+     "label": "Mejor época",
+     "value": "Mayo-septiembre (mejor caudal en las cascadas de mayo a julio)"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Cachoeira Três Quedas, paisaje rural, Fazenda Xangui"
+    }
+   ]
+  },
+  "08-cont": {
+   "body": [
+    "Tres cascadas distintas caen en pozas cristalinas rodeadas de rocas y vegetación. El baño es increíble — agua fresca del cerrado sobre la piel caliente después de tres horas de pedaleo. Lleva toalla, lleva una bolsa estanca para el celular y planea quedarte al menos una hora. Algunos ciclistas llevan almuerzo y hacen de esto el plan del día.",
+    "El regreso es por la misma ruta en sentido contrario, algo que normalmente consideraría un punto en contra. Pero después de nadar en Três Quedas, estás tan renovado que la vuelta se siente como otra ruta."
+   ],
+   "tip": "Lleva R$10 en efectivo para la entrada de la Fazenda Xangui y R$20-30 extra para la *lanchonete* (cafetería) de la granja. Venden bebidas frías, *pastéis* (empanadas fritas) y a veces *caldo de cana* (jugo de caña recién exprimido). Créeme — un *caldo de cana* bien frío después de 20 km de pedaleo es una experiencia religiosa."
+  },
+  "09-trail-11-chapada-imperial-cerrad": {
+   "body": [
+    "*La Ruta*",
+    "Chapada Imperial es una reserva ecológica privada que ofrece algunos de los terrenos más espectaculares accesibles desde Brasília. El paisaje aquí se siente distinto al cerrado más suave de la FLONA — más altitud, más roca, más de ese carácter agreste de *chapada* (meseta) que define la geografía del Planalto Central.",
+    "Varias rutas recorren la reserva, desde circuitos moderados por camino de tierra hasta singletrack más técnico con tramos de roca que exigen buena elección de línea. Su sello distintivo es la altitud: las rutas aquí suben más que la mayoría de los senderos de Brasília y llegan a miradores donde el cerrado se desploma en valles que parecen no terminar nunca.",
+    "Entre las rutas más técnicas está la *Trilha da Capivara* (Sendero del Carpincho) — un circuito de 12 kilómetros con terreno rocoso, subidas exigentes y tramos de singletrack de verdad por cerrado denso. Debe su nombre a los carpinchos que frecuentan los cursos de agua, y casi seguro vas a ver alguno.",
+    "Nota: el acceso a Chapada Imperial puede requerir coordinación con la administración de la reserva. Consulta las condiciones y los procedimientos de acceso vigentes antes de ir."
+   ],
+   "heading": "Sendero 11: Chapada Imperial — La Corona del Cerrado",
+   "rating": "⭐⭐⭐⭐ — *Rutas salvajes que se sienten remotas, sorprendentemente cerca de la ciudad*",
+   "facts": [
+    {
+     "label": "Distancia",
+     "value": "20-30 km (varias opciones de ruta)"
+    },
+    {
+     "label": "Desnivel positivo",
+     "value": "400-700m"
+    },
+    {
+     "label": "Dificultad",
+     "value": "Intermedio a Intermedio+"
+    },
+    {
+     "label": "Tiempo",
+     "value": "2-4 horas"
+    },
+    {
+     "label": "Terreno",
+     "value": "Singletrack rocoso, camino de tierra, tramos técnicos"
+    },
+    {
+     "label": "Agua",
+     "value": "Arroyos en algunas rutas; lleva la tuya"
+    },
+    {
+     "label": "GPS del punto de salida",
+     "value": "-15.48, -47.95 (aproximado — varía según la ruta)"
+    },
+    {
+     "label": "Mejor época",
+     "value": "Mayo-septiembre"
+    },
+    {
+     "label": "Lo mejor",
+     "value": "Cerrado de altura, formaciones rocosas, vistas a los valles, fauna"
+    }
+   ]
+  },
+  "10-leveling-up-from-intermediate-to": {
+   "body": [
+    "Si ya hiciste estos senderos y tienes hambre de más, estás listo para el Capítulo 8. Pero antes de pasar la página, una palabra honesta:",
+    "La brecha entre intermedio y avanzado en Brasília es real. Los senderos intermedios desafían tu condición física e introducen elementos técnicos. Los avanzados lo desafían todo — condición física, técnica, fortaleza mental, orientación y tu capacidad de valerte por ti mismo durante horas en terreno remoto.",
+    "Antes de seguir, asegúrate de poder completar Catingueiro (27 km, 550m de subida) con comodidad y sin quedarte sin energía, pasar los cruces de la Trilha 3 Riachos sin bajarte de la bici y manejar los tramos de roca de Chapada Imperial.",
+    "¿Puedes? Entonces te va a encantar lo que viene."
+   ],
+   "heading": "Subiendo de Nivel: De Intermedio a Avanzado"
+  }
+ }
+}

@@ -2,8 +2,17 @@
 
 import { useEffect, useState } from "react";
 import { band, recommendTrail, TRAILS, type Band, type QuizAnswers, type Trail } from "@/lib/mtb/trails";
+import type { Lang } from "@/lib/mtb/types";
 
-const BAND_LABEL: Record<Band, string> = { beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced" };
+const T = {
+  en: { all: "All", beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced", noGps: "No fixed trailhead in the book (start varies)", dry: "☀️ Dry season · May–Sep", rainy: "🌧️ Rainy season · Oct–Apr", yours: "Your trail", ride: "Ride it →", again: "Start over",
+    q: [["How much have you ridden off-road?", ["Never", "A few times", "I ride every week", "I race"]], ["Longest ride you'd enjoy?", ["Up to 10 km", "Up to 25 km", "Up to 50 km", "Bring on 100"]], ["Creeks and waterfalls on the way?", ["Yes, please", "Not needed"]], ["Staying near the north (Sobradinho, Fercal, Grande Colorado)?", ["Yes", "No / anywhere"]]] },
+  pt: { all: "Todas", beginner: "Iniciante", intermediate: "Intermediária", advanced: "Avançada", noGps: "Sem ponto de partida fixo no livro (a largada varia)", dry: "☀️ A seca · mai–set", rainy: "🌧️ As chuvas · out–abr", yours: "Sua trilha", ride: "Bora pedalar →", again: "Recomeçar",
+    q: [["Quanto você já pedalou na terra?", ["Nunca", "Algumas vezes", "Pedalo toda semana", "Eu competo"]], ["Qual o pedal mais longo que você curtiria?", ["Até 10 km", "Até 25 km", "Até 50 km", "Manda 100"]], ["Riachos e cachoeiras no caminho?", ["Sim, por favor", "Não precisa"]], ["Vai ficar no norte (Sobradinho, Fercal, Grande Colorado)?", ["Sim", "Não / tanto faz"]]] },
+  es: { all: "Todos", beginner: "Principiante", intermediate: "Intermedio", advanced: "Avanzado", noGps: "Sin punto de salida fijo en el libro (la salida varía)", dry: "☀️ Temporada seca · may–sep", rainy: "🌧️ Temporada de lluvias · oct–abr", yours: "Tu sendero", ride: "¡A pedalear! →", again: "Empezar de nuevo",
+    q: [["¿Cuánto has pedaleado fuera del asfalto?", ["Nunca", "Algunas veces", "Pedaleo cada semana", "Compito"]], ["¿La salida más larga que disfrutarías?", ["Hasta 10 km", "Hasta 25 km", "Hasta 50 km", "Dame 100"]], ["¿Arroyos y cascadas en el camino?", ["Sí, por favor", "No hace falta"]], ["¿Te quedas en el norte (Sobradinho, Fercal, Grande Colorado)?", ["Sí", "No / da igual"]]] },
+} as const;
+
 
 function readJson<T>(key: string, fallback: T): T {
   try { const v = localStorage.getItem(key); return v ? (JSON.parse(v) as T) : fallback; } catch { return fallback; }
@@ -40,13 +49,13 @@ export function Checklist({ id, items }: { id: string; items: string[] }) {
 }
 
 /** Repaints the backdrop: dry-season gold or rainy-season storm. */
-export function SeasonToggle({ onChange }: { onChange: (bg: string | null) => void }) {
+export function SeasonToggle({ onChange, lang }: { onChange: (bg: string | null) => void; lang: Lang }) {
   const [season, setSeason] = useState<"dry" | "rainy">("dry");
   const pick = (s: "dry" | "rainy") => { setSeason(s); onChange(s === "dry" ? "golden-singletrack" : "tv-tower-storm"); };
   return (
     <div className="mtb-seasons" role="group" aria-label="Season">
-      <button type="button" aria-pressed={season === "dry"} onClick={() => pick("dry")}>☀️ A seca · May–Sep</button>
-      <button type="button" aria-pressed={season === "rainy"} onClick={() => pick("rainy")}>🌧️ As chuvas · Oct–Apr</button>
+      <button type="button" aria-pressed={season === "dry"} onClick={() => pick("dry")}>{T[lang].dry}</button>
+      <button type="button" aria-pressed={season === "rainy"} onClick={() => pick("rainy")}>{T[lang].rainy}</button>
     </div>
   );
 }
@@ -62,21 +71,22 @@ const project = (lat: number, lon: number) => ({
 });
 
 /** Every trailhead with GPS in the book, filterable by difficulty; tap a pin to jump to the trail. */
-export function TrailMap() {
+export function TrailMap({ lang }: { lang: Lang }) {
+  const t = T[lang];
   const [filter, setFilter] = useState<Band | "all">("all");
-  const shown = TRAILS.filter((t) => filter === "all" || band(t.difficulty) === filter);
+  const shown = TRAILS.filter((tr) => filter === "all" || band(tr.difficulty) === filter);
   const pins = new Map<string, Trail[]>();
-  for (const t of shown) if (t.lat != null && t.lon != null) {
-    const k = `${t.lat},${t.lon}`;
-    pins.set(k, [...(pins.get(k) ?? []), t]);
+  for (const tr of shown) if (tr.lat != null && tr.lon != null) {
+    const k = `${tr.lat},${tr.lon}`;
+    pins.set(k, [...(pins.get(k) ?? []), tr]);
   }
-  const noGps = shown.filter((t) => t.lat == null);
+  const noGps = shown.filter((tr) => tr.lat == null);
   const c = project(CENTER.lat, CENTER.lon);
   return (
     <div className="mtb-map">
       <div className="mtb-chips" role="group" aria-label="Difficulty">
         {(["all", "beginner", "intermediate", "advanced"] as const).map((b) => (
-          <button key={b} type="button" aria-pressed={filter === b} onClick={() => setFilter(b)}>{b === "all" ? "All" : BAND_LABEL[b]}</button>
+          <button key={b} type="button" aria-pressed={filter === b} onClick={() => setFilter(b)}>{t[b]}</button>
         ))}
       </div>
       <div className="mtb-map__frame">
@@ -86,9 +96,9 @@ export function TrailMap() {
           const p = project(group[0].lat!, group[0].lon!);
           return (
             <div key={`${group[0].lat}`} className="mtb-pin-group" style={{ left: `${p.x}%`, top: `${p.y}%` }}>
-              {group.map((t) => (
-                <button key={t.n} type="button" className={`mtb-pin mtb-pin--${band(t.difficulty)}`} onClick={() => jumpTo(t)} title={`${t.n}. ${t.name}`} aria-label={`${t.n}. ${t.name}`}>
-                  <span>{t.n}</span>
+              {group.map((tr) => (
+                <button key={tr.n} type="button" className={`mtb-pin mtb-pin--${band(tr.difficulty)}`} onClick={() => jumpTo(tr)} title={`${tr.n}. ${tr.name}`} aria-label={`${tr.n}. ${tr.name}`}>
+                  <span>{tr.n}</span>
                 </button>
               ))}
             </div>
@@ -96,28 +106,29 @@ export function TrailMap() {
         })}
       </div>
       <ol className="mtb-map__list">
-        {shown.map((t) => (
-          <li key={t.n}>
-            <button type="button" onClick={() => jumpTo(t)}>
-              <b className={`mtb-dot mtb-pin--${band(t.difficulty)}`}>{t.n}</b> <span>{t.name}</span> <i>{t.distance}</i>
+        {shown.map((tr) => (
+          <li key={tr.n}>
+            <button type="button" onClick={() => jumpTo(tr)}>
+              <b className={`mtb-dot mtb-pin--${band(tr.difficulty)}`}>{tr.n}</b> <span>{tr.name}</span> <i>{tr.distance}</i>
             </button>
           </li>
         ))}
       </ol>
-      {noGps.length > 0 && <p className="mtb-map__note">No fixed trailhead in the book (start varies): {noGps.map((t) => t.n).join(", ")}</p>}
+      {noGps.length > 0 && <p className="mtb-map__note">{t.noGps}: {noGps.map((tr) => tr.n).join(", ")}</p>}
     </div>
   );
 }
 
-const QUESTIONS: { key: keyof QuizAnswers; q: string; options: [string, QuizAnswers[keyof QuizAnswers]][] }[] = [
-  { key: "experience", q: "How much have you ridden off-road?", options: [["Never", 1], ["A few times", 2], ["I ride every week", 3], ["I race", 4]] },
-  { key: "range", q: "Longest ride you'd enjoy?", options: [["Up to 10 km", 10], ["Up to 25 km", 25], ["Up to 50 km", 50], ["Bring on 100", 100]] },
-  { key: "water", q: "Creeks and waterfalls on the way?", options: [["Yes, please", true], ["Not needed", false]] },
-  { key: "north", q: "Staying near the north (Sobradinho, Fercal, Grande Colorado)?", options: [["Yes", true], ["No / anywhere", false]] },
+const QUESTIONS: { key: keyof QuizAnswers; values: QuizAnswers[keyof QuizAnswers][] }[] = [
+  { key: "experience", values: [1, 2, 3, 4] },
+  { key: "range", values: [10, 25, 50, 100] },
+  { key: "water", values: [true, false] },
+  { key: "north", values: [true, false] },
 ];
 
 /** Four questions → one trail from the book to start with. */
-export function TrailQuiz() {
+export function TrailQuiz({ lang }: { lang: Lang }) {
+  const t = T[lang];
   const [answers, setAnswers] = useState<Partial<QuizAnswers>>({});
   const step = QUESTIONS.findIndex((q) => answers[q.key] === undefined);
   const done = step === -1;
@@ -127,22 +138,22 @@ export function TrailQuiz() {
       {!done && (
         <>
           <p className="mtb-quiz__step">{step + 1} / {QUESTIONS.length}</p>
-          <p className="mtb-quiz__q">{QUESTIONS[step].q}</p>
+          <p className="mtb-quiz__q">{t.q[step][0]}</p>
           <div className="mtb-chips">
-            {QUESTIONS[step].options.map(([label, value]) => (
-              <button key={label} type="button" onClick={() => setAnswers({ ...answers, [QUESTIONS[step].key]: value })}>{label}</button>
+            {QUESTIONS[step].values.map((value, i) => (
+              <button key={String(value)} type="button" onClick={() => setAnswers({ ...answers, [QUESTIONS[step].key]: value })}>{t.q[step][1][i]}</button>
             ))}
           </div>
         </>
       )}
       {result && (
         <div className="mtb-quiz__result">
-          <p className="mtb-quiz__step">Your trail</p>
+          <p className="mtb-quiz__step">{t.yours}</p>
           <p className="mtb-quiz__q">{result.n}. {result.name}</p>
           <p>{result.distance} · {result.difficulty}</p>
           <div className="mtb-chips">
-            <button type="button" onClick={() => jumpTo(result)}>Ride it →</button>
-            <button type="button" onClick={() => setAnswers({})}>Start over</button>
+            <button type="button" onClick={() => jumpTo(result)}>{t.ride}</button>
+            <button type="button" onClick={() => setAnswers({})}>{t.again}</button>
           </div>
         </div>
       )}

@@ -1,0 +1,129 @@
+{
+ "label": "Capítulo 1",
+ "title": "Por Que Brasília É um Paraíso do MTB",
+ "scenes": {
+  "climb": {
+   "heading": "Por Que Brasília É um Paraíso do MTB",
+   "body": [
+    "Tem um momento em todo pedal que faz tudo valer a pena.",
+    "Pra mim, ele acontece uns quarenta minutos depois de começar a subida saindo da Fercal, quando a trilha chega no topo de uma crista de calcário e o Planalto Central inteiro se abre lá embaixo. O cerrado se espalha pra todo lado, um mar ondulado de árvores retorcidas, capim dourado e terra vermelha que parece pulsar de calor. E em cima de tudo, aquele céu. Aquele céu de Brasília impossível, enorme, pegando fogo.",
+    "Você está ali parado em cima da bike, peito arfando, suor pingando do queixo na terra vermelha, e pensa: *Como é que ninguém conhece esse lugar?*",
+    "É por causa dessa pergunta que este livro existe."
+   ]
+  },
+  "secret": {
+   "heading": "A Capital Secreta",
+   "body": [
+    "Deixa eu te contar o que a maioria das pessoas acha que sabe sobre Brasília.",
+    "Sabem que é a capital do Brasil. Sabem que foi construída nos anos 1960, erguida do nada no meio do *cerrado*, projetada por Oscar Niemeyer e Lúcio Costa pra parecer um avião visto de cima. Sabem que é cheia de político e de burocrata.",
+    "E é aí que o conhecimento acaba."
+   ]
+  },
+  "unknown": {
+   "body": [
+    "O que elas não sabem, o que nem eu sabia, é que Brasília fica no centro de uma das paisagens naturais mais extraordinárias da América do Sul. O Distrito Federal tem 5.802 quilômetros quadrados de planalto ondulado, vales de calcário, mata de cerrado, córregos de água cristalina e escarpas de tirar o fôlego.",
+    "Fica a mais ou menos 1.100 metros de altitude: dias quentes, manhãs fresquinhas, umidade baixa na seca e nada daquele calor sufocante do litoral.",
+    "E alguém, na verdade muita gente, vem construindo em silêncio uma rede de trilhas de nível mundial no meio disso tudo."
+   ]
+  },
+  "numbers": {
+   "heading": "Os Números Não Mentem",
+   "body": [
+    "Tem de tudo: desde *estradas de terra* planas e lisinhas pro seu primeiro pedal da vida até travessias de 100 quilômetros de matar, com quase 2.000 metros de subida. Dá pra chegar de bike em dezenas de cachoeiras, e milhares de ciclistas participam de pedais em grupo organizados várias vezes por semana.",
+    "Quando eu descobri esses números, achei que tinha algum erro. Aí comecei a pedalar. E parei de questionar."
+   ],
+   "stats": [
+    {
+     "value": 400,
+     "suffix": "+ km",
+     "label": "de trilhas mapeadas: os Caminhos do Planalto Central"
+    },
+    {
+     "value": 136,
+     "suffix": " km",
+     "label": "num único circuito conectado, o maior do Brasil"
+    },
+    {
+     "value": 7,
+     "label": "rotas sinalizadas só na FLONA"
+    },
+    {
+     "value": 2000,
+     "suffix": " m",
+     "label": "de subida nos pedais mais longos"
+    }
+   ]
+  },
+  "story-1": {
+   "heading": "A Minha História",
+   "body": [
+    "Acho que eu devo explicar como um cara que passou dezesseis anos nos Estados Unidos acabou escrevendo um guia de mountain bike sobre Brasília.",
+    "Eu cresci no Guará II. Aos catorze anos fui pros Estados Unidos estudar e fiz o ensino médio em Newton, Massachusetts.",
+    "Oito anos em Massachusetts: estado lindo, inverno terrível. Oito anos na Flórida: praias lindas, planura terrível. Eu dirigia duas horas pra achar uma trilha de verdade e terminava em quarenta e cinco minutos.",
+    "Quando voltei, em 2010, achei uma casa no Grande Colorado, um *condomínio* na beirada da região da Fercal, e me instalei."
+   ]
+  },
+  "story-2": {
+   "body": [
+    "A Fercal acabou sendo o maior acaso da minha vida.",
+    "Minha primeira trilha de verdade foi a dos Tonéis, com meu amigo Luizinho, lá do Guará. Antes de a gente voltar pro carro eu já estava viciado.",
+    "O meu quintal é praticamente a porta de entrada de um sistema de trilhas que se estende por centenas de quilômetros. A vinte minutos da porta de casa, estou num singletrack que parece a Colúmbia Britânica ou Moab. A quarenta, uma cachoeira. Em uma hora, estou no meio da FLONA, só com o cerrado, o canto dos passarinhos e o pneu na terra vermelha batida.",
+    "Em poucos meses, eu já fazia pedais de 40 quilômetros com mais de 800 metros de subida. Aí, em 2015, alinhei na largada da minha primeira prova, em Unaí, Minas Gerais: uma prova em que eu não tinha nada que estar."
+   ],
+   "tip": "Vai se mudar pra Brasília? Mora no norte: Sobradinho, Grande Colorado, Fercal ou Lago Norte. Dá pra sair pedalando da porta de casa direto pra singletrack de nível mundial."
+  },
+  "terrain": {
+   "heading": "O Que Faz Brasília Ser Diferente: o Terreno",
+   "body": [
+    "O Planalto Central fica sobre uma geologia antiquíssima: carste de calcário, laterita, afloramentos de quartzito. Num único pedal você passa de argila vermelha compactada pra descida de pedra solta, travessia de córrego com areia e singletrack lisinho no meio da mata de galeria.",
+    "Brasília vai de uns 750 a 1.350 metros de altitude, então você está sempre subindo ou descendo. Plano é raridade. Suas pernas sabem disso."
+   ]
+  },
+  "climate": {
+   "heading": "O Clima",
+   "body": [
+    "A *seca*, de maio a setembro: céu aberto, 18–28°C, praticamente zero chuva e uma luz dourada que deixa tudo com cara de cenário de filme. A umidade pode cair abaixo de 15%, então se hidratar não é opcional. É sobrevivência.",
+    "As *chuvas*, de outubro a abril, transformam o cerrado numa explosão de verde. Os ipês florescem amarelos e roxos, as cachoeiras correm com força total e, se você acertar o horário, sai pedalando de uma tempestade direto pra um pôr do sol que te faz parar a bike só pra ficar olhando."
+   ]
+  },
+  "infrastructure": {
+   "heading": "A Infraestrutura",
+   "body": [
+    "Isso aqui não é um monte de trilha aleatória aberta no mato. O Rebas do Cerrado passou anos mapeando, sinalizando e cuidando das trilhas. A FLONA tem sinalização profissional, com nível de dificuldade, distâncias e QR codes com os tracks de GPS. O projeto Caminhos do Planalto Central mapeou três arcos de trilhas que somam mais de 400 quilômetros.",
+    "Não é uma expedição desbravando o desconhecido. É um sistema de trilhas maduro e mapeado que, por acaso, é totalmente desconhecido fora do Brasil."
+   ]
+  },
+  "community": {
+   "heading": "A Comunidade",
+   "body": [
+    "Deixei o melhor pro final.",
+    "Existe uma palavra, *pedalada*, que carrega toda uma cultura de experiência compartilhada. Num pedal em grupo aqui você divide história, piada, *rapadura* na parada e guaraná gelado no fim da trilha. Você é convidado pro *churrasco* de alguém no fim de semana seguinte e ganha um convite pro grupo de WhatsApp antes de terminar a primeira volta.",
+    "Meu primeiro grupo foi o Bravos, os camisas amarelas. Depois vieram o Utopia Bike, do RK, e o Império dos Nobres. Todos eles me adotaram do mesmo jeito.",
+    "Não importa se você pedala uma hardtail de R$2.000 ou um foguete de carbono de R$50.000. Aparece com um sorriso no rosto e disposição pra sofrer um pouquinho, e você já é da família."
+   ],
+   "tip": "O jeito mais rápido de entrar: participe de um pedal em grupo do Rebas do Cerrado (pedal.rebas.com.br). É só aparecer. Alguém vai te adotar antes do primeiro quilômetro."
+  },
+  "who": {
+   "heading": "Para Quem É Este Livro",
+   "body": [
+    "*O Viajante Estrangeiro*, que quer terra debaixo dos pneus, nem que seja por um ou dois dias. *O Expatriado*, que precisa de alguma coisa pra não enlouquecer. O mountain bike me salvou; vai te salvar também. *O Ciclista de Outro Estado*, que ouviu os boatos. São todos verdade. *O Iniciante Curioso*, que nunca pedalou. O Capítulo 3 foi escrito pra você."
+   ]
+  },
+  "how": {
+   "heading": "Como Usar Este Livro",
+   "body": [
+    "Iniciante total? Comece pelo Capítulo 3. Só quer as informações das trilhas? Pule pra Parte III: cada trilha tem distância, altimetria, dificuldade e a minha opinião sincera. Veio pela cultura? A Parte IV é onde a mágica acontece.",
+    "Ou leia de capa a capa. Prometo que no final você vai querer comprar uma passagem."
+   ]
+  },
+  "love": {
+   "heading": "Uma Carta de Amor",
+   "body": [
+    "Este livro é parcial. Total e assumidamente parcial.",
+    "Eu amo esta cidade. A arquitetura estranha de nave espacial. O céu absurdo. O fato de você conseguir pedalar de um ministério até uma cachoeira em menos de uma hora. A terra vermelha que mancha pra sempre tudo o que eu tenho. O cheiro do cerrado depois da chuva, de terra, de mel e de alguma coisa antiga que você não consegue nomear.",
+    "Eu amo os ciclistas daqui. Os guerreiros de fim de semana que aparecem antes do sol nascer. Os *velhos* que me largam pra trás em toda subida. Os grupos de mulheres fazendo o esporte crescer mais rápido que ninguém. A molecada empinando a bike nas ciclovias.",
+    "Esta é uma carta de amor a Brasília, escrita com terra vermelha, suor e *saudade*. Bora pedalar."
+   ]
+  }
+ }
+}
