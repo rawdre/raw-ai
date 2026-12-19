@@ -1,0 +1,140 @@
+/* Red Dirt & Big Skies: a graphic-novel reader. Full-bleed photo behind, inked caption
+   boxes riding over it. One look in both themes: the photo is the page. */
+.mtb-root {
+  --dirt: #b5401f;
+  --sun: #f2a03a;
+  --ink: #1d1611;
+  --paper: #fbf3e6;
+  --paper-2: #f3e3c9;
+  --sky: #2c6e9b;
+  --muted: #6b5c50;
+  --shadow: 6px 6px 0 var(--ink);
+  --font-display: var(--mtb-display), "Arial Black", system-ui, sans-serif;
+  --font-reading: var(--mtb-reading), Georgia, serif;
+  --font-hand: var(--mtb-hand), "Comic Sans MS", cursive;
+  color-scheme: dark;
+  background: var(--ink);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+/* ── backdrop ─────────────────────────────── */
+.mtb-backdrop { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: var(--ink); }
+.mtb-layer { position: absolute; inset: 0; opacity: 0; transition: opacity 900ms ease; }
+.mtb-layer.is-on { opacity: 1; }
+.mtb-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mtb-media--blur { filter: blur(28px) saturate(1.2) brightness(.7); transform: scale(1.15); }
+.mtb-media--contain { object-fit: contain; }
+.mtb-kenburns { transform: scale(1.04); }
+.mtb-layer.is-on .mtb-kenburns { animation: mtb-drift 22s ease-out forwards; }
+@keyframes mtb-drift { from { transform: scale(1.04); } to { transform: scale(1.14) translate3d(-1.5%, -1%, 0); } }
+.mtb-shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(29, 22, 17, .35) 0%, rgba(29, 22, 17, 0) 30%, rgba(29, 22, 17, 0) 60%, rgba(29, 22, 17, .55) 100%);
+}
+
+/* ── top bar ──────────────────────────────── */
+.mtb-bar {
+  position: fixed; z-index: 20; top: 0; left: 0; right: 0;
+  display: flex; align-items: center; gap: .75rem;
+  padding: calc(.55rem + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) .55rem max(16px, env(safe-area-inset-left, 0px));
+  background: rgba(29, 22, 17, .72); backdrop-filter: blur(8px); color: var(--paper);
+  font: 600 .85rem var(--font-display);
+}
+.mtb-bar__menu { all: unset; cursor: pointer; padding: .3rem .55rem; border: 2px solid var(--paper); border-radius: 4px; }
+.mtb-bar__where { flex: 1; min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: .85; }
+.mtb-langs { display: flex; border: 2px solid var(--paper); border-radius: 4px; overflow: hidden; }
+.mtb-langs button { all: unset; cursor: pointer; padding: .3rem .55rem; letter-spacing: .06em; }
+.mtb-langs button.is-on { background: var(--sun); color: var(--ink); }
+.mtb-bar button:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.mtb-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--sun); transform-origin: left; }
+@media (max-width: 520px) { .mtb-bar__menu span { display: none; } }
+
+/* ── contents drawer ──────────────────────── */
+.mtb-contents {
+  position: fixed; z-index: 30; inset: 0 auto 0 0; width: min(380px, 88vw); overflow-y: auto;
+  background: var(--paper); border-right: 4px solid var(--ink); box-shadow: var(--shadow);
+  padding: calc(1rem + env(safe-area-inset-top, 0px)) 1.2rem 2rem max(1.2rem, env(safe-area-inset-left, 0px));
+  font-family: var(--font-display);
+}
+.mtb-contents__close { all: unset; cursor: pointer; font-weight: 800; }
+.mtb-contents ol { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .25rem; }
+.mtb-contents a, .mtb-contents span { display: block; padding: .5rem .4rem; color: var(--ink); text-decoration: none; border-bottom: 2px dotted rgba(29, 22, 17, .2); }
+.mtb-contents a:hover { background: var(--paper-2); }
+.mtb-contents b { display: inline-block; min-width: 1.8rem; color: var(--dirt); }
+.mtb-contents .is-soon span { opacity: .5; }
+.mtb-contents i { font: 400 .8rem var(--font-hand); margin-left: .3rem; }
+
+/* ── scenes ───────────────────────────────── */
+.mtb-story { position: relative; z-index: 1; }
+.mtb-scene {
+  min-height: 125svh; display: flex; flex-direction: column; justify-content: center; gap: 1rem;
+  padding-block: 18vh; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.mtb-caption {
+  max-width: 34rem; background: var(--paper); border: 3px solid var(--ink); box-shadow: var(--shadow);
+  padding: 1.2rem 1.35rem; font: 1.08rem/1.65 var(--font-reading);
+}
+.mtb-story > div:nth-child(even) .mtb-caption { margin-left: auto; }
+@media (min-width: 900px) {
+  .mtb-story > div:nth-child(odd) .mtb-caption { margin-left: 6vw; }
+  .mtb-story > div:nth-child(even) .mtb-caption { margin-right: 6vw; }
+}
+.mtb-caption p { margin: 0 0 .8rem; }
+.mtb-caption p:last-child { margin-bottom: 0; }
+.mtb-caption em { color: var(--dirt); font-style: italic; }
+.mtb-heading { font: 800 1.5rem/1.1 var(--font-display); margin: 0 0 .7rem; text-wrap: balance; letter-spacing: -.01em; }
+.mtb-eyebrow { font: 800 .75rem var(--font-display) !important; letter-spacing: .14em; text-transform: uppercase; color: var(--dirt); margin-bottom: .3rem !important; }
+.mtb-fallback { font: 400 .9rem var(--font-hand) !important; background: var(--sun); padding: .2rem .5rem; display: inline-block; }
+
+/* title & chapter openers: bigger, louder */
+.mtb-scene--title { min-height: 100svh; justify-content: flex-end; padding-bottom: 12vh; }
+.mtb-scene--title .mtb-caption { background: none; border: 0; box-shadow: none; color: var(--paper); max-width: 44rem; padding: 0; }
+.mtb-scene--title .mtb-heading {
+  font-size: clamp(2.8rem, 11vw, 6.5rem); line-height: .92; color: var(--paper);
+  text-shadow: 4px 4px 0 var(--dirt), 8px 8px 0 var(--ink);
+}
+.mtb-scene--title p { font: 600 1.05rem var(--font-display); text-shadow: 0 2px 10px rgba(0, 0, 0, .7); }
+.mtb-byline { font: 400 1.25rem var(--font-hand) !important; color: var(--sun); }
+.mtb-scrollhint { font: 400 1rem var(--font-hand) !important; opacity: .9; margin-top: 1.4rem !important; }
+.mtb-scene--chapter .mtb-heading { font-size: clamp(1.9rem, 6vw, 3rem); }
+.mtb-scene--chapter .mtb-caption { border-width: 4px; }
+
+/* stats, quote, tip */
+.mtb-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin: .4rem 0 1rem; }
+.mtb-stat { background: var(--ink); color: var(--paper); padding: .7rem .8rem; display: flex; flex-direction: column; gap: .2rem; }
+.mtb-stat__value { font: 800 clamp(1.6rem, 5vw, 2.2rem)/1 var(--font-display); color: var(--sun); font-variant-numeric: tabular-nums; }
+.mtb-stat__label { font: .8rem/1.3 var(--font-reading); opacity: .9; }
+.mtb-quote {
+  margin: .6rem 0 0; padding: .9rem 1rem; background: #fff; border: 3px solid var(--ink); border-radius: 18px;
+  font: 700 1.2rem/1.3 var(--font-hand); position: relative;
+}
+.mtb-quote::after { content: ""; position: absolute; left: 28px; bottom: -14px; border: 12px solid transparent; border-top-color: var(--ink); border-bottom: 0; }
+.mtb-tip { margin-top: 1rem; padding: .7rem .85rem; background: var(--paper-2); border-left: 6px solid var(--dirt); font: 1.05rem/1.45 var(--font-hand); }
+.mtb-tip__label { display: block; font: 800 .7rem var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: var(--dirt); }
+
+/* director notes: for André while we build */
+.mtb-director {
+  max-width: 34rem; background: rgba(44, 110, 155, .94); color: #fff; border: 2px dashed #fff;
+  padding: .7rem .9rem; font: .85rem/1.45 system-ui, sans-serif;
+}
+.mtb-director p { margin: 0 0 .35rem; }
+.mtb-director__q { background: var(--sun); color: var(--ink); padding: .35rem .5rem; margin-top: .4rem !important; }
+.mtb-story > div:nth-child(even) .mtb-director { margin-left: auto; }
+
+.mtb-end {
+  position: relative; z-index: 1; padding: 20vh max(16px, env(safe-area-inset-right, 0px)) 10vh max(16px, env(safe-area-inset-left, 0px));
+  text-align: center; color: var(--paper); font: 400 1.2rem var(--font-hand);
+}
+.mtb-version { font: .75rem system-ui, sans-serif; opacity: .6; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mtb-layer { transition: none; }
+  .mtb-layer.is-on .mtb-kenburns { animation: none; }
+}
+
+/* Phones are vertical like the reel: let it fill the screen, no blurred frame. */
+@media (max-aspect-ratio: 1/1) {
+  .mtb-media--blur { display: none; }
+  .mtb-media--contain { object-fit: cover; }
+}
