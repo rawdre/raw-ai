@@ -94,15 +94,17 @@ export const EN: Record<string, ChapterText> = {
         heading: "My Story",
         body: [
           "I should probably explain how a guy who spent sixteen years in the United States ended up writing a mountain biking guide to Brasília.",
+          "I grew up in Guará II. At fourteen I left for the United States to study, and went through high school in Newton, Massachusetts.",
           "Eight years in Massachusetts: beautiful state, terrible winters. Eight years in Florida: beautiful beaches, terrible flatness. I'd drive two hours to find a proper trail and be done in forty-five minutes.",
-          "When I came back, I found a house in Grande Colorado, a *condomínio* on the edge of the Fercal region, and settled in.",
+          "When I came back in 2010, I found a house in Grande Colorado, a *condomínio* on the edge of the Fercal region, and settled in.",
         ],
       },
       "story-2": {
         body: [
           "Fercal turned out to be the greatest accident of my life.",
+          "My first real trail was Tonéis, with my friend Luizinho from Guará. I was hooked before we got back to the car.",
           "My backyard is essentially the gateway to a trail system that stretches for hundreds of kilometers. Within twenty minutes of my front door, I'm on singletrack that feels like British Columbia or Moab. Within forty, a waterfall. Within an hour, deep in the FLONA with nothing but cerrado, birdsong, and tires on packed red earth.",
-          "Within months, I was doing 40-kilometer rides with 800+ meters of climbing. Within a year, I was signing up for races I had no business entering.",
+          "Within months, I was doing 40-kilometer rides with 800+ meters of climbing. Then, in 2015, I lined up for my first race in Unaí, Minas Gerais: a race I had no business entering.",
         ],
         tip: "Moving to Brasília? Live in the north: Sobradinho, Grande Colorado, Fercal or Lago Norte. You can ride from your doorstep to world-class singletrack.",
       },
@@ -132,6 +134,7 @@ export const EN: Record<string, ChapterText> = {
         body: [
           "I saved the best for last.",
           "There's a word, *pedalada*, that carries an entire culture of shared experience. On a group ride here you're sharing stories, jokes, *rapadura* at the rest stop, cold guaraná at the trailhead after. You're invited to someone's *churrasco* next weekend and given a WhatsApp invite before you finish your first loop.",
+          "My first crew was Bravos, the yellow jerseys. Later came Utopia Bike from RK and Império dos Nobres. Every one of them adopted me the same way.",
           "It doesn't matter if you ride a R$2,000 hardtail or a R$50,000 carbon rocket ship. Show up with a smile and a willingness to suffer a little, and you're family.",
         ],
         tip: "The fastest way in: join a Rebas do Cerrado group ride (pedal.rebas.com.br). Just show up. Someone will adopt you before the first kilometer.",
