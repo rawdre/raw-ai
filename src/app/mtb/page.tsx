@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Kalam, Literata } from "next/font/google";
+import localFont from "next/font/local";
 import { MtbReader } from "@/components/mtb/MtbReader";
 import "./mtb.css";
 
-const display = Bricolage_Grotesque({ variable: "--mtb-display", subsets: ["latin"], weight: ["600", "800"] });
-const reading = Literata({ variable: "--mtb-reading", subsets: ["latin"], style: ["normal", "italic"] });
-const hand = Kalam({ variable: "--mtb-hand", subsets: ["latin"], weight: ["400", "700"] });
+// Fonts live in the repo so the build never depends on reaching Google Fonts.
+const display = localFont({ variable: "--mtb-display", src: [{ path: "./fonts/BricolageGrotesque-600-normal.woff2", weight: "600" }, { path: "./fonts/BricolageGrotesque-800-normal.woff2", weight: "800" }] });
+const reading = localFont({ variable: "--mtb-reading", src: [{ path: "./fonts/Literata-400-normal.woff2", weight: "400", style: "normal" }, { path: "./fonts/Literata-400-italic.woff2", weight: "400", style: "italic" }] });
+const hand = localFont({ variable: "--mtb-hand", src: [{ path: "./fonts/Kalam-400-normal.woff2", weight: "400" }, { path: "./fonts/Kalam-700-normal.woff2", weight: "700" }] });
 
 export const metadata: Metadata = {
   title: "Red Dirt & Big Skies: Mountain Biking in Brasília, Interactive Edition",

@@ -20,7 +20,6 @@ export const ASSETS: Record<string, Asset> = {
   "sunset-lake": { src: `${B}/sunset-lake.webp`, kind: "image", origin: "real", alt: "Red sun setting over Lago Paranoá", source: "Book photo, p. 206" },
   capybara: { src: `${B}/capybara.webp`, kind: "image", origin: "real", alt: "A capybara grazing, ignoring everyone", source: "Book photo, p. 30" },
   "andre-orange": { src: `${B}/andre-orange.webp`, kind: "image", origin: "real", alt: "André in an orange jersey and helmet above a green valley", source: "Book photo, p. 25", focus: "50% 30%" },
-  "young-rider": { src: `${B}/young-rider.webp`, kind: "image", origin: "real", alt: "A young rider on singletrack through cerrado wildflowers", source: "Book photo, p. 8" },
   "valley-crest": { src: `${B}/valley-crest.webp`, kind: "image", origin: "real", alt: "André with his bike on a ridge above a wide green valley and flat-topped mesas", source: "Google Photos, 1 Apr 2023" },
   "red-road": { src: `${B}/red-road.webp`, kind: "image", origin: "real", alt: "A straight red-dirt road between green walls of cerrado", source: "Book photo, p. 82" },
   "campo-sujo": { src: `${B}/campo-sujo.webp`, kind: "image", origin: "real", alt: "Open cerrado with scattered twisted trees under a big sky", source: "Book photo, p. 28" },

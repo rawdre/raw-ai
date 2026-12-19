@@ -28,7 +28,7 @@ export const BOOK1_ART: Record<string, SceneArt[]> = {
     { id: "dedication", bg: "capybara", question: "The capybaras 'judging us from the riverbanks': where do you actually see them on rides?" },
     { id: "note-1", bg: "andre-orange", question: "What year did you come back to Brasília? Your photos show you on Trilha União in Sept 2018. Was that your first year back?" },
     { id: "note-2", bg: "red-road", question: "Your very first ride 'behind the house': which trail was it, what bike, and who were you with?" },
-    { id: "note-3", bg: "young-rider" },
+    { id: "note-3", bg: "lone-tree-sunset", question: "The book has a photo of a young rider (p. 8). Whose child is it, and is it OK to show them on a public website?" },
     { id: "note-4", bg: "overlook-bike" },
   ],
   ch1: [
