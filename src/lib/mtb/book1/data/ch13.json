@@ -1,0 +1,230 @@
+{
+ "text": {
+  "label": "Chapter 13",
+  "title": "Brasília Bike Camp & Training",
+  "scenes": {
+   "00-bras-lia-bike-camp-training": {
+    "body": [
+     "I used to think getting faster meant just riding more. More kilometers, more hours, more suffering. And look — riding a lot does help. But there came a point where I was putting in the miles and not getting better. My cornering was sloppy. My climbs felt like I was fighting the bike instead of flowing with it. I could ride far, but I couldn’t ride *well*.",
+     "The turning point was the first time I showed up to a skills clinic. A coach watched me descend a rocky section I’d ridden a hundred times and said, “You’re braking with your arms, not your legs.” I had no idea what that meant. Twenty minutes later, after he adjusted my body position, I rode the same section two seconds faster and it felt like floating."
+    ],
+    "heading": "Brasília Bike Camp & Training"
+   },
+   "01-cont": {
+    "body": [
+     "That’s the thing about mountain biking skills — you don’t know what you don’t know. And Brasília, thankfully, has a growing ecosystem of coaches, camps, and training programs that can take your riding from “I survive the trail” to “I *own* the trail.”"
+    ]
+   },
+   "02-skills-clinics-in-bras-lia": {
+    "body": [
+     "*Brasília Bike Camp*",
+     "The Brasília Bike Camp is the gold standard for structured mountain bike instruction in the DF. Founded by riders who got tired of watching people white-knuckle their way down perfectly manageable descents, the camp offers clinics ranging from absolute beginner to advanced racers.",
+     "Their format is smart: half-day sessions that focus on one or two core skills rather than trying to cram everything into a weekend. You might spend a Saturday morning doing nothing but cornering — understanding countersteering, outside foot pressure, where your eyes should be (spoiler: not at your front wheel). The following week might be all about climbing efficiency — gear selection, cadence, when to sit versus stand, and how to read the terrain ahead so you’re never caught in the wrong gear on a steep *subida* (climb)."
+    ],
+    "heading": "Skills Clinics in Brasília"
+   },
+   "03-cont": {
+    "body": [
+     "What I love about the Bike Camp approach is the progression. They don’t throw you onto technical terrain before you’ve nailed the fundamentals. You practice on flat ground. Then gentle slopes. Then moderate trails. Then — only when the movements are becoming automatic — the real stuff."
+    ],
+    "tip": "Don’t skip the beginner clinic even if you’ve been riding for years. I did the “Fundamentals” session after five years of riding and discovered I’d been positioning my feet wrong on descents the entire time. Ego is the enemy of improvement. Show up, shut up, and learn."
+   },
+   "04-private-coaching": {
+    "body": [
+     "Several certified MTB coaches in Brasília offer one-on-one sessions. This is the fastest way to improve because the feedback is immediate and specific to YOUR habits. A good coach will film you riding, play it back, and show you exactly where you’re losing time or wasting energy.",
+     "Expect to pay R$150-300 per hour for private coaching. It sounds steep, but one session with a great coach can fix habits that years of solo riding never will."
+    ],
+    "heading": "Private Coaching"
+   },
+   "05-group-rides-as-training": {
+    "body": [
+     "Don’t underestimate the training value of Brasília’s regular group rides. Riding with people who are faster than you is the best free coaching available. You watch their lines, their body position, their braking points. You learn by osmosis.",
+     "The trick is finding a group that’s *slightly* above your level — enough to push you, not so much that you’re gasping at the back and learning nothing except what your lungs look like when they’re trying to escape your chest.",
+     "Check with Rebas do Cerrado for organized group rides sorted by pace and skill level. The community is genuinely welcoming to riders who want to improve. Just show up, be honest about your level, and be ready to work."
+    ],
+    "heading": "Group Rides as Training"
+   },
+   "06-how-to-level-up-your-riding": {
+    "body": [
+     "*The Five Pillars of MTB Skill*",
+     "After years of riding, coaching conversations, and more crashes than I care to admit, I’ve come to believe mountain biking skill breaks down into five core areas:",
+     "1. Body Position Everything starts here. Heels dropped, elbows bent, hips back on descents, chest over the bars on climbs. Your body is the suspension system that your actual suspension relies on. Get this wrong and no amount of fitness will save you.",
+     "2. Vision Look where you want to go, not where you don’t. This sounds like fortune-cookie advice, but it’s literally the most important skill in mountain biking. Your bike follows your eyes. Look at the rock you want to avoid? You’ll hit it. Look at the clean line beside it? You’ll flow right through."
+    ],
+    "heading": "How to Level Up Your Riding"
+   },
+   "07-cont": {
+    "body": [
+     "3. Braking Most riders brake too much, too late, in the wrong places. Learn to brake *before* the obstacle, not during. Use both brakes, with emphasis on the rear for control. And here’s the counterintuitive truth: better braking means you can actually go *faster*, because you brake later and with more confidence.",
+     "4. Cornering The cerrado trails of Brasília are full of sweeping curves through red dirt — perfect for learning. Outside foot down, inside knee out, weight on the outside pedal, look through the exit. Practice this on gentle corners until it’s muscle memory, then take it to the berms.",
+     "5. Climbing Efficiency Brasília’s gentle undulations are deceptive — they add up. Learning to spin efficiently in the right gear, using momentum, and knowing when to attack versus when to conserve transforms those *morrinhos* (little hills) from energy drains into rhythm sections."
+    ],
+    "tip": "Pick ONE skill per month and focus on it obsessively. January is cornering month? Every ride, every corner, you’re thinking about technique. By month’s end, it’s automatic. Then move to the next skill. Trying to improve everything at once means improving nothing."
+   },
+   "08-strength-conditioning-for-mounta": {
+    "body": [
+     "*Off the Bike Matters*",
+     "Here’s a truth that took me too long to accept: what you do OFF the bike matters as much as what you do ON it. Especially as you get older. Especially in Brasília’s heat.",
+     "Mountain biking demands a specific kind of fitness — a blend of aerobic endurance, explosive power, core stability, and flexibility that no single exercise provides. You need a program."
+    ],
+    "heading": "Strength & Conditioning for Mountain Biking"
+   },
+   "09-the-mtb-strength-foundation": {
+    "body": [
+     "Core Work (3x per week, 15-20 minutes) Your core is your platform. Everything — steering, absorbing impacts, climbing, sprinting — transfers through your core. If it’s weak, energy leaks everywhere.",
+     "Leg Strength (2x per week) You pedal with your legs, yes. But you also absorb impacts, stabilize in corners, and support your body weight on descents with your legs. Build them.",
+     "Upper Body (2x per week) Your arms and shoulders absorb every root, rock, and rut. Neglect them and your hands go numb thirty minutes into a ride, your shoulders ache, and your bike control suffers."
+    ],
+    "heading": "The MTB Strength Foundation",
+    "list": [
+     "Planks (front and side) — build to 60 seconds each",
+     "Dead bugs — 3 sets of 10 per side",
+     "Russian twists with a medicine ball — 3 sets of 15",
+     "Pallof press — 3 sets of 10 per side",
+     "Squats — 3 sets of 8-12",
+     "Romanian deadlifts — 3 sets of 8-10",
+     "Bulgarian split squats — 3 sets of 8 per leg",
+     "Calf raises — 3 sets of 15"
+    ]
+   },
+   "10-cont": {
+    "body": [],
+    "tip": "I do my core work first thing in the morning before the Brasília heat kicks in — 15 minutes on the living room floor with coffee brewing. Make it a habit, not a heroic effort. Consistency beats intensity every single time.",
+    "list": [
+     "Push-ups — 3 sets of 12-15",
+     "Rows (dumbbell or band) — 3 sets of 10",
+     "Shoulder press — 3 sets of 10",
+     "Farmer carries — 3 sets of 30-meter walks"
+    ]
+   },
+   "11-flexibility-mobility": {
+    "body": [
+     "Brasília riders have a secret enemy: the car. Most of us drive to trailheads, sit at desks during the week, and then wonder why our hips are tight and our lower backs hurt on the bike.",
+     "Stretch after every ride. Not before — after. Focus on:",
+     "Ten minutes of post-ride stretching does more for your riding longevity than any supplement or fancy gear."
+    ],
+    "heading": "Flexibility & Mobility",
+    "list": [
+     "Hip flexors (the MTB rider’s nemesis)",
+     "Hamstrings",
+     "Lower back",
+     "Shoulders and neck",
+     "Wrists and forearms"
+    ]
+   },
+   "12-heat-training": {
+    "body": [
+     "Brasília’s dry season is paradise for trail conditions but brutal for human bodies. Temperatures routinely hit 30-35°C with humidity below 20%. Your body loses water faster than you realize, and dehydration destroys performance before you even feel thirsty.",
+     "Heat acclimatization is real training:"
+    ],
+    "heading": "Heat Training",
+    "list": [
+     "Ride early or late. The 6:00-9:00 AM and 4:00-6:30 PM windows are your friends.",
+     "Hydrate before you ride. If your pee isn’t clear before you clip in, you’re already behind.",
+     "Electrolytes, not just water. Sweat takes salt with it. Replace it. Brazilian pharmacies sell *sais de reidratação* (rehydration salts) cheaply.",
+     "Build up gradually. Don’t do your first long ride of the dry season at noon. Acclimate over 2-3 weeks with progressively longer and hotter rides."
+    ]
+   },
+   "13-andr-s-training-philosophy": {
+    "body": [
+     "I’m not a professional athlete. I’m a guy who loves riding bikes, runs a business, has a life, and wants to be riding trails when he’s 70. My training philosophy reflects that.",
+     "Ride for joy first, performance second. The moment training becomes a chore, something is wrong. Every ride should have a moment where you think, “This is why I do this.” If it doesn’t, change something.",
+     "Consistency over heroics. Three 90-minute rides per week beats one epic 6-hour weekend suffer-fest. Your body adapts to regular stimulus, not occasional punishment.",
+     "Listen to your body in the heat. Brasília’s climate is unforgiving. There’s no shame in cutting a ride short when the *seca* (dry season) is at its peak and your head is pounding. Live to ride another day.",
+     "Train your weaknesses, race your strengths. Hate climbing? That’s your training focus. Love descending? Save that for race day. The skills you avoid are the ones holding you back."
+    ],
+    "heading": "André’s Training Philosophy"
+   },
+   "14-cont": {
+    "body": [
+     "Recovery is training. Sleep. Eat well. Stretch. Take rest days. The actual fitness gains happen while you’re NOT riding — your body needs time to rebuild stronger. In Brasília’s heat, this goes double."
+    ],
+    "tip": "Keep a simple training log. Nothing fancy — just date, route, distance, how you felt (1-5 scale), and one thing you learned or noticed. After a few months, the patterns become obvious: when you ride best, what wrecks you, how rest affects performance. Data beats guessing."
+   },
+   "15-finding-your-flow": {
+    "body": [
+     "There’s a state that experienced riders talk about — the Japanese call it *mushin*, “no mind.” You’re descending a trail you know well, and suddenly you’re not thinking anymore. Your body reacts, your bike flows, obstacles appear and disappear beneath your wheels without conscious decision. Time distorts. The world shrinks to the trail ahead and the rhythm of your breath.",
+     "You can’t force flow. But you can create the conditions for it: ride trails you know well, at a pace that challenges but doesn’t overwhelm, with skills sharp enough that technique is automatic.",
+     "That state — that feeling of being completely present, completely alive, completely in motion — is the real reason we train. Not for the Strava times. Not for the podium. For those seconds on the trail where everything else disappears and it’s just you and the cerrado and the sound of dirt under your tires.",
+     "Train for that."
+    ],
+    "heading": "Finding Your Flow"
+   }
+  }
+ },
+ "art": [
+  {
+   "id": "00-bras-lia-bike-camp-training",
+   "bg": "pump-track",
+   "kind": "chapter",
+   "artNote": "A group of riders practicing cornering technique on a dusty berm, an instructor pointing at the ideal line, morning light filtering through cerrado trees"
+  },
+  {
+   "id": "01-cont",
+   "bg": "jump-pov"
+  },
+  {
+   "id": "02-skills-clinics-in-bras-lia",
+   "bg": "rocky-descent"
+  },
+  {
+   "id": "03-cont",
+   "bg": "green-valley-rider",
+   "artNote": "Riders lined up at a skills station, cones on the ground, a coach demonstrating body position on a flat section of trail"
+  },
+  {
+   "id": "04-private-coaching",
+   "bg": "singletrack-2024"
+  },
+  {
+   "id": "05-group-rides-as-training",
+   "bg": "pov-rocky",
+   "artNote": "A coach and rider reviewing video footage on a phone, the trail visible in the background, both pointing at the screen"
+  },
+  {
+   "id": "06-how-to-level-up-your-riding",
+   "bg": "pump-track"
+  },
+  {
+   "id": "07-cont",
+   "bg": "jump-pov",
+   "artNote": "Close-up of a rider’s face, eyes focused ahead on the trail, demonstrating proper vision technique"
+  },
+  {
+   "id": "08-strength-conditioning-for-mounta",
+   "bg": "rocky-descent"
+  },
+  {
+   "id": "09-the-mtb-strength-foundation",
+   "bg": "green-valley-rider",
+   "artNote": "A rider doing trail-side stretching, bike leaning against a cerrado tree, golden morning light"
+  },
+  {
+   "id": "10-cont",
+   "bg": "singletrack-2024"
+  },
+  {
+   "id": "11-flexibility-mobility",
+   "bg": "pov-rocky"
+  },
+  {
+   "id": "12-heat-training",
+   "bg": "pump-track",
+   "artNote": "A rider pouring water over their head at a trail water station, the brutal midday Brasília sun visible overhead"
+  },
+  {
+   "id": "13-andr-s-training-philosophy",
+   "bg": "jump-pov",
+   "question": "Is this still how you train? What does a normal week look like for you now?"
+  },
+  {
+   "id": "14-cont",
+   "bg": "rocky-descent"
+  },
+  {
+   "id": "15-finding-your-flow",
+   "bg": "green-valley-rider",
+   "artNote": "André sitting on a bench at a trailhead, bike beside him, drinking water, cerrado stretching out behind — a moment of rest between efforts"
+  }
+ ]
+}

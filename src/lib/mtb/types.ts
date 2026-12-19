@@ -10,6 +10,8 @@ export type AssetKey = string;
 export type Stat = { value: number; suffix?: string; label: string };
 
 /** One scroll beat: a background that fills the screen and the words that ride over it. */
+export type Fact = { label: string; value: string };
+
 export type SceneText = {
   heading?: string;
   /** Paragraphs. *word* renders as italics (Portuguese terms, emphasis). */
@@ -17,12 +19,22 @@ export type SceneText = {
   tip?: string;
   stats?: Stat[];
   quote?: string;
+  /** Trail card data, straight from the manuscript. */
+  facts?: Fact[];
+  rating?: string;
+  list?: string[];
+  /** Titled tick-off lists (gear checklist). */
+  groups?: { title: string; items: string[] }[];
+  table?: { head: string[]; rows: string[][] };
 };
+
+export type Widget = "checklist" | "seasons" | "map" | "quiz";
 
 export type SceneArt = {
   id: string;
   bg: AssetKey;
-  kind?: "title" | "chapter" | "text";
+  kind?: "title" | "chapter" | "text" | "trail";
+  widget?: Widget;
   /** André's own 📸 note from the manuscript: the picture he imagined here. */
   artNote?: string;
   /** What we still need to ask André about the truth behind this scene. */

@@ -138,3 +138,85 @@
   .mtb-media--blur { display: none; }
   .mtb-media--contain { object-fit: cover; }
 }
+
+/* ── trail cards ──────────────────────────── */
+.mtb-scene--trail .mtb-caption { border-width: 4px; max-width: 38rem; }
+.mtb-rating { font: 700 1.05rem var(--font-hand) !important; color: var(--dirt); }
+.mtb-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 2px; margin: 0 0 1rem; background: var(--ink); border: 2px solid var(--ink); }
+.mtb-facts div { background: var(--paper-2); padding: .4rem .55rem; min-width: 0; }
+.mtb-facts dt { font: 800 .62rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--dirt); }
+.mtb-facts dd { margin: 0; font: .86rem/1.35 var(--font-reading); overflow-wrap: anywhere; }
+.mtb-list { margin: 0 0 .8rem; padding-left: 1.2rem; }
+.mtb-list li { margin-bottom: .35rem; }
+
+/* ── checklist ────────────────────────────── */
+.mtb-checklist ul { list-style: none; padding: 0; margin: .3rem 0 .6rem; display: grid; gap: .35rem; }
+.mtb-checklist label { display: flex; gap: .6rem; align-items: flex-start; cursor: pointer; padding: .35rem .5rem; border: 2px solid var(--ink); background: #fff; }
+.mtb-checklist input { width: 1.2rem; height: 1.2rem; margin-top: .2rem; accent-color: var(--dirt); flex: none; }
+.mtb-checklist input:checked + span { text-decoration: line-through; opacity: .55; }
+.mtb-checklist__count { font: 800 .8rem var(--font-display) !important; color: var(--dirt); margin: 0 !important; }
+
+/* ── chips (season switch, map filter, quiz answers) ── */
+.mtb-chips, .mtb-seasons { display: flex; flex-wrap: wrap; gap: .45rem; margin: .6rem 0; }
+.mtb-chips button, .mtb-seasons button, .mtb-map__list button {
+  font: 700 .85rem var(--font-display); color: var(--ink); background: #fff; border: 2px solid var(--ink);
+  padding: .45rem .75rem; cursor: pointer; box-shadow: 3px 3px 0 var(--ink);
+}
+.mtb-chips button[aria-pressed="true"], .mtb-seasons button[aria-pressed="true"] { background: var(--sun); }
+.mtb-chips button:active, .mtb-seasons button:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.mtb-chips button:focus-visible, .mtb-seasons button:focus-visible, .mtb-map__list button:focus-visible, .mtb-pin:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+
+/* ── trail map ────────────────────────────── */
+.mtb-map__frame {
+  position: relative; aspect-ratio: 1 / 1; max-width: 100%; border: 3px solid var(--ink); margin: .4rem 0 .8rem; overflow: hidden;
+  background:
+    repeating-radial-gradient(circle at 70% 60%, transparent 0 22px, rgba(181, 64, 31, .12) 22px 23px),
+    linear-gradient(rgba(29, 22, 17, .06) 1px, transparent 1px) 0 0 / 10% 10%,
+    linear-gradient(90deg, rgba(29, 22, 17, .06) 1px, transparent 1px) 0 0 / 10% 10%,
+    var(--paper-2);
+}
+.mtb-map__center { position: absolute; transform: translate(-50%, -50%); font: 800 .75rem var(--font-display); color: var(--sky); white-space: nowrap; }
+.mtb-map__n { position: absolute; top: .4rem; right: .5rem; font: 800 .75rem var(--font-display); }
+.mtb-pin-group { position: absolute; transform: translate(-50%, -100%); display: flex; gap: 2px; }
+.mtb-pin {
+  width: 1.9rem; height: 1.9rem; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); border: 2px solid var(--ink);
+  font: 800 .75rem var(--font-display); cursor: pointer; display: grid; place-items: center; padding: 0;
+}
+.mtb-pin { color: #fff; }
+.mtb-pin > * { transform: rotate(45deg); }
+.mtb-pin--beginner { background: #3c8d4f; color: #fff; }
+.mtb-pin--intermediate { background: #2c6e9b; color: #fff; }
+.mtb-pin--advanced { background: #1d1611; color: #fff; }
+.mtb-map__list { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+.mtb-map__list button { width: 100%; text-align: left; box-shadow: none; font-weight: 600; display: flex; gap: .5rem; align-items: center; }
+.mtb-map__list i { margin-left: auto; font: .75rem var(--font-hand); white-space: nowrap; }
+.mtb-dot { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; font-size: .7rem; flex: none; }
+.mtb-map__note { font: .85rem var(--font-hand) !important; margin-top: .6rem !important; }
+
+/* ── quiz ─────────────────────────────────── */
+.mtb-quiz { border: 3px dashed var(--ink); padding: .8rem; background: #fff; }
+.mtb-quiz__step { font: 800 .7rem var(--font-display) !important; letter-spacing: .12em; text-transform: uppercase; color: var(--dirt); margin: 0 !important; }
+.mtb-quiz__q { font: 800 1.2rem/1.2 var(--font-display) !important; margin: .2rem 0 .3rem !important; }
+
+/* ── tables ───────────────────────────────── */
+.mtb-table { overflow-x: auto; margin: .4rem 0; }
+.mtb-table table { border-collapse: collapse; width: 100%; min-width: 30rem; font: .85rem/1.35 var(--font-reading); }
+.mtb-table th { background: var(--ink); color: var(--paper); font: 800 .72rem var(--font-display); text-align: left; padding: .4rem .5rem; }
+.mtb-table td { border-bottom: 1px solid rgba(29, 22, 17, .2); padding: .4rem .5rem; vertical-align: top; }
+.mtb-group-title { font: 800 .8rem var(--font-display) !important; margin: .6rem 0 0 !important; }
+
+/* Phones: trail list wraps the distance under the name; facts sit two to a row. */
+.mtb-map__list button { flex-wrap: wrap; min-width: 0; }
+.mtb-map__list i { white-space: normal; text-align: right; }
+@media (max-width: 560px) {
+  .mtb-map__list i { margin-left: 2rem; width: 100%; text-align: left; }
+  .mtb-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mtb-caption { padding: 1rem 1.05rem; font-size: 1.02rem; }
+}
+/* Tablets: a little more room for the text box. */
+@media (min-width: 700px) and (max-width: 1100px) {
+  .mtb-caption, .mtb-director { max-width: 40rem; }
+}
+.mtb-facts div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.mtb-map__center { transform: translate(-50%, 60%); background: rgba(243, 227, 201, .85); padding: 0 .25rem; }
+.mtb-map__list button > span { flex: 1; min-width: 0; }

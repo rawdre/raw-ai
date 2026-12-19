@@ -1,0 +1,447 @@
+{
+ "text": {
+  "label": "Chapter 6",
+  "title": "Trail Guide — Beginner Trails",
+  "scenes": {
+   "00-trail-guide-beginner-trails": {
+    "body": [
+     "This is where it begins.",
+     "Forget what you’ve seen on YouTube — the cliff drops, the rock gardens, the riders launching off jumps with photographers capturing mid-air perfection. That’s not where mountain biking starts. Mountain biking starts on a dirt road with a gentle slope, a little bit of gravel, and the feeling that you’re leaving the pavement — and the ordinary — behind.",
+     "Brasília has some of the best beginner-friendly trails I’ve ridden anywhere. Wide enough to feel safe, scenic enough to feel rewarded, and just challenging enough to feel like you accomplished something. These are the trails where I fell in love with this sport. They might be where you do too."
+    ],
+    "heading": "Trail Guide — Beginner Trails"
+   },
+   "01-how-to-read-the-trail-descriptio": {
+    "body": [
+     "Each trail in this book follows a standard format:",
+     "I also include my personal rating — a totally subjective, biased assessment based on how much I enjoyed the ride and how likely I am to drag friends there."
+    ],
+    "heading": "How to Read the Trail Descriptions",
+    "list": [
+     "Distance: Total ride distance in kilometers",
+     "Elevation Gain: Total climbing in meters",
+     "Difficulty: Beginner / Intermediate / Advanced",
+     "Time: Estimated riding time (not including stops)",
+     "Surface: What you’ll be riding on",
+     "Water: Is there water available on-trail?",
+     "Trailhead GPS: Starting coordinates",
+     "Best Season: When the trail is at its best",
+     "Highlights: The best parts of the ride"
+    ]
+   },
+   "02-trail-1-flona-rota-1-circuito-in": {
+    "body": [
+     "*The Ride*",
+     "FLONA — the *Floresta Nacional de Brasília* (Brasília National Forest) — is the crown jewel of Brasília’s trail system, and Rota 1 is the entry point.",
+     "This 5-kilometer loop is specifically designed for beginners and families. The trail follows wide, packed-dirt fire roads through classic cerrado vegetation, with gentle grades that never get steep enough to be scary. Every intersection is signposted with route numbers, difficulty ratings, and distances. QR codes on the posts link to GPS tracks you can follow on your phone.",
+     "The beauty of Rota 1 isn’t the technical challenge — there isn’t one. The beauty is the *cerrado* itself. Within minutes of leaving the trailhead, you’re surrounded by twisted *pau-terra* trees, golden grasses, and the distinctive red earth that gives the region its character. Keep your eyes up: toucans frequent the gallery forest edges, and I’ve seen capybaras on the creek crossings even on this short loop.",
+     "This is where I take every visitor for their first ride. Without exception."
+    ],
+    "heading": "Trail 1: FLONA Rota 1 — Circuito Iniciante",
+    "tip": "Arrive early — by 7:00 AM on weekends. FLONA gets popular, and the morning light in the cerrado is impossibly beautiful. The air is cool, the birds are active, and you’ll have the trail mostly to yourself. Plus, you’ll be done before the heat peaks.",
+    "rating": "⭐⭐⭐⭐ — *The perfect first ride in Brasília*",
+    "facts": [
+     {
+      "label": "Distance",
+      "value": "5 km"
+     },
+     {
+      "label": "Elevation Gain",
+      "value": "~80m"
+     },
+     {
+      "label": "Difficulty",
+      "value": "Beginner"
+     },
+     {
+      "label": "Time",
+      "value": "30-45 minutes"
+     },
+     {
+      "label": "Surface",
+      "value": "Packed dirt road, some gravel"
+     },
+     {
+      "label": "Water",
+      "value": "No on-trail water; bring your own"
+     },
+     {
+      "label": "Trailhead GPS",
+      "value": "-15.748, -47.955 (FLONA main entrance, Lago Oeste side)"
+     },
+     {
+      "label": "Best Season",
+      "value": "Year-round (slightly muddy in peak rainy season)"
+     },
+     {
+      "label": "Highlights",
+      "value": "Cerrado immersion, professional signage, wildlife"
+     }
+    ]
+   },
+   "03-trail-2-parque-da-cidade-sarah-k": {
+    "body": [
+     "*The Ride*",
+     "At 420 hectares, the *Parque da Cidade* (City Park) is one of Latin America’s largest urban parks, and it’s threaded with paths that make a perfect gentle introduction to off-road cycling.",
+     "The park has a mix of paved paths and dirt trails, with gentle rolling terrain that’s suitable for absolute beginners and families with children. The iconic TV Tower (*Torre de TV*) provides a constant landmark so you can’t get lost. Water fountains are plentiful, there are *lanchonetes* (snack bars) scattered throughout, and the atmosphere on weekend mornings is pure Brazilian joy — runners, cyclists, families with kids, dogs, *forró* music playing from someone’s speaker.",
+     "This isn’t wilderness mountain biking. But if you’ve never ridden a bike off-road before, this is the place to get comfortable before heading to the cerrado."
+    ],
+    "heading": "Trail 2: Parque da Cidade Sarah Kubitschek — Urban Ride",
+    "rating": "⭐⭐⭐ — *Not really mountain biking, but a great introduction to cycling in Brasília*",
+    "facts": [
+     {
+      "label": "Distance",
+      "value": "5-15 km (multiple loops)"
+     },
+     {
+      "label": "Elevation Gain",
+      "value": "Minimal (50-100m)"
+     },
+     {
+      "label": "Difficulty",
+      "value": "Beginner"
+     },
+     {
+      "label": "Time",
+      "value": "30-90 minutes depending on route"
+     },
+     {
+      "label": "Surface",
+      "value": "Mixed — paved paths and packed dirt"
+     },
+     {
+      "label": "Water",
+      "value": "Water fountains and vendors in park"
+     },
+     {
+      "label": "Trailhead GPS",
+      "value": "-15.802, -47.913 (main park entrance, Asa Sul)"
+     },
+     {
+      "label": "Best Season",
+      "value": "Year-round"
+     },
+     {
+      "label": "Highlights",
+      "value": "Central location, family-friendly, views of TV Tower"
+     }
+    ]
+   },
+   "04-trail-3-lago-parano-circuit-the-": {
+    "body": [
+     "*The Ride*",
+     "Lago Paranoá is the artificial lake that fills the center of Brasília’s *Plano Piloto* (Pilot Plan), and riding around parts of it is one of the city’s great cycling experiences.",
+     "The full circumference of the lake is approximately 80 kilometers, but several shorter routes let you enjoy the lakeside without committing to a full day. The most popular beginner-friendly section runs along the eastern shore, where a mix of dirt roads and paths offer views of the water, the Ponte JK bridge, and — if you ride the right section — the Palácio da Alvorada, the president’s official residence.",
+     "The terrain is gentle, with only mild elevation changes. The surface is mostly packed dirt and gravel, with some paved sections. There’s shade from trees along parts of the route, and you’re never far from civilization — restaurants, gas stations, and *quiosques* (kiosks) dot the lakeside.",
+     "This is a ride for the views, not the challenge. Do it at sunset for the full experience."
+    ],
+    "heading": "Trail 3: Lago Paranoá Circuit — The Lakeside Loop",
+    "tip": "The section near the Ermida Dom Bosco — a small chapel on the lake’s southern shore — has one of the best sunset views in Brasília. Time your ride to arrive there for golden hour. The combination of the lake, the sky, and Niemeyer’s buildings in the distance is worth a thousand photos.",
+    "rating": "⭐⭐⭐⭐ — *The most scenic easy ride in the city*",
+    "facts": [
+     {
+      "label": "Distance",
+      "value": "14-25 km (depending on route variation)"
+     },
+     {
+      "label": "Elevation Gain",
+      "value": "~150-250m"
+     },
+     {
+      "label": "Difficulty",
+      "value": "Beginner to Beginner+"
+     },
+     {
+      "label": "Time",
+      "value": "1-2 hours"
+     },
+     {
+      "label": "Surface",
+      "value": "Dirt road, some pavement, packed trail"
+     },
+     {
+      "label": "Water",
+      "value": "Restaurants and gas stations near the lake"
+     },
+     {
+      "label": "Trailhead GPS",
+      "value": "-15.823, -47.847 (multiple access points around the lake)"
+     },
+     {
+      "label": "Best Season",
+      "value": "Year-round"
+     },
+     {
+      "label": "Highlights",
+      "value": "Lake views, Ponte JK, Palácio da Alvorada, flat-ish terrain"
+     }
+    ]
+   },
+   "05-trail-4-flona-rota-2-stepping-up": {
+    "body": [
+     "*The Ride*",
+     "If Rota 1 is your first date with Brasília’s cerrado, Rota 2 is when you fall in love.",
+     "This 12-kilometer route builds on the same trail network but ventures deeper into FLONA’s conservation area. You’ll still ride mostly on dirt roads, but sections of narrower trail introduce you to the feeling of *singletrack* — a trail just wide enough for one bike, winding through vegetation that brushes your handlebars.",
+     "The elevation gain is still modest at around 180 meters, but you’ll feel the climbs more than on Rota 1. The descents are fun without being scary — gentle slopes on packed dirt where you can practice carrying speed and reading the trail."
+    ],
+    "heading": "Trail 4: FLONA Rota 2 — Stepping Up",
+    "rating": "⭐⭐⭐⭐⭐ — *The ride that hooks you*",
+    "facts": [
+     {
+      "label": "Distance",
+      "value": "12 km"
+     },
+     {
+      "label": "Elevation Gain",
+      "value": "~180m"
+     },
+     {
+      "label": "Difficulty",
+      "value": "Beginner+"
+     },
+     {
+      "label": "Time",
+      "value": "1-1.5 hours"
+     },
+     {
+      "label": "Surface",
+      "value": "Dirt road and packed singletrack"
+     },
+     {
+      "label": "Water",
+      "value": "No on-trail water"
+     },
+     {
+      "label": "Trailhead GPS",
+      "value": "-15.748, -47.955 (FLONA main entrance)"
+     },
+     {
+      "label": "Best Season",
+      "value": "May-November (can be muddy in heavy rains)"
+     },
+     {
+      "label": "Highlights",
+      "value": "Longer cerrado immersion, wildlife, first taste of singletrack"
+     }
+    ]
+   },
+   "06-cont": {
+    "body": [
+     "This is where the cerrado really opens up. The route passes through several vegetation zones: open *campo limpo* on the ridges with sweeping views, dense *cerradão* forest in the valleys, and beautiful *mata de galeria* near the creek crossings. Wildlife sightings are more common here — I’ve seen deer, toucans, and once a pair of hyacinth macaws that made me stop dead in my tracks."
+    ]
+   },
+   "07-trail-5-catingueiro-beginner-var": {
+    "body": [
+     "*The Ride*",
+     "Catingueiro is technically an intermediate trail (the full 27-kilometer version is covered in Chapter 7), but the first 15 kilometers can be ridden as a standalone beginner-plus route that stays on the wider, less technical dirt roads.",
+     "Starting from Vila Boa Vista, the route follows *estradas de terra* (dirt roads) through rolling cerrado and rural farmland. There’s nothing technically challenging — no rock gardens, no significant singletrack, no steep descents. What there is: honest climbing, beautiful scenery, and the kind of ride that builds the endurance foundation you’ll need for bigger adventures.",
+     "This is a training ride, not a destination ride. It’s where you go to put in the kilometers and build your legs for the trails ahead."
+    ],
+    "heading": "Trail 5: Catingueiro (Beginner Variation)",
+    "rating": "⭐⭐⭐ — *Honest work on honest dirt*",
+    "facts": [
+     {
+      "label": "Distance",
+      "value": "15 km (shortened version)"
+     },
+     {
+      "label": "Elevation Gain",
+      "value": "~250m"
+     },
+     {
+      "label": "Difficulty",
+      "value": "Beginner+ (shortened version avoids the harder sections)"
+     },
+     {
+      "label": "Time",
+      "value": "1-1.5 hours"
+     },
+     {
+      "label": "Surface",
+      "value": "Dirt road, packed gravel"
+     },
+     {
+      "label": "Water",
+      "value": "No on-trail water"
+     },
+     {
+      "label": "Trailhead GPS",
+      "value": "-15.585, -47.845 (concentração Vila Boa Vista)"
+     },
+     {
+      "label": "Best Season",
+      "value": "May-October"
+     },
+     {
+      "label": "Highlights",
+      "value": "Rolling cerrado, rural scenery, great for building endurance"
+     }
+    ]
+   },
+   "08-trail-6-parque-vivencial-do-lago": {
+    "body": [
+     "*The Ride*",
+     "Tucked into the Lago Norte residential area, this small park offers a network of trails that wind through wetland-adjacent cerrado. The trails are mostly flat, well-shaded, and peaceful — a world away from the city despite being minutes from supermarkets and restaurants.",
+     "It’s not a trail you travel across Brasília for, but if you live nearby or want a quick, easy ride without the drive to FLONA, it’s perfect. The birdwatching is surprisingly good, with herons, kingfishers, and the occasional *socó* (tiger-heron) in the marshy areas.",
+     "Watch for sandy patches, especially in the dry season — they can grab your front wheel if you’re not expecting them."
+    ],
+    "heading": "Trail 6: Parque Vivencial do Lago Norte",
+    "rating": "⭐⭐⭐ — *A pleasant escape without leaving the city*",
+    "facts": [
+     {
+      "label": "Distance",
+      "value": "8 km (loop options)"
+     },
+     {
+      "label": "Elevation Gain",
+      "value": "~100m"
+     },
+     {
+      "label": "Difficulty",
+      "value": "Beginner"
+     },
+     {
+      "label": "Time",
+      "value": "45-60 minutes"
+     },
+     {
+      "label": "Surface",
+      "value": "Packed dirt, some sand"
+     },
+     {
+      "label": "Water",
+      "value": "No on-trail water"
+     },
+     {
+      "label": "Trailhead GPS",
+      "value": "-15.724, -47.843 (park entrance, Lago Norte)"
+     },
+     {
+      "label": "Best Season",
+      "value": "May-September (sandy/muddy in rains)"
+     },
+     {
+      "label": "Highlights",
+      "value": "Wetland scenery, birdwatching, close to Lago Norte residential area"
+     }
+    ]
+   },
+   "09-general-tips-for-beginner-riders": {
+    "body": [
+     "*Start Early*",
+     "In Brasília, the best riding hours are 6:00-10:00 AM. Temperatures are cooler, the light is beautiful, and the trails are less crowded. By noon, the sun is fierce. By 2:00 PM in the dry season, you’ll feel like you’re riding inside an oven."
+    ],
+    "heading": "General Tips for Beginner Riders"
+   },
+   "10-ride-with-someone": {
+    "body": [
+     "Your first few trail rides should be with an experienced rider or a group. They’ll show you the route, warn you about hazards, and help if anything goes wrong. Join a beginner group ride through Rebas do Cerrado or ask at your local bike shop — someone will gladly take you out."
+    ],
+    "heading": "Ride With Someone"
+   },
+   "11-walk-when-you-need-to": {
+    "body": [
+     "There is zero shame in dismounting and walking a section that feels beyond your skill level. Every advanced rider in Brasília walked sections when they were starting. The trail doesn’t judge you. Push your bike up that hill, remount at the top, and enjoy the descent."
+    ],
+    "heading": "Walk When You Need To"
+   },
+   "12-celebrate-small-wins": {
+    "body": [
+     "The first time you ride a full 10 kilometers without stopping. The first time you clear a creek crossing without putting a foot down. The first time you look at a 20-kilometer route and think “I can do that.” These are milestones. Celebrate them. You’re a mountain biker now."
+    ],
+    "heading": "Celebrate Small Wins",
+    "tip": "After your first few rides, you’re going to be sore in places you didn’t know existed. Your *bunda* (butt), your forearms, your lower back. This is normal. It gets better fast — by ride five or six, the soreness fades and you start to feel the bike as an extension of your body. Push through the first week. I promise it’s worth it."
+   },
+   "map": {
+    "heading": "The Trail Map",
+    "body": [
+     "Every trail in this book, by where it starts. Tap a pin to jump to it."
+    ]
+   },
+   "quiz": {
+    "heading": "Which Trail Is for You?",
+    "body": [
+     "Four questions. One trail to start with."
+    ]
+   }
+  }
+ },
+ "art": [
+  {
+   "id": "00-trail-guide-beginner-trails",
+   "bg": "flona-sign",
+   "kind": "chapter",
+   "artNote": "A wide, smooth dirt road winding through gentle cerrado landscape, golden grass on both sides, a beginner rider smiling broadly, Brasília skyline visible in the hazy distance"
+  },
+  {
+   "id": "map",
+   "bg": "campo-sujo",
+   "widget": "map"
+  },
+  {
+   "id": "quiz",
+   "bg": "golden-singletrack",
+   "widget": "quiz"
+  },
+  {
+   "id": "01-how-to-read-the-trail-descriptio",
+   "bg": "lake-view"
+  },
+  {
+   "id": "02-trail-1-flona-rota-1-circuito-in",
+   "bg": "flona-sign",
+   "kind": "trail",
+   "artNote": "FLONA trailhead with signpost showing route map, riders gathering at the start"
+  },
+  {
+   "id": "03-trail-2-parque-da-cidade-sarah-k",
+   "bg": "golden-grass",
+   "kind": "trail",
+   "artNote": "Paved and dirt bike paths winding through the green park, the TV Tower visible in the background, families and cyclists sharing the space"
+  },
+  {
+   "id": "04-trail-3-lago-parano-circuit-the-",
+   "bg": "forest-singletrack",
+   "kind": "trail",
+   "artNote": "Rider on a dirt path along the shore of Lago Paranoá, water sparkling in the morning sun, sailboats in the distance"
+  },
+  {
+   "id": "05-trail-4-flona-rota-2-stepping-up",
+   "bg": "forest-singletrack",
+   "kind": "trail",
+   "artNote": "Slightly narrower trail in FLONA, more cerrado vegetation pressing in, a rider navigating a gentle curve"
+  },
+  {
+   "id": "06-cont",
+   "bg": "forest-singletrack"
+  },
+  {
+   "id": "07-trail-5-catingueiro-beginner-var",
+   "bg": "pov-grass",
+   "kind": "trail",
+   "artNote": "Open dirt road in the Catingueiro area, rolling terrain, farmland and cerrado mixing at the edges"
+  },
+  {
+   "id": "08-trail-6-parque-vivencial-do-lago",
+   "bg": "carolina-rider",
+   "kind": "trail",
+   "artNote": "A peaceful trail through wetland-adjacent forest, dappled light, a small wooden bridge over a stream"
+  },
+  {
+   "id": "09-general-tips-for-beginner-riders",
+   "bg": "singletrack-sky"
+  },
+  {
+   "id": "10-ride-with-someone",
+   "bg": "flona-sign"
+  },
+  {
+   "id": "11-walk-when-you-need-to",
+   "bg": "lake-view"
+  },
+  {
+   "id": "12-celebrate-small-wins",
+   "bg": "golden-grass"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "text": {
+  "label": "Chapter 14",
+  "title": "Taking It to the Next Level",
+  "scenes": {
+   "00-taking-it-to-the-next-level": {
+    "body": [
+     "We’re near the end of this book, and I want to be honest with you.",
+     "When I started writing, I thought I was making a trail guide. Here are the routes, here’s the gear, here’s how not to die. Practical stuff. But somewhere around Chapter 5, I realized this book is really about something else. It’s about falling in love with a place through the act of riding through it. It’s about the cerrado revealing itself one trail at a time — a waterfall you didn’t know existed, a sunset that stops you mid-pedal, a capybara giving you the most unimpressed look any animal has ever given a human.",
+     "Brasília’s mountain biking scene is young. It’s growing fast. And you’re part of it now.",
+     "This final chapter is about everything else — the resources, the shops, the tools, the competitions, and the future of this thing we love. Consider it your launch pad."
+    ],
+    "heading": "Taking It to the Next Level"
+   },
+   "01-competitions-getting-into-racing": {
+    "body": [
+     "If Chapter 12 got you curious about racing but you’re still hovering over the registration button, let me push you.",
+     "*How to Enter Your First Competition*",
+     "Step 1: Pick the right event. Start small. A 20-30 km fun ride or the beginner category of an established event like the Desafio das Capivaras. Don’t debut at BSB500. Please.",
+     "Step 2: Register online. Most Brasília events use platforms like Ticket Sports (ticketsports.com.br) or Sympla for registration. Follow the event organizer’s Instagram — that’s where registration links drop first, and popular events sell out in hours.",
+     "Step 3: Understand the categories. Brazilian MTB events typically divide by age and gender: - *Sub-30, Master A (30-39), Master B (40-49), Master C (50+)* - *Feminino* (Women’s) and *Masculino* (Men’s) - *Iniciante* (Beginner), *Sport*, *Elite*",
+     "Pick the category that matches your level honestly. There’s no shame in starting in *Iniciante*. There IS shame in starting in Elite and walking your bike up the first climb while 55-year-olds fly past you. Ask me how I know."
+    ],
+    "heading": "Competitions: Getting Into Racing"
+   },
+   "02-cont": {
+    "body": [
+     "Step 4: Get your license (for serious racing). For casual events, you just register and show up. For sanctioned races (affiliated with the Confederação Brasileira de Ciclismo — CBC), you’ll need a racing license. Your local bike shop or cycling club can guide you through the process. It involves a medical certificate (*atestado médico*) and a modest annual fee.",
+     "Step 5: Show up and have fun. Seriously. Your first race is about finishing, not winning. Soak it in."
+    ],
+    "tip": "Your first race will feel twice as hard as your hardest training ride. That’s normal — adrenaline makes you start too fast, nerves burn extra energy, and the unfamiliar course keeps you on edge. Expect it, accept it, and pace yourself. The fun starts at kilometer 10 when the nerves wear off."
+   },
+   "03-the-competitive-pathway": {
+    "body": [
+     "For riders who catch the racing bug, Brasília offers a genuine competitive pathway:",
+     "The DF has produced national-level riders. The talent is here. The trails are here. The question is whether you want it badly enough."
+    ],
+    "heading": "The Competitive Pathway",
+    "list": [
+     "Fun rides and charity events → Learn what racing feels like",
+     "Local events (Capivaras, Desafio FLONA) → Compete in structured categories",
+     "Regional XCM races → Test yourself against a wider field",
+     "State and national championships → Represent the DF",
+     "Ultra-endurance (BSB500, Sertão Diamante) → A different kind of challenge entirely"
+    ]
+   },
+   "04-best-bike-shops-in-bras-lia": {
+    "body": [
+     "A great bike shop isn’t just a store — it’s a community hub, a repair lifeline, and often the first place you hear about a new trail or upcoming event. Brasília has several outstanding shops that serve the MTB community.",
+     "*What to Look For*",
+     "Not all bike shops are created equal. For mountain bikers in Brasília, prioritize shops that:"
+    ],
+    "heading": "Best Bike Shops in Brasília",
+    "list": [
+     "Stock MTB-specific parts. Road bike shops sometimes carry mountain bike gear as an afterthought. You want a shop where the staff rides dirt.",
+     "Have skilled mechanics. Suspension service, tubeless setup, brake bleeding — these require specific knowledge. Ask who works on their forks and shocks.",
+     "Know the local trails. The best shops have staff who ride the trails you ride. They know which tires work on Brasília’s red clay, which brake pads survive the dust, which chain lube handles the *seca*.",
+     "Offer fitting services. A proper bike fit — adjusting saddle height, reach, handlebar position — transforms comfort and performance. Several Brasília shops now offer professional fitting."
+    ]
+   },
+   "05-shop-culture": {
+    "body": [
+     "Brazilian bike shop culture is wonderfully social. It’s normal to hang out, drink a *cafezinho* (small coffee), and talk riding for an hour without buying anything. Shops often sponsor group rides, host race registration, and serve as informal bulletin boards for the community.",
+     "Build a relationship with your local shop. When your derailleur explodes on a Saturday afternoon before a Sunday race, that relationship is worth its weight in titanium."
+    ],
+    "heading": "Shop Culture",
+    "tip": "Support your local bike shop, even when online prices are lower. That shop sponsors local races, employs mechanics who’ll fix your bike at 5 PM on a Friday, and keeps the community alive. The R$20-50 you “save” buying online costs the ecosystem that makes your riding life possible."
+   },
+   "06-online-resources-apps-digital-to": {
+    "body": [
+     "*Strava*",
+     "If you ride in Brasília and you’re not on Strava, do you even ride?",
+     "Strava is the social network for cyclists, and Brasília’s MTB community is deeply embedded in it. Beyond tracking your rides, Strava lets you:",
+     "The free version is solid. The paid version (Strava Summit) adds route planning, live segments, and deeper analytics — worth it if you’re training seriously."
+    ],
+    "heading": "Online Resources, Apps & Digital Tools",
+    "list": [
+     "Discover routes other riders have logged in the DF",
+     "Compare segment times on popular trails (the FLONA segments are fiercely competitive)",
+     "Join clubs like Rebas do Cerrado’s Strava group",
+     "Track your fitness over time with training load analysis"
+    ]
+   },
+   "07-wikiloc": {
+    "body": [
+     "For trail discovery, Wikiloc is indispensable. This platform hosts thousands of GPS tracks uploaded by riders across the DF, complete with elevation profiles, difficulty ratings, photos, and comments.",
+     "Planning a ride on a trail you’ve never done? Search Wikiloc for the trail name, download the GPS track to your phone or bike computer, and follow it. The community-sourced data is remarkably accurate and constantly updated.",
+     "Pro move: After your ride, upload YOUR track with photos and notes. Pay it forward for the next rider."
+    ],
+    "heading": "Wikiloc"
+   },
+   "08-rebas-do-cerrado": {
+    "body": [
+     "Rebas do Cerrado deserves its own section because they’re more than an app or a website — they’re the backbone of organized mountain biking in Brasília.",
+     "At pedal.rebas.com.br, you’ll find: - Detailed trail guides with maps, elevation profiles, and difficulty ratings - Event calendar for the DF and surrounding regions - Community forums and ride reports - Trail condition updates (critical during the transition between dry and rainy seasons)",
+     "Follow them on Instagram and WhatsApp groups for real-time trail conditions and ride announcements. If there’s one resource you bookmark from this entire book, make it Rebas."
+    ],
+    "heading": "Rebas do Cerrado"
+   },
+   "09-other-useful-apps": {
+    "body": [],
+    "heading": "Other Useful Apps",
+    "tip": "Create a dedicated “MTB Brasília” folder on your phone with Strava, Wikiloc, WhatsApp (for group ride coordination), and a basic first-aid guide. Download trail maps offline before you ride — cell signal in the cerrado is unreliable at best and nonexistent at worst.",
+    "list": [
+     "Komoot — Route planning with MTB-specific trail data",
+     "TrailForks — Growing database of Brazilian trails with condition reports",
+     "Google Maps (Satellite view) — Surprisingly useful for spotting unmarked trails and planning routes through the cerrado",
+     "WhatsApp — Not technically a cycling app, but Brasília’s MTB community runs on WhatsApp groups. Join them. That’s where the real-time intelligence lives."
+    ]
+   },
+   "10-the-future-of-mtb-in-bras-lia": {
+    "body": [
+     "I moved back to Brasília after sixteen years in the United States. When I left, mountain biking here was a handful of guys on heavy bikes riding dirt roads. When I came back, I found a fully formed ecosystem — 400 kilometers of mapped trails, organized events, dedicated shops, coaching programs, and a community that rivals anything I saw in the States.",
+     "The growth has been explosive, and it’s not slowing down."
+    ],
+    "heading": "The Future of MTB in Brasília"
+   },
+   "11-what-s-coming": {
+    "body": [
+     "Trail infrastructure is expanding. The Caminhos do Planalto Central project is building a 400-kilometer network of trails connecting the entire DF — three arcs of linked routes that will make Brasília one of the premier trail destinations in South America. This isn’t a dream; it’s under active development.",
+     "The 136-kilometer circuit is growing. The Trilha União, connecting FLONA to Serrinha do Paranoá, is already the largest MTB circuit in Brazil. Plans to extend and improve this network are ongoing.",
+     "International attention is building. As Brazil’s adventure tourism sector grows, Brasília’s unique combination of accessible trails, dramatic landscapes, and modern infrastructure is attracting international riders. The cerrado biome — one of the world’s great biodiversity hotspots — is a draw that no other MTB destination can replicate.",
+     "Women’s participation is surging. The *feminino* categories at local events are growing faster than any other segment. Women-specific clinics, rides, and communities are flourishing. This is transforming the culture in the best possible way."
+    ],
+    "heading": "What’s Coming"
+   },
+   "12-cont": {
+    "body": [
+     "E-bikes are arriving. Love them or hate them, electric mountain bikes are opening the trails to riders who couldn’t access them before — older riders, riders with injuries, riders who want to extend their range. Brasília’s relatively gentle terrain is perfect for e-MTB exploration."
+    ]
+   },
+   "13-the-challenges-ahead": {
+    "body": [
+     "Growth brings challenges. Trail access negotiations with land managers, environmental protection of the cerrado, sustainable trail building, managing user conflicts between hikers, bikers, and equestrians — these are real issues that the community needs to address thoughtfully.",
+     "The Brasília MTB community has a responsibility to be stewards of the cerrado, not just consumers of it. Ride responsibly. Stay on marked trails. Carry out your trash. Support organizations like Rebas do Cerrado that work on trail maintenance and access. The trails we enjoy today exist because someone fought for them. The trails our kids will ride depend on how we treat them now."
+    ],
+    "heading": "The Challenges Ahead"
+   },
+   "14-a-final-word": {
+    "body": [
+     "I want to tell you one more story.",
+     "A few months into writing this book, I was riding alone on a trail near Fercal — my home turf, a route I know by heart. It was late afternoon, the golden hour that Brasília does better than anywhere on Earth. The *ipê amarelo* trees were in bloom, painting the cerrado in splashes of yellow. I came around a bend and startled a pair of *seriemas* (red-legged birds) who shrieked indignantly and stalked away like offended aristocrats.",
+     "I stopped. Straddled my bike. Took off my helmet. Just breathed.",
+     "The cerrado hummed with life. The sky was turning orange and pink and purple. The red dirt on my legs and arms was drying in the warm breeze. My heart rate was still elevated from the last climb. I was completely, perfectly happy."
+    ],
+    "heading": "A Final Word"
+   },
+   "15-cont": {
+    "body": [
+     "That’s what this book is really about. Not gear ratios and tire pressure and race registration. Those things matter — they’re the scaffolding. But the building itself? It’s this. These moments. This landscape. This feeling of being alive and in motion through a place that rewards your attention at every turn.",
+     "Brasília isn’t on most people’s list of dream mountain biking destinations. It should be. And now that you’ve read this book, you know why.",
+     "So clip in. Point your wheel at the red dirt. And go find your own golden hour on the trails of the Planalto Central.",
+     "I’ll see you out there.",
+     "*Bora pedalar.* Let’s ride."
+    ],
+    "tip": "One last one. The best ride you’ll ever do in Brasília isn’t in this book. It’s the one you discover yourself — the unmarked trail that a local tells you about over a beer, the wrong turn that leads somewhere magical, the random Wednesday evening when the light is perfect and the trail is empty and everything clicks. Stay curious. Keep exploring. The cerrado always has one more secret."
+   }
+  }
+ },
+ "art": [
+  {
+   "id": "00-taking-it-to-the-next-level",
+   "bg": "andre-yellow",
+   "kind": "chapter",
+   "artNote": "A wide shot of Brasília’s Esplanada dos Ministérios at golden hour, a mountain biker silhouetted in the foreground, the city’s modernist skyline meeting the cerrado sky — where the journey leads"
+  },
+  {
+   "id": "01-competitions-getting-into-racing",
+   "bg": "pedra-2026"
+  },
+  {
+   "id": "02-cont",
+   "bg": "cartoon-andre",
+   "artNote": "A phone screen showing an event registration page, a finger hovering over the “Inscrever-se” (Sign Up) button"
+  },
+  {
+   "id": "03-the-competitive-pathway",
+   "bg": "uniao-mirante"
+  },
+  {
+   "id": "04-best-bike-shops-in-bras-lia",
+   "bg": "sunset-lake"
+  },
+  {
+   "id": "05-shop-culture",
+   "bg": "cartoon-lake-banner",
+   "artNote": "Interior of a well-stocked Brasília bike shop — bikes hanging from the ceiling, wheels on the wall, a mechanic working in the background"
+  },
+  {
+   "id": "06-online-resources-apps-digital-to",
+   "bg": "andre-yellow"
+  },
+  {
+   "id": "07-wikiloc",
+   "bg": "pedra-2026",
+   "artNote": "A bike computer mounted on handlebars showing a Strava route through FLONA, the trail visible ahead"
+  },
+  {
+   "id": "08-rebas-do-cerrado",
+   "bg": "cartoon-andre",
+   "artNote": "The Rebas do Cerrado website/app showing trail maps and ride information",
+   "question": "Have you ridden with Rebas? A name from the crew would make this real."
+  },
+  {
+   "id": "09-other-useful-apps",
+   "bg": "uniao-mirante"
+  },
+  {
+   "id": "10-the-future-of-mtb-in-bras-lia",
+   "bg": "sunset-lake"
+  },
+  {
+   "id": "11-what-s-coming",
+   "bg": "cartoon-lake-banner"
+  },
+  {
+   "id": "12-cont",
+   "bg": "andre-yellow",
+   "artNote": "A trail marker for Caminhos do Planalto Central, showing the network map, cerrado landscape behind it"
+  },
+  {
+   "id": "13-the-challenges-ahead",
+   "bg": "pedra-2026"
+  },
+  {
+   "id": "14-a-final-word",
+   "bg": "cartoon-andre",
+   "artNote": "A dirt trail stretching into the distance through golden cerrado grass, the famous Brasília sky vast and blue above, a single set of tire tracks leading forward",
+   "question": "Anything you want to say to the reader that is not in the book yet?"
+  },
+  {
+   "id": "15-cont",
+   "bg": "uniao-mirante"
+  }
+ ]
+}

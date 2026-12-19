@@ -1,0 +1,200 @@
+{
+ "text": {
+  "label": "",
+  "title": "Back Matter",
+  "scenes": {
+   "00-acknowledgments": {
+    "body": [
+     "No book is a solo ride.",
+     "First, to the Brasília mountain biking community — the riders, trail builders, event organizers, and weekend warriors who have turned the cerrado into one of Brazil’s great cycling destinations. You built this scene with sweat, passion, and an unreasonable number of WhatsApp messages. This book exists because of you.",
+     "To Rebas do Cerrado — for mapping the trails, organizing the rides, maintaining the routes, and being the connective tissue of MTB in the DF. What you do for this community is immeasurable.",
+     "To the trail builders and maintainers — the people who show up with shovels and machetes to clear routes, mark signage, and keep the trails rideable through seasons wet and dry. You are the unsung heroes.",
+     "To the bike shops of Brasília — for fixing our bikes at impossible hours, sponsoring events, and being the living rooms of our community."
+    ],
+    "heading": "Acknowledgments"
+   },
+   "01-cont": {
+    "body": [
+     "To my family — for understanding when I disappear at dawn on a Saturday and return covered in red dirt, grinning like an idiot. For tolerating the bikes in the living room, the gear in the garage, and the endless trail stories at dinner. Your patience is my greatest luxury.",
+     "To Brasília itself — the city that surprised me. I left Brazil as a young man and came back sixteen years later to discover that the place I’d overlooked had become the place I love most. The cerrado earned my devotion one trail at a time.",
+     "And to you, the reader — for picking up this book, for being curious about this strange and beautiful city, and for wanting to explore it on two wheels. I hope these pages serve you well on the trail.",
+     "*Valeu, galera.* Thank you, everyone."
+    ]
+   },
+   "02-about-the-author": {
+    "body": [
+     "André Raw is a Brazilian cyclist, entrepreneur, and proud *brasiliense* by choice. Born in Brazil, he spent sixteen years living in the United States — eight in Massachusetts and eight in Florida — before returning to Brasília, where he now lives in Grande Colorado, in the Fercal region, at the doorstep of some of the DF’s best trails.",
+     "André rides year-round, logging routes from 17 to 46+ kilometers through the cerrado, FLONA, and the backcountry surrounding Brasília. He is an active member of the local MTB community, a regular at group rides and events, and an advocate for trail access and environmental stewardship.",
+     "When he’s not on a bike, André runs a catering business and spends too much time arguing about tire pressure on the internet.",
+     "*Mountain Biking in Brasília: The Ultimate Guide* is his first book — born from a simple frustration that no English-language resource existed for the incredible riding in the DF, and a deep love for the landscape and community that make it special."
+    ],
+    "heading": "About the Author"
+   },
+   "03-cont": {
+    "body": [
+     "Follow André’s rides on Strava and connect on Instagram for trail updates, ride reports, and the occasional sunset photo that will make you book a flight to Brasília."
+    ]
+   },
+   "04-cont": {
+    "body": [
+     "*Distances and difficulties are approximate. Trail conditions vary by season. Always check current conditions before riding.*"
+    ],
+    "table": {
+     "head": [
+      "Trail",
+      "Distance",
+      "Difficulty",
+      "Highlights"
+     ],
+     "rows": [
+      [
+       "FLONA Rota 1",
+       "5 km",
+       "Beginner",
+       "Gentle introduction, well-signalized"
+      ],
+      [
+       "FLONA Rota 2",
+       "12 km",
+       "Beginner",
+       "Creek crossings, cerrado scenery"
+      ],
+      [
+       "FLONA Rota 3",
+       "18 km",
+       "Intermediate",
+       "Gallery forest, diverse terrain"
+      ],
+      [
+       "FLONA Rota 4",
+       "25 km",
+       "Intermediate",
+       "Elevation gains, great views"
+      ],
+      [
+       "FLONA Rota 5",
+       "32 km",
+       "Advanced",
+       "Technical singletrack, remote sections"
+      ],
+      [
+       "FLONA Rota 6",
+       "38 km",
+       "Advanced",
+       "Full-day commitment, waterfall access"
+      ],
+      [
+       "FLONA Rota 7",
+       "44 km",
+       "Expert",
+       "The ultimate FLONA challenge"
+      ],
+      [
+       "Córrego do Ouro",
+       "48 km",
+       "Difficult",
+       "980m elevation, starts at CIPLAN/Fercal"
+      ],
+      [
+       "Catingueiro",
+       "27 km",
+       "Moderate",
+       "Resistance training, Vila Boa Vista start"
+      ],
+      [
+       "Trilha 3 Riachos",
+       "~30 km",
+       "Challenging",
+       "Cerrado deep cuts, Sobradinho II"
+      ],
+      [
+       "Trilha União",
+       "45 km",
+       "Advanced",
+       "Connects FLONA to Serrinha do Paranoá"
+      ],
+      [
+       "Trilha Olaria",
+       "41 km",
+       "Moderate",
+       "Fazenda Xangui, Cachoeira Três Quedas"
+      ],
+      [
+       "Trilha Pé D’Serra",
+       "100 km",
+       "Expert",
+       "Epic loop around Brazlândia"
+      ],
+      [
+       "Parque Nacional trails",
+       "7-10 km",
+       "Intermediate-Advanced",
+       "Wildlife, iconic landscapes"
+      ]
+     ]
+    }
+   },
+   "05-useful-portuguese-phrases-for-th": {
+    "body": [
+     "Greetings & Basics - *Bora pedalar!* — Let’s ride! - *E aí, beleza?* — Hey, how’s it going? - *Valeu!* — Thanks! (casual) - *Obrigado / Obrigada* — Thank you (male/female speaker) - *Com licença* — Excuse me (passing someone) - *Bom pedal!* — Have a good ride!",
+     "On the Trail - *Trilha* — Trail - *Subida* — Climb / uphill - *Descida* — Descent / downhill - *Morrinho* — Small hill - *Atoleiro* — Mud pit - *Cachoeira* — Waterfall - *Córrego / Riacho* — Stream / creek - *Ponte* — Bridge - *Porteira* — Farm gate - *Curva* — Turn / corner",
+     "Emergencies & Help - *Preciso de ajuda* — I need help - *Estou perdido/a* — I’m lost - *Tem água?* — Do you have water? - *Furou o pneu* — I got a flat tire - *Quebrou a corrente* — My chain broke - *Cadê a saída?* — Where’s the exit?"
+    ],
+    "heading": "Useful Portuguese Phrases for the Trail"
+   },
+   "06-cont": {
+    "body": [
+     "At the Bike Shop - *Câmara de ar* — Inner tube - *Pneu* — Tire - *Freio* — Brake - *Câmbio* — Derailleur - *Corrente* — Chain - *Suspensão* — Suspension fork - *Revisão* — Tune-up / service",
+     "Post-Ride - *Cerveja gelada, por favor* — Cold beer, please - *Que trilha incrível!* — What an amazing trail! - *Tô destruído/a* — I’m wrecked (exhausted) - *Confraternização* — Get-together / celebration - *Churrasco* — Barbecue"
+    ]
+   },
+   "07-resources-links": {
+    "body": [
+     "Trail Information - Rebas do Cerrado — pedal.rebas.com.br - Wikiloc (search “Brasília MTB”) — wikiloc.com - Caminhos do Planalto Central — caminhosdoplanaltocentral.com.br - FLONA de Brasília (official) — gov.br/icmbio",
+     "Apps - Strava — strava.com - Wikiloc — wikiloc.com - Komoot — komoot.com - TrailForks — trailforks.com",
+     "Events - Desafio das Capivaras — follow on Instagram for annual updates - BSB500 — bsb500.com.br - Ticket Sports (event registration) — ticketsports.com.br",
+     "Community - Rebas do Cerrado (Instagram & WhatsApp groups) - Brasília MTB groups on Facebook and WhatsApp - Local bike shop bulletin boards and social media",
+     "Maps & Navigation - Wikiloc GPS tracks for all major DF trails - Google Maps satellite view for route planning - Fercal Trail Guide: *Trilhando o Caminho da Beleza e do Turismo Local* (Instituto Urucuia, 2025)",
+     "Emergency - SAMU (ambulance): 192 - Bombeiros (fire/rescue): 193 - ICMBio (park emergencies): check local postings at trailheads"
+    ],
+    "heading": "Resources & Links"
+   }
+  }
+ },
+ "art": [
+  {
+   "id": "00-acknowledgments",
+   "bg": "cartoon-lake-banner"
+  },
+  {
+   "id": "01-cont",
+   "bg": "pedra-dos-amigos"
+  },
+  {
+   "id": "02-about-the-author",
+   "bg": "lone-tree-sunset",
+   "artNote": "André Raw on his mountain bike, mid-trail, cerrado landscape behind him, grinning",
+   "question": "Update for 2026: what should readers know about you today?"
+  },
+  {
+   "id": "03-cont",
+   "bg": "andre-green"
+  },
+  {
+   "id": "04-cont",
+   "bg": "indio-professor"
+  },
+  {
+   "id": "05-useful-portuguese-phrases-for-th",
+   "bg": "cartoon-lake-banner"
+  },
+  {
+   "id": "06-cont",
+   "bg": "pedra-dos-amigos"
+  },
+  {
+   "id": "07-resources-links",
+   "bg": "lone-tree-sunset"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "text": {
+  "label": "Chapter 3",
+  "title": "Mountain Biking Basics — Choosing Your Bike",
+  "scenes": {
+   "00-mountain-biking-basics-choosing-": {
+    "body": [
+     "You’ve seen the photos. You’ve read about the trails, the waterfalls, the sunsets. You’re in. You want to ride Brasília.",
+     "Now the question that stops most people cold: *Which bike do I buy?*",
+     "I’m going to make this simple. Not because the topic isn’t complex — entire books have been written about bike selection — but because overthinking this decision is the number one thing that keeps people from actually riding. I’ve watched friends spend six months researching bikes while I put 2,000 kilometers on my “good enough” rig. Don’t be that person.",
+     "Let’s get you on a bike."
+    ],
+    "heading": "Mountain Biking Basics — Choosing Your Bike"
+   },
+   "01-mountain-bike-categories-what-s-": {
+    "body": [
+     "The mountain bike world has a taxonomy that can feel like it was designed by a committee of engineers who hate marketing people. Let me cut through it.",
+     "*Hardtail*",
+     "A hardtail has front suspension (a shock-absorbing fork) but no rear suspension. The rear triangle is rigid — “hard tail,” get it?",
+     "Why you want one: - Lighter than full-suspension bikes at the same price point - More efficient on climbs — your pedaling energy goes into forward motion, not bouncing the rear shock - Simpler mechanics = less maintenance = fewer things to break - Forces you to develop better technical skills (you can’t rely on the rear suspension to smooth out your mistakes) - Significantly cheaper than comparable full-suspension bikes",
+     "Why you might not: - Less comfortable on rough, rocky terrain - Less traction on loose descents - Your body absorbs all the impacts the rear wheel hits - On long, rough rides, fatigue accumulates faster",
+     "Best for: Beginners, budget-conscious riders, fitness-focused riders, XC racers, riders on smoother trails"
+    ],
+    "heading": "Mountain Bike Categories: What’s What"
+   },
+   "02-full-suspension": {
+    "body": [
+     "A full-suspension bike (often called “full-sus”) has both front suspension and a rear shock, connected through a linkage system. Both wheels can absorb impacts independently.",
+     "Why you want one: - Dramatically more comfortable on rough terrain - Better traction on loose or rocky descents - More forgiving of mistakes — the bike works with you - Less physical fatigue on long, technical rides - More capable on advanced trails",
+     "Why you might not: - Heavier - More expensive (significantly) - More complex maintenance - Rear suspension absorbs some pedaling energy (“pedal bob”), though modern designs minimize this - Can mask poor technique — you don’t learn to read terrain as well",
+     "Best for: Intermediate to advanced riders, rough/rocky terrain, enduro and trail riding, riders who prioritize comfort and descending"
+    ],
+    "heading": "Full-Suspension"
+   },
+   "03-gravel-adventure-bikes": {
+    "body": [
+     "These aren’t traditional mountain bikes, but they deserve mention because they’re increasingly popular in Brasília. Gravel bikes are essentially road bikes with wider tires, disc brakes, and a more relaxed geometry. They’re designed for *estradas de terra* (dirt roads), fire roads, and smooth trails.",
+     "Why you might want one: If your riding will be primarily on Brasília’s many dirt roads and smooth double-track rather than technical singletrack, a gravel bike is faster and more efficient. Some of the longer routes in the *Caminhos do Planalto Central* network include significant sections that are perfect for gravel bikes.",
+     "Why you might not: They’re not designed for technical singletrack. Take a gravel bike on a rocky FLONA trail and you’ll have a bad time."
+    ],
+    "heading": "Gravel/Adventure Bikes",
+    "tip": "For 90% of riders coming to Brasília, a hardtail is the right first bike. The majority of trails here — especially beginner and intermediate ones — ride beautifully on a good hardtail. I rode my first year entirely on a hardtail and had the time of my life. Save your money for full-suspension once you know you’re committed and you know what kind of riding you love."
+   },
+   "04-understanding-suspension-travel": {
+    "body": [
+     "Suspension travel is measured in millimeters (mm) and tells you how much the fork or shock can compress. More travel = more cushioning = more capability on rough terrain, but also more weight and less pedaling efficiency.",
+     "Here’s a rough guide for Brasília’s trails:"
+    ],
+    "heading": "Understanding Suspension Travel"
+   },
+   "05-cont": {
+    "body": [
+     "For Brasília, 100-130mm is the sweet spot. Most trails here have a mix of climbing and descending with moderate technical features. A 120mm trail bike is the Swiss Army knife — it’ll handle everything from a gentle *estrada de terra* to a rocky FLONA descent without being overgunned for the terrain."
+    ],
+    "table": {
+     "head": [
+      "Travel",
+      "Category",
+      "Best For"
+     ],
+     "rows": [
+      [
+       "80-100mm",
+       "Cross-Country (XC)",
+       "Smooth trails, dirt roads, racing, fitness rides"
+      ],
+      [
+       "100-120mm",
+       "Trail",
+       "All-around riding, most of Brasília’s trails"
+      ],
+      [
+       "130-150mm",
+       "All-Mountain/Enduro",
+       "Rough, technical trails, big descents"
+      ],
+      [
+       "160mm+",
+       "Enduro/Downhill",
+       "Extreme terrain, bike parks"
+      ]
+     ]
+    }
+   },
+   "06-wheel-size": {
+    "body": [
+     "Mountain bikes come in three main wheel sizes, and this matters more than you might think:",
+     "29\" (twenty-niners): The current standard. Larger wheels roll over obstacles more easily, maintain momentum better, and provide more stability at speed. The vast majority of modern mountain bikes come in 29“. For Brasília’s rolling terrain with its roots, rocks, and creek crossings, 29” is ideal.",
+     "27.5\" (also called 650b): Slightly smaller, slightly more nimble. Popular for riders under 170cm tall, or those who prioritize quick handling over rolling speed. You’ll see some riders on 27.5\" in Brasília, and it works fine.",
+     "Mullet (29\" front, 27.5\" rear): A hybrid setup that combines the rollover capability of a 29\" front wheel with the agility of a 27.5\" rear. Increasingly popular, especially on enduro-style bikes.",
+     "My recommendation: Go 29“. Unless you’re significantly shorter than average or have a specific reason to prefer smaller wheels, the 29” standard is the right choice for Brasília’s terrain."
+    ],
+    "heading": "Wheel Size"
+   },
+   "07-what-to-spend-budget-reality": {
+    "body": [
+     "Let’s talk money. I’ll use Brazilian Reais (R$) since that’s what you’ll be shopping in if you’re buying in Brasília, with approximate USD equivalents.",
+     "*Entry Level: R$2,000-5,000 (US$400-1,000)*",
+     "What you get: An aluminum hardtail with basic suspension, mechanical disc brakes, and entry-level components. Brands like GTS, Absolute, Oggi, and Rava offer solid options at this level.",
+     "Honest assessment: These bikes will get you on the trails. They won’t be light, the suspension won’t be plush, and the components will need replacing sooner. But they work. I know riders putting 100+ km per week on bikes at this price point."
+    ],
+    "heading": "What to Spend: Budget Reality"
+   },
+   "08-mid-range-r-5-000-12-000-us-1-00": {
+    "body": [
+     "What you get: An aluminum or carbon hardtail with better suspension (air forks), hydraulic disc brakes, and reliable components. Or an entry-level full-suspension. This is where the riding experience starts to feel genuinely good. Brands like Sense, Caloi, Audax, and Cannondale Trail series live here.",
+     "Honest assessment: This is the sweet spot for most riders. A R$8,000 hardtail from a reputable brand will handle 95% of Brasília’s trails with aplomb and last for years with basic maintenance."
+    ],
+    "heading": "Mid-Range: R$5,000-12,000 (US$1,000-2,500)"
+   },
+   "09-high-end-r-12-000-30-000-us-2-50": {
+    "body": [
+     "What you get: Carbon frames, premium suspension (Fox, RockShox), top-tier drivetrains (Shimano Deore XT/XTR, SRAM GX/X01), and full-suspension platforms that are a revelation on rough terrain. Brands like Specialized, Trek, Scott, and Canyon at this level.",
+     "Honest assessment: These bikes are incredible, and if you have the budget, you’ll love every ride. But don’t let the perfect be the enemy of the good. A R$30,000 bike will not make you three times the rider a R$10,000 bike will. Legs are legs."
+    ],
+    "heading": "High-End: R$12,000-30,000+ (US$2,500-6,000+)",
+    "tip": "If you’re visiting Brasília and don’t want to buy, several shops offer bike rental for trail riding. Brasília Bike Camp and some local shops can set you up with a quality rental for R$100-250 per day. Just call ahead — supply is limited. Check with the LBS (*local bike shop*) near your accommodation."
+   },
+   "10-buying-in-bras-lia": {
+    "body": [
+     "If you’re buying a bike in Brasília, you have several options:",
+     "Local Bike Shops (LBS): Brasília has a healthy network of bike shops, particularly concentrated in the Asa Norte and Lago Sul areas. The advantage of an LBS is that you can test-ride, get fitted, and build a relationship with a mechanic. You’ll pay slightly more than online, but the service is worth it.",
+     "Online Retailers: Sites like Netshoes, Bike Plus, and direct-from-manufacturer options (Sense, Oggi, Absolute) can save 10-20%. The tradeoff: no test ride, and assembly/setup is on you unless you pay a shop.",
+     "Used Market: OLX, Mercado Livre, and Facebook Marketplace have an active used bike market in Brasília. You can find serious deals — I’ve seen carbon full-suspension bikes that retail for R$20,000+ going for R$8,000-12,000 used. The risk: you need to know what you’re looking at. Bring a knowledgeable friend or have a shop inspect the bike before you pay."
+    ],
+    "heading": "Buying in Brasília"
+   },
+   "11-bike-fit-matters": {
+    "body": [
+     "Whatever you buy, get it fitted. A bike that’s the wrong size or poorly adjusted will turn every ride into a misery of sore knees, aching backs, and numb hands. Most shops in Brasília offer basic fitting when you purchase, and some offer professional bike fitting services (called *bike fit*) for R$200-500.",
+     "The basics: when standing over the top tube, you should have 5-10cm of clearance. When seated with your heel on the pedal at the bottom of the stroke, your leg should be almost fully extended. When riding with the ball of your foot on the pedal, you should have a slight bend in the knee."
+    ],
+    "heading": "Bike Fit Matters"
+   },
+   "12-electric-mountain-bikes-e-mtbs": {
+    "body": [
+     "I can’t write a bike chapter in 2026 without mentioning e-MTBs, because they’re everywhere now.",
+     "Electric mountain bikes use a motor (usually mid-drive, mounted at the bottom bracket) to assist your pedaling. They don’t ride themselves — you still have to pedal — but the motor multiplies your effort, making climbs easier and longer rides more accessible.",
+     "The case for e-MTBs in Brasília: The trails here involve a LOT of climbing. If you’re not in peak fitness, an e-MTB can open up trails that would otherwise destroy you. They’re also great for riders recovering from injuries, older riders who want to keep up with the group, and anyone who just wants to ride more and suffer less.",
+     "The case against: Purists will give you grief (ignore them). They’re heavier — 20-25 kg vs 12-15 kg for a regular bike — which makes them harder to handle on technical sections. And they’re expensive: a decent e-MTB starts at R$15,000 and quickly escalates."
+    ],
+    "heading": "Electric Mountain Bikes (e-MTBs)"
+   },
+   "13-cont": {
+    "body": [
+     "My take: No judgment. If an e-MTB gets you on the trails, it’s a good bike. Just be aware that some organized rides and races separate e-MTB and traditional categories, and some trail groups have specific policies."
+    ]
+   },
+   "14-the-most-important-advice-in-thi": {
+    "body": [
+     "Here it is, the thing I most want you to remember:",
+     "The best bike is the one you ride.",
+     "Not the one you research for six months. Not the one you save up for while your fitness deteriorates. Not the one that the forum says is “minimum” for real mountain biking. The one you actually throw a leg over and ride.",
+     "I started riding Brasília’s trails on a R$3,500 hardtail that a bike snob would have laughed at. I rode it for 2,000 kilometers. I rode it through FLONA, up Córrego do Ouro, through rainy-season mud and dry-season dust. I crashed it, fixed it, crashed it again, and loved every kilometer.",
+     "It wasn’t the best bike. It was *my* bike, and it took me to places that changed my life.",
+     "Get a bike. Any bike. And start riding."
+    ],
+    "heading": "The Most Important Advice in This Chapter"
+   }
+  }
+ },
+ "art": [
+  {
+   "id": "00-mountain-biking-basics-choosing-",
+   "bg": "specialized-forest",
+   "kind": "chapter",
+   "artNote": "Row of different mountain bikes leaning against a wooden fence at a trailhead, morning light, cerrado in the background — showing hardtail, full-suspension, and gravel bikes"
+  },
+  {
+   "id": "01-mountain-bike-categories-what-s-",
+   "bg": "wheel-view"
+  },
+  {
+   "id": "02-full-suspension",
+   "bg": "bike-overlook-rail",
+   "artNote": "Close-up of a hardtail mountain bike, highlighting the rigid rear triangle and front suspension fork"
+  },
+  {
+   "id": "03-gravel-adventure-bikes",
+   "bg": "pump-track"
+  },
+  {
+   "id": "04-understanding-suspension-travel",
+   "bg": "jump-pov"
+  },
+  {
+   "id": "05-cont",
+   "bg": "overlook-bike"
+  },
+  {
+   "id": "06-wheel-size",
+   "bg": "andre-cliffs"
+  },
+  {
+   "id": "07-what-to-spend-budget-reality",
+   "bg": "singletrack-2024",
+   "artNote": "Three wheels side by side showing the size difference between 27.5\" and 29\" — visual comparison"
+  },
+  {
+   "id": "08-mid-range-r-5-000-12-000-us-1-00",
+   "bg": "specialized-forest"
+  },
+  {
+   "id": "09-high-end-r-12-000-30-000-us-2-50",
+   "bg": "wheel-view"
+  },
+  {
+   "id": "10-buying-in-bras-lia",
+   "bg": "bike-overlook-rail",
+   "question": "Which bike shop do you trust in Brasília, and what bike do you ride today?"
+  },
+  {
+   "id": "11-bike-fit-matters",
+   "bg": "pump-track"
+  },
+  {
+   "id": "12-electric-mountain-bikes-e-mtbs",
+   "bg": "jump-pov",
+   "artNote": "Illustration: Proper mountain bike fit showing key measurements — standover height, saddle height, reach"
+  },
+  {
+   "id": "13-cont",
+   "bg": "overlook-bike"
+  },
+  {
+   "id": "14-the-most-important-advice-in-thi",
+   "bg": "andre-cliffs"
+  }
+ ]
+}

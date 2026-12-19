@@ -2,8 +2,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { ASSETS } from "./assets";
-import { BOOK1_ART, BOOK1_CHAPTERS } from "./book1/chapters";
-import { EN } from "./book1/en";
+import { BOOK1_ART, BOOK1_CHAPTERS, BOOK1_EN as EN } from "./book1/chapters";
 import { chapterText, parseInline, parseLang } from "./i18n";
 import { LANGS } from "./types";
 

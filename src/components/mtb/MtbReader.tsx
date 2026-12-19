@@ -1,15 +1,15 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { BOOK1_ART, BOOK1_CHAPTERS } from "@/lib/mtb/book1/chapters";
-import { EN } from "@/lib/mtb/book1/en";
+import { BOOK1_ART, BOOK1_CHAPTERS, BOOK1_EN } from "@/lib/mtb/book1/chapters";
 import { chapterText, HTML_LANG, LANG_LABEL, parseLang, UI } from "@/lib/mtb/i18n";
 import { LANGS, type Lang } from "@/lib/mtb/types";
 import { SITE_VERSION } from "@/lib/version";
 import { Backdrop } from "./Backdrop";
 import { SceneCard } from "./SceneCard";
+import { SeasonToggle, TrailMap, TrailQuiz } from "./Widgets";
 
-const BOOKS = { en: EN };
+const BOOKS = { en: BOOK1_EN };
 const LANG_KEY = "mtb-lang";
 
 function readStoredLang(): string | null {
@@ -19,6 +19,13 @@ function storeLang(l: Lang) {
   try { localStorage.setItem(LANG_KEY, l); } catch { /* private mode: the choice just isn't remembered */ }
 }
 
+function widgetFor(widget: string | undefined, setBg: (bg: string | null) => void) {
+  if (widget === "map") return <TrailMap />;
+  if (widget === "quiz") return <TrailQuiz />;
+  if (widget === "seasons") return <SeasonToggle onChange={setBg} />;
+  return undefined;
+}
+
 /** The interactive book: fixed backdrop, scenes scrolling over it, language switch and contents. */
 export function MtbReader() {
   const [lang, setLang] = useState<Lang>("en");
@@ -26,6 +33,7 @@ export function MtbReader() {
   const [active, setActive] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [bgOverride, setBgOverride] = useState<Record<number, string>>({});
 
   // Language and director mode come from the URL first, then the reader's last choice.
   useEffect(() => {
@@ -77,7 +85,7 @@ export function MtbReader() {
 
   return (
     <div className="mtb-root">
-      <Backdrop keys={scenes.map((s) => s.art.bg)} active={active} />
+      <Backdrop keys={scenes.map((s, i) => bgOverride[i] ?? s.art.bg)} active={active} />
 
       <header className="mtb-bar">
         <button type="button" className="mtb-bar__menu" onClick={() => setMenuOpen(true)} aria-expanded={menuOpen} aria-controls="mtb-contents">
@@ -111,12 +119,15 @@ export function MtbReader() {
 
       <main className="mtb-story">
         {scenes.map((s, i) => (
-          <div key={`${s.ch.id}-${s.art.id}`} id={s.art.kind === "chapter" || s.art.kind === "title" ? s.ch.id : undefined}>
-            <SceneCard index={i} art={s.art} text={s.text} lang={lang} chapterLabel={s.label} fallback={s.fallback} director={director} />
+          <div key={`${s.ch.id}-${s.art.id}`} id={s.art.kind === "chapter" || s.art.kind === "title" ? s.ch.id : `${s.ch.id}-${s.art.id}`}>
+            <SceneCard
+              index={i} art={s.art} text={s.text} lang={lang} chapterLabel={s.label} fallback={s.fallback} director={director}
+              widget={widgetFor(s.art.widget, (bg) => setBgOverride((o) => (bg ? { ...o, [i]: bg } : o)))}
+            />
           </div>
         ))}
         <footer className="mtb-end">
-          <p>{ui.soon}: {BOOK1_CHAPTERS.find((c) => !c.ready)?.title[lang]}</p>
+          <p>{BOOK1_CHAPTERS.every((c) => c.ready) ? "Bora pedalar!" : `${ui.soon}: ${BOOK1_CHAPTERS.find((c) => !c.ready)?.title[lang]}`}</p>
           <p className="mtb-version">v{SITE_VERSION}</p>
         </footer>
       </main>

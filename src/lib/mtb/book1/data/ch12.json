@@ -1,0 +1,173 @@
+{
+ "text": {
+  "label": "Chapter 12",
+  "title": "Events & Races",
+  "scenes": {
+   "00-events-races": {
+    "body": [
+     "There’s a moment at the start line of a race that nothing else in life replicates.",
+     "You’re shoulder to shoulder with a hundred other riders. Some are deadly serious — aero helmets, skinsuit, grim focus. Some are grinning like idiots. Someone is fiddling with their cleat. Someone else is taking a selfie. The countdown starts and your heart rate spikes before you’ve turned a single pedal.",
+     "Then the horn blows and everything is noise and dust and adrenaline.",
+     "I entered my first race in Brasília as a joke. A friend dared me. “Just come — it’ll be fun.” I finished near the back, cramped from kilometer 30, and seriously questioned my life choices at kilometer 40. I swore I’d never race again.",
+     "I signed up for the next one the following week."
+    ],
+    "heading": "Events & Races"
+   },
+   "01-cont": {
+    "body": [
+     "Racing isn’t for everyone. But if there’s a competitive bone anywhere in your body — even if it’s only competing against yourself — Brasília’s event calendar offers something extraordinary. From beginner-friendly fun rides to multi-day expeditions that test the limits of human endurance, the DF punches way above its weight in mountain bike events."
+    ]
+   },
+   "02-the-big-events": {
+    "body": [
+     "*Desafio das Capivaras*",
+     "When: Typically July Where: Parque Nacional area / FLONA surrounds Distances: Multiple categories — typically 10 km (kids/beginner), 35 km (sport), 55+ km (elite) Difficulty: Moderate to Hard (depending on category) Vibe: Celebratory, inclusive, community-focused",
+     "Named after Brasília’s most beloved resident — the capybara — this event is the heart of the DF’s racing calendar. It’s the race that everyone does, from first-time racers to podium chasers.",
+     "The Desafio das Capivaras (“Capybara Challenge”) runs through cerrado terrain that showcases the best of Brasília’s landscape: red dirt, gallery forest, creek crossings, and the constant gentle undulations that define the Planalto Central. The course changes slightly each year but always features a mix of fire road and singletrack."
+    ],
+    "heading": "The Big Events"
+   },
+   "03-cont": {
+    "body": [
+     "What makes *Capivaras* special isn’t the course — it’s the atmosphere. This is a celebration of mountain biking culture as much as a race. The start area has a festival vibe: music, food vendors, bike shop tents, mechanic stations. The course is well-marshalled with water stations and mechanical support. And the post-race *confraternização* (get-together) is legendary — cold beer, *churrasco*, and stories that get more dramatic with each telling.",
+     "For first-time racers, the shorter categories provide a structured, supported introduction to competitive riding. You’ll have the energy of a race without the pressure of an elite field. Sign up. You won’t regret it."
+    ],
+    "tip": "Registration fills up fast — Capivaras typically sells out weeks before the event. Check social media for registration opening dates and sign up immediately. Also, pick up your race kit (number, timing chip, swag bag) the day before if possible to avoid the morning-of chaos."
+   },
+   "04-bsb500": {
+    "body": [
+     "When: Typically November Where: Circuit around the DF and surrounding municipalities Distance: 500 km Difficulty: Extreme Vibe: Ultra-endurance, self-supported, mental warfare",
+     "Five hundred kilometers. On dirt. Through the cerrado.",
+     "BSB500 is not a race for most people. It’s a race for people who’ve done all the other races and thought: “That wasn’t enough.”",
+     "The format is straightforward in concept: riders complete a 500-kilometer route through the countryside surrounding Brasília, navigating by GPS, carrying their own supplies, and managing sleep deprivation, equipment failure, and the psychological warfare of very long distances. Cutoff times are generous but real. Support vehicles provide aid at designated checkpoints, but between checkpoints, you’re on your own.",
+     "The route crosses every type of terrain the DF has to offer: paved roads, dirt tracks, farm roads, singletrack, river crossings, and sections where the “road” is more of a suggestion than a reality. Day turns to night turns to day again. You learn things about yourself that no shorter event can teach."
+    ],
+    "heading": "BSB500"
+   },
+   "05-cont": {
+    "body": [
+     "I haven’t done BSB500. I plan to. It scares me, and that’s exactly why I want to do it.",
+     "*Desafio FLONA*",
+     "When: Varies (check annual calendar) Where: FLONA trail system Distances: Multiple categories — typically 20 km, 35 km, and 50+ km Difficulty: Moderate to Hard Vibe: Trail-focused, community-supported, showcase of FLONA",
+     "The Desafio FLONA is the home race — the event that uses Brasília’s most beloved trail system as its course. If you’ve been riding FLONA’s routes all year, this is where you test yourself on familiar terrain against the clock and other riders.",
+     "The course leverages FLONA’s signalized routes, linking them into race-specific loops. The shorter categories stay on the more accessible routes (Rotas 3-4 territory), while the longer categories venture into the deeper, more technical terrain of Rotas 5-7.",
+     "For riders who’ve been training on FLONA all season, this race is a benchmark. You know every creek crossing, every climb, every corner. The question is: how fast can you ride them?"
+    ]
+   },
+   "06-xcm-bras-lia-cross-country-marat": {
+    "body": [
+     "When: Typically September-October Where: Various DF locations Distances: 40 km, 60 km, 80+ km categories Difficulty: Hard Vibe: Competitive, fast, fitness-focused",
+     "XCM is the classic marathon cross-country format: long distance, timed, with a focus on sustained aerobic fitness. The courses use a mix of Brasília’s trail networks, emphasizing speed on dirt roads and technical skill on singletrack sections.",
+     "This is the event for riders who train systematically and want to measure their fitness against a competitive field. The longer categories (60-80+ km) are genuinely demanding — expect 3-5 hours of sustained effort."
+    ],
+    "heading": "XCM Brasília (Cross-Country Marathon)"
+   },
+   "07-sert-o-diamante": {
+    "body": [
+     "When: Typically October Where: Sertão region north of Brasília (see Chapter 10) Format: Multi-stage event (3-5 days) Daily distances: 30-100+ km per stage Difficulty: Advanced to Expert Vibe: Expedition, adventure, camaraderie in adversity",
+     "The Sertão Diamante is not just a race — it’s an experience. Over multiple days, riders traverse the diamond mining backcountry north of Brasília, camping, riding, and discovering landscapes that most Brasilienses have never seen.",
+     "Each day brings a different stage with different terrain and distances. Support vehicles carry camping gear and supplies between stage points. Riders are responsible for their own hydration and nutrition during stages but can restock at transitions.",
+     "The camaraderie at Sertão Diamante is intense — the shared suffering of multi-day expedition riding bonds people in ways that single-day events can’t. Riders who’ve done Sertão Diamante talk about it for years."
+    ],
+    "heading": "Sertão Diamante"
+   },
+   "08-smaller-events-regular-races": {
+    "body": [
+     "Beyond the marquee events, Brasília has a calendar packed with smaller races, group challenges, and regular competitive events:",
+     "Night rides: Several groups organize competitive night rides through FLONA and other trail systems, with riders required to use lights. These are incredible experiences — the cerrado at night is a different world.",
+     "Time trials: Informal timed segments on popular routes, tracked via Strava. The competition is virtual but intense. Check the Strava segment leaderboards for FLONA’s routes to see the times to beat.",
+     "Charity rides: Annual rides that raise money for local causes, usually with a festival atmosphere and family-friendly distances.",
+     "Shop-sponsored rides: Local bike shops organize rides and mini-races to build community and showcase products. These are often free and open to all levels."
+    ],
+    "heading": "Smaller Events & Regular Races"
+   },
+   "09-how-to-get-started-racing": {
+    "body": [
+     "*Your First Event: A Practical Guide*",
+     "1. Choose a beginner-friendly event. Desafio das Capivaras (short distance), Desafio FLONA (short distance), or a charity ride. Look for events with 20-30 km categories.",
+     "2. Register early. Events sell out. Follow the organizers on social media for registration announcements.",
+     "3. Train on the course. If the event is on FLONA trails, ride those trails in training. Familiarity with the terrain is a massive advantage.",
+     "4. Prepare your bike. Get a tune-up 1-2 weeks before the event. New tires if needed. Fresh brake pads. Clean drivetrain. Do NOT try new equipment on race day.",
+     "5. Pre-ride nutrition. Eat a solid meal 2-3 hours before the start. Nothing new, nothing exotic — eat what you know works. Hydrate well the day before."
+    ],
+    "heading": "How to Get Started Racing"
+   },
+   "10-cont": {
+    "body": [
+     "6. On race day: - Arrive at least 1 hour before your start time - Set up your bike, warm up, check in - Pin your number on your jersey (safety pins, not tape) - Line up according to your estimated speed — fast riders front, slower riders back - Start conservatively — the first 10 minutes of a race are where most people blow up by going out too hard - Ride YOUR race, not someone else’s - Enjoy it",
+     "7. After the race: Eat, drink, recover. Sign up for the next one."
+    ],
+    "tip": "Race-day nerves are real, even for experienced riders. My pre-race routine: arrive early, set up slowly, ride a 10-minute warm-up, eat a banana, use the bathroom (critical — nothing worse than needing a bathroom break at kilometer 15), and take three deep breaths at the start line. The nerves transform into energy the moment the horn sounds."
+   },
+   "11-the-racing-calendar": {
+    "body": [
+     "Brasília’s racing calendar loosely follows the seasons:",
+     "May-June: Season openers. Shorter events to kick off the dry season. Shakedown races.",
+     "July-August: Peak season. Major events including Desafio das Capivaras. Best weather, best trail conditions.",
+     "September-October: Late season. XCM and longer-format events. Trail conditions still good but warming up.",
+     "November: Season closer. BSB500 for the extreme crowd. Transition to rainy season.",
+     "December-April: Off-season for formal events (rain), but informal group rides continue year-round.",
+     "Follow local cycling media, Rebas do Cerrado social channels, and bike shop bulletin boards for the most up-to-date calendar. Dates shift annually."
+    ],
+    "heading": "The Racing Calendar"
+   }
+  }
+ },
+ "art": [
+  {
+   "id": "00-events-races",
+   "bg": "race-dust",
+   "kind": "chapter",
+   "artNote": "Mass start of a mountain bike race — hundreds of riders surging forward on a wide dirt road, dust rising, numbers pinned to jerseys, the energy electric and chaotic"
+  },
+  {
+   "id": "01-cont",
+   "bg": "group-red-road"
+  },
+  {
+   "id": "02-the-big-events",
+   "bg": "group-dust"
+  },
+  {
+   "id": "03-cont",
+   "bg": "group-arch",
+   "artNote": "Riders on the Desafio das Capivaras course, cerrado scenery, a capybara sign or marker visible"
+  },
+  {
+   "id": "04-bsb500",
+   "bg": "group-climb",
+   "artNote": "Ultra-endurance riders on a remote dirt road, headlamps on, the scale and emptiness of the route visible"
+  },
+  {
+   "id": "05-cont",
+   "bg": "andre-yellow"
+  },
+  {
+   "id": "06-xcm-bras-lia-cross-country-marat",
+   "bg": "race-dust",
+   "artNote": "Riders navigating FLONA’s singletrack during the Desafio FLONA event, race numbers visible, cerrado backdrop"
+  },
+  {
+   "id": "07-sert-o-diamante",
+   "bg": "group-red-road",
+   "artNote": "Riders in a vast, empty landscape — the Sertão Diamante backcountry, a sense of adventure and isolation"
+  },
+  {
+   "id": "08-smaller-events-regular-races",
+   "bg": "group-dust"
+  },
+  {
+   "id": "09-how-to-get-started-racing",
+   "bg": "group-arch"
+  },
+  {
+   "id": "10-cont",
+   "bg": "group-climb"
+  },
+  {
+   "id": "11-the-racing-calendar",
+   "bg": "andre-yellow",
+   "artNote": "A rider crossing a finish line, arms raised, crowd cheering, mud-covered and euphoric"
+  }
+ ]
+}
