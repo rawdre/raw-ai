@@ -329,18 +329,17 @@
   },
   {
    "id": "07-trail-10-trilha-olaria-the-water",
-   "bg": "waterfall-bike-2026",
+   "bg": "andre-falls",
    "kind": "trail",
-   "artNote": "Cachoeira Três Quedas in full flow, multiple cascades, a swimming pool at the base, bikes visible on the rocks above",
-   "question": "Is the waterfall in your Jan 2026 photo the Olaria falls? If not, which one?"
+   "artNote": "Cachoeira Três Quedas in full flow, multiple cascades, a swimming pool at the base, bikes visible on the rocks above"
   },
   {
    "id": "08-cont",
-   "bg": "waterfall-bike-2026"
+   "bg": "andre-falls"
   },
   {
    "id": "09-trail-11-chapada-imperial-cerrad",
-   "bg": "valley-crest",
+   "bg": "golden-singletrack",
    "kind": "trail",
    "artNote": "A trail climbing through dense cerrado with rock outcrops, a sweeping valley view opening up ahead"
   },

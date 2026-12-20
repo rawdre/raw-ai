@@ -40,31 +40,30 @@ export const BOOK1_CHAPTERS: ChapterMeta[] = [
   { id: "back", label: "", title: { en: "Resources & About the Author", pt: "Recursos e sobre o autor", es: "Recursos y sobre el autor" }, ready: true },
 ];
 
-// The scene plan: which picture sits behind each beat, André's original photo note,
-// and the question we still owe him. Same art in every language.
+// The scene plan: the picture for each page and André's original photo note. Same art in every language.
 const HAND_ART: Record<string, SceneArt[]> = {
   opening: [
     { id: "title", bg: "reel", kind: "title", artNote: "Silhouette of a mountain biker against Brasília's golden sunset, red laterite dust in the air." },
-    { id: "dedication", bg: "capybara", question: "The capybaras 'judging us from the riverbanks': where do you actually see them on rides?" },
-    { id: "note-1", bg: "andre-orange", question: "The book says 16 years in the US (8 Massachusetts, 8 Florida). You left at 14 and came back in 2010: is the 8 + 8 split right?" },
-    { id: "note-2", bg: "red-road", question: "Answered: first trail = Tonéis with Luizinho. Follow-up: what year, and what bike were you riding?" },
-    { id: "note-3", bg: "lone-tree-sunset", question: "The book has a photo of a young rider (p. 8). Whose child is it, and is it OK to show them on a public website?" },
+    { id: "dedication", bg: "capybara" },
+    { id: "note-1", bg: "andre-orange" },
+    { id: "note-2", bg: "red-road" },
+    { id: "note-3", bg: "daughter-trail", pin: true },
     { id: "note-4", bg: "overlook-bike" },
   ],
   ch1: [
-    { id: "climb", bg: "valley-crest", kind: "chapter", artNote: "Aerial shot of singletrack through golden cerrado, Brasília's skyline on the horizon, late light." },
+    { id: "climb", bg: "golden-singletrack", kind: "chapter", artNote: "Aerial shot of singletrack through golden cerrado, Brasília's skyline on the horizon, late light." },
     { id: "secret", bg: "pedra-dos-amigos" },
     { id: "unknown", bg: "creek-crossing", artNote: "Rider crossing a shallow creek, water splashing, green canopy overhead." },
-    { id: "numbers", bg: "campo-sujo", question: "Have you ridden the full 136 km circuit (FLONA, Trilha União, Serrinha)? If yes, there is a story in that." },
-    { id: "story-1", bg: "uniao-arch-2018", question: "Answered: Guará II, left at 14, high school in Newton MA, back in 2010." },
-    { id: "story-2", bg: "red-road", artNote: "André's bike against a FLONA trail marker, morning mist.", question: "Answered: Unaí (MG), 2015. Follow-up: what was the race called, how long, and how did you finish?" },
+    { id: "numbers", bg: "campo-sujo" },
+    { id: "story-1", bg: "uniao-arch-2018" },
+    { id: "story-2", bg: "red-road", artNote: "André's bike against a FLONA trail marker, morning mist." },
     { id: "terrain", bg: "golden-grass" },
-    { id: "climate", bg: "lone-tree-sunset", question: "This sunset was shot near Grande Colorado in Oct 2026. Is it a spot you ride to?" },
+    { id: "climate", bg: "lone-tree-sunset", pin: true },
     { id: "infrastructure", bg: "uniao-map", artNote: "Close-up of a FLONA signpost with difficulty rating, distance and QR code." },
-    { id: "community", bg: "group-2018", question: "Answered: Bravos (yellow jerseys). Follow-up: one Bravos moment you will never forget?" },
+    { id: "community", bg: "group-2018" },
     { id: "who", bg: "utopia-club" },
     { id: "how", bg: "uniao-mirante", artNote: "Riders at a trailhead at dawn, headlamps on, breath visible in the cool air." },
-    { id: "love", bg: "sunset-lake", artNote: "Esplanada at sunset, a lone cyclist with the Congresso glowing behind.", question: "Which 'velho' drops you on every climb? Give me a name and a moment." },
+    { id: "love", bg: "sunset-lake", artNote: "Esplanada at sunset, a lone cyclist with the Congresso glowing behind." },
   ],
 };
 

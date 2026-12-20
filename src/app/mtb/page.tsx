@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Red Dirt & Big Skies: Mountain Biking in Brasília, Interactive Edition",
   description: "André Raw's guide to mountain biking in Brasília, told scene by scene over real photos from the trails. English, Português, Español.",
   alternates: { canonical: "/mtb" },
-  openGraph: { title: "Red Dirt & Big Skies", description: "Mountain biking in Brasília, the interactive edition.", images: [{ url: "/mtb/book1/valley-crest.webp" }] },
+  openGraph: { title: "Red Dirt & Big Skies", description: "Mountain biking in Brasília, the interactive edition.", images: [{ url: "/mtb/book1/cartoon-lake-banner.webp" }] },
 };
 
 export default function MtbPage() {

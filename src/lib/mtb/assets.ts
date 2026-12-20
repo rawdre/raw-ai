@@ -7,7 +7,7 @@ export type Asset = {
   kind: "image" | "video";
   poster?: string;
   origin: "real" | "cartoon";
-  /** Where the original lives, for the director view. */
+  /** Where the original lives (credit / provenance). */
   source: string;
   /** CSS object-position, so the subject stays in frame on phones. */
   focus?: string;
@@ -18,9 +18,10 @@ const B = "/mtb/book1";
 export const ASSETS: Record<string, Asset> = {
   reel: { src: `${B}/reel.mp4`, poster: `${B}/reel-poster.jpg`, kind: "video", origin: "real", alt: "André's reel: red-dirt POV cutting to illustrated cerrado scenes", source: "Instagram reel Dc9tm3vzkOH" },
   "sunset-lake": { src: `${B}/sunset-lake.webp`, kind: "image", origin: "real", alt: "Red sun setting over Lago Paranoá", source: "Book photo, p. 206" },
+  "daughter-trail": { src: `${B}/daughter-trail.webp`, kind: "image", origin: "real", alt: "André's daughter riding a red-dirt singletrack through cerrado flowers, the TV tower behind her", source: "Book photo, p. 8 (shared with André's OK, 12/20)", focus: "50% 40%" },
+  "spider-helmet": { src: `${B}/spider-helmet.webp`, kind: "image", origin: "cartoon", alt: "Cartoon: a hairy spider sitting inside André's bike helmet on the red dirt", source: "Higgsfield cartoon from André's story (12/20)" },
   capybara: { src: `${B}/capybara.webp`, kind: "image", origin: "real", alt: "A capybara grazing, ignoring everyone", source: "Book photo, p. 30" },
   "andre-orange": { src: `${B}/andre-orange.webp`, kind: "image", origin: "real", alt: "André in an orange jersey and helmet above a green valley", source: "Book photo, p. 25", focus: "50% 30%" },
-  "valley-crest": { src: `${B}/valley-crest.webp`, kind: "image", origin: "real", alt: "André with his bike on a ridge above the Carolina valley and its flat-topped mesas", source: "Google Photos, 1 Apr 2023 · Carolina, near Grande Colorado" },
   "red-road": { src: `${B}/red-road.webp`, kind: "image", origin: "real", alt: "A straight red-dirt road between green walls of cerrado", source: "Book photo, p. 82" },
   "campo-sujo": { src: `${B}/campo-sujo.webp`, kind: "image", origin: "real", alt: "Open cerrado with scattered twisted trees under a big sky", source: "Book photo, p. 28" },
   "creek-crossing": { src: `${B}/creek-crossing.webp`, kind: "image", origin: "real", alt: "A rider splashing through a creek under green canopy", source: "Book photo, p. 105" },
@@ -60,7 +61,7 @@ export const ASSETS: Record<string, Asset> = {
   "singletrack-2024": { src: `${B}/singletrack-2024.webp`, kind: "image", origin: "real", alt: "A rider on tight singletrack through the brush", source: "Google Photos, 27 Apr 2024" },
   "jump-pov": { src: `${B}/jump-pov.webp`, kind: "image", origin: "real", alt: "POV: a dirt jump line", source: "Google Photos, 4 Jul 2024" },
   "green-valley-rider": { src: `${B}/green-valley-rider.webp`, kind: "image", origin: "real", alt: "A rider dropping into a green valley", source: "Google Photos, 15 May 2025" },
-  "waterfall-bike-2026": { src: `${B}/waterfall-bike-2026.webp`, kind: "image", origin: "real", alt: "André's bike lying by a waterfall", source: "Google Photos, 27 Jan 2026" },
+  "waterfall-bike-2026": { src: `${B}/waterfall-bike-2026.webp`, kind: "image", origin: "real", alt: "André\'s bike resting beside Cachoeira do Buriti, near his house", source: "Google Photos, 27 Jan 2026" },
   "pedra-2026": { src: `${B}/pedra-2026.webp`, kind: "image", origin: "real", alt: "A bike at the Pedra dos Amigos lookout", source: "Google Photos, 2 May 2026" },
   "crash": { src: `${B}/crash.webp`, kind: "image", origin: "real", alt: "A rider down on the trail after a crash", source: "Google Photos" },
   "andre-green": { src: `${B}/andre-green.webp`, kind: "image", origin: "real", alt: "André grinning in a green jersey on the trail", source: "Google Photos, 31 Dec 2023", focus: "50% 30%" },

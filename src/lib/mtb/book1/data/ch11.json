@@ -16,7 +16,8 @@
    "01-rebas-do-cerrado-the-backbone": {
     "body": [
      "If you spend any time in Brasília’s mountain biking scene, you’ll hear one name constantly: *Rebas do Cerrado*.",
-     "Rebas (short for *rebas*, a colloquial term for a group ride or outing) is the primary mountain biking community organization in the DF. But calling them an “organization” undersells what they actually are. They’re trail builders, route mappers, event organizers, community builders, and the de facto custodians of Brasília’s trail culture."
+     "Rebas (short for *rebas*, a colloquial term for a group ride or outing) is the primary mountain biking community organization in the DF. But calling them an “organization” undersells what they actually are. They’re trail builders, route mappers, event organizers, community builders, and the de facto custodians of Brasília’s trail culture.",
+     "I've ridden with Rebas myself, and I recommend it to anyone new in town."
     ],
     "heading": "Rebas do Cerrado: The Backbone"
    },
@@ -148,8 +149,7 @@
   {
    "id": "01-rebas-do-cerrado-the-backbone",
    "bg": "utopia-club",
-   "artNote": "Rebas do Cerrado group jersey, the distinctive logo, riders wearing it on a trail",
-   "question": "Have you ridden with Rebas? A name from the crew would make this real."
+   "artNote": "Rebas do Cerrado group jersey, the distinctive logo, riders wearing it on a trail"
   },
   {
    "id": "02-cont",

@@ -8,6 +8,7 @@ import { parsePage, placePictures, spreadOf, turn } from "@/lib/mtb/pages";
 import { LANGS, type Lang } from "@/lib/mtb/types";
 import { SITE_VERSION } from "@/lib/version";
 import { BookPage } from "./BookPage";
+import { ShareButton, useTextScale } from "./ReaderTools";
 import { SeasonToggle, TrailMap, TrailQuiz } from "./Widgets";
 
 const BOOKS = { en: BOOK1_EN, pt: BOOK1_PT, es: BOOK1_ES };
@@ -35,10 +36,11 @@ function useWide(): boolean {
 /** The book: pages turned with arrows, swipes or the keyboard; one page on phones, a spread on desktops. */
 export function MtbReader() {
   const [lang, setLang] = useState<Lang>("en");
-  const [director, setDirector] = useState(false);
   const [page, setPage] = useState(0);
   const [dir, setDir] = useState<"next" | "prev">("next");
   const [menuOpen, setMenuOpen] = useState(false);
+  const [textScale, cycleTextScale] = useTextScale();
+  const [shareUrl, setShareUrl] = useState("");
   const [seasonPic, setSeasonPic] = useState<Record<number, string>>({});
   const wide = useWide();
   const touch = useRef<{ x: number; y: number } | null>(null);
@@ -53,22 +55,24 @@ export function MtbReader() {
   }), [lang]);
   const total = pages.length;
 
-  // Each photo is printed once in the whole book; covers, chapter openers and the season page go first.
+  // Each photo is printed once in the whole book; covers, chapter openers, pinned pages and the season page go first.
   const pictures = useMemo(() => placePictures(
     pages.map((p) => p.art.bg),
-    pages.map((p) => p.art.kind === "title" || p.art.kind === "chapter" || p.art.widget === "seasons"),
+    pages.map((p) => p.art.pin || p.art.kind === "title" || p.art.kind === "chapter" || p.art.widget === "seasons"),
   ), [pages]);
 
-  // Language, director mode and the page come from the URL first, then the reader's last visit.
+  // Language and the page come from the URL first, then the reader's last visit.
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);
     setLang(parseLang(q.get("lang") ?? readStored(LANG_KEY)));
-    setDirector(q.has("director"));
     const start = parsePage(window.location.hash, total) ?? parsePage(readStored(PAGE_KEY), total);
     if (start !== null) setPage(start);
   }, [total]);
 
-  useEffect(() => { document.documentElement.lang = HTML_LANG[lang]; }, [lang]);
+  useEffect(() => {
+    document.documentElement.lang = HTML_LANG[lang];
+    setShareUrl(`${window.location.origin}/mtb?lang=${lang}`);
+  }, [lang]);
 
   const goTo = useCallback((target: number) => {
     if (target < 0 || target >= total) return;
@@ -133,12 +137,14 @@ export function MtbReader() {
   };
 
   return (
-    <div className="mtb-root">
+    <div className="mtb-root" style={{ "--read-scale": textScale } as React.CSSProperties}>
       <header className="mtb-bar">
         <button type="button" className="mtb-bar__menu" onClick={() => setMenuOpen(true)} aria-expanded={menuOpen} aria-controls="mtb-contents">
           ☰ <span>{ui.contents}</span>
         </button>
         <p className="mtb-bar__where">{current?.title[lang]}</p>
+        <button type="button" className="mtb-bar__tool" onClick={cycleTextScale} aria-label={ui.textSize} title={ui.textSize}>Aa</button>
+        <ShareButton title={BOOK1_CHAPTERS[0].title[lang]} label={ui.share} copiedLabel={ui.copied} url={shareUrl} />
         <div className="mtb-langs" role="group" aria-label="Language">
           {LANGS.map((l) => (
             <button key={l} type="button" className={l === lang ? "is-on" : undefined} aria-pressed={l === lang} onClick={() => chooseLang(l)} title={LANG_LABEL[l]}>
@@ -173,7 +179,7 @@ export function MtbReader() {
               <div key={i} className="mtb-leaf">
                 <BookPage
                   number={i + 1} art={p.art} text={p.text} lang={lang} chapterLabel={p.label} fallback={p.fallback}
-                  director={director} picture={seasonPic[i] ?? pictures[i]} widget={widgetFor(i, p.art.widget)}
+                  picture={seasonPic[i] ?? pictures[i]} widget={widgetFor(i, p.art.widget)}
                 />
               </div>
             );

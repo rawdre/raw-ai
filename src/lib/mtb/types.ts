@@ -1,5 +1,5 @@
 // Shapes for the interactive MTB book series. Text lives per language; art and
-// director notes live once per scene, so a translation can never drift the pictures.
+// photo notes live once per scene, so a translation can never drift the pictures.
 
 export const LANGS = ["en", "pt", "es"] as const;
 export type Lang = (typeof LANGS)[number];
@@ -37,8 +37,8 @@ export type SceneArt = {
   widget?: Widget;
   /** André's own 📸 note from the manuscript: the picture he imagined here. */
   artNote?: string;
-  /** What we still need to ask André about the truth behind this scene. */
-  question?: string;
+  /** This page must print its own picture (it is the one the text talks about). */
+  pin?: boolean;
 };
 
 export type ChapterMeta = {

@@ -89,7 +89,8 @@
      "The Distrito Federal and its immediate surroundings are blessed with an extraordinary concentration of waterfalls, many of them reachable by bike. The limestone geology of the region creates dramatic drops and crystal-clear pools that are perfect for a post-ride swim.",
      "Here are the waterfalls every rider should know:",
      "Poço Azul — The “Blue Pool,” located in Brazlândia. A stunning blue pool at the base of a small waterfall, surrounded by forest. Reachable by a moderate trail ride from several trailheads. The color is extraordinary and yes, it really is that blue.",
-     "Cachoeira do Tororó — In the Fercal region, relatively close to my home. A beautiful multi-tiered waterfall in a limestone canyon. The ride in is moderate and scenic, through classic cerrado with gallery forest sections."
+     "Cachoeira do Tororó — In the Fercal region, relatively close to my home. A beautiful multi-tiered waterfall in a limestone canyon. The ride in is moderate and scenic, through classic cerrado with gallery forest sections.",
+     "My own favorite to ride to is *Cachoeira do Buriti*, close to my house. That's my bike resting beside it in the photo, January 2026."
     ],
     "heading": "The Waterfalls: Your Ride’s Reward"
    },
@@ -192,8 +193,8 @@
   },
   {
    "id": "10-the-waterfalls-your-ride-s-rewar",
-   "bg": "andre-falls",
-   "question": "Your favorite waterfall to ride to, and which one is in your Jan 2026 photo (bike lying by the falls)?"
+   "bg": "waterfall-bike-2026",
+   "pin": true
   },
   {
    "id": "11-cont",

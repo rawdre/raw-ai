@@ -31,7 +31,6 @@ interface BookPageProps {
   lang: Lang;
   chapterLabel?: string;
   fallback: boolean;
-  director: boolean;
   /** The picture printed on this page, or null for a text-only page. */
   picture: string | null;
   /** Interactive piece rendered in the page (map, quiz, season switch). */
@@ -39,7 +38,7 @@ interface BookPageProps {
 }
 
 /** One page of the book: an optional photo plate, the words, and the page number. */
-export function BookPage({ number, art, text, lang, chapterLabel, fallback, director, picture, widget }: BookPageProps) {
+export function BookPage({ number, art, text, lang, chapterLabel, fallback, picture, widget }: BookPageProps) {
   const ui = UI[lang];
   const kind = art.kind ?? "text";
 
@@ -56,7 +55,6 @@ export function BookPage({ number, art, text, lang, chapterLabel, fallback, dire
   }
 
   const HeadingTag = kind === "chapter" ? "h2" : "h3";
-  const asset = picture ? ASSETS[picture] : undefined;
 
   return (
     <article className={`mtb-page mtb-page--${kind}${picture ? " has-plate" : ""}`}>
@@ -101,14 +99,6 @@ export function BookPage({ number, art, text, lang, chapterLabel, fallback, dire
         </aside>
       )}
 
-      {director && (
-        <aside className="mtb-director">
-          <p><b>{ui.director} · {art.id}</b></p>
-          <p>{asset ? `${asset.origin === "real" ? ui.real : "Cartoon"}: ${asset.source}` : `(${art.bg} printed elsewhere)`}</p>
-          {art.artNote && <p><b>{ui.photoNote}:</b> {art.artNote}</p>}
-          {art.question && <p className="mtb-director__q"><b>{ui.question}:</b> {art.question}</p>}
-        </aside>
-      )}
       <p className="mtb-folio">{number}</p>
     </article>
   );

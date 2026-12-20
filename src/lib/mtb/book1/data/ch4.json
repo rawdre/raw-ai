@@ -276,8 +276,7 @@
   {
    "id": "16-the-gear-checklist",
    "bg": "andre-orange",
-   "widget": "checklist",
-   "question": "Anything on this list you learned the hard way?"
+   "widget": "checklist"
   }
  ]
 }

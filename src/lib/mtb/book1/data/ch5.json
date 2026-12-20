@@ -64,7 +64,8 @@
     "body": [
      "Loose laterite (red gravel): The red clay soil of the cerrado, when dry, creates a fine, loose gravel on the trail surface that can behave like marbles under your tires. Especially dangerous on descents and corners. Lower your speed, keep your weight back, and avoid sudden braking.",
      "Exposed roots: Gallery forest sections are beautiful but treacherous. Tree roots cross the trail constantly, and when wet, they are as slick as ice. Cross roots at an angle when possible, stay loose on the bike, and avoid braking on the root itself.",
-     "Creek crossings: Most Brasília trails cross streams at some point. In the dry season, these are often just damp rock beds. In the rainy season, they can be knee-deep with a current. Always scout a crossing before riding through if you can’t see the bottom. Check depth with your foot. The rocks are often slimy."
+     "Creek crossings: Most Brasília trails cross streams at some point. In the dry season, these are often just damp rock beds. In the rainy season, they can be knee-deep with a current. Always scout a crossing before riding through if you can’t see the bottom. Check depth with your foot. The rocks are often slimy.",
+     "True story: one morning I picked up my helmet and found a spider living inside it. Shake out your helmet, gloves and shoes before every ride."
     ],
     "heading": "Trail-Specific Hazards in Brasília"
    },
@@ -207,8 +208,8 @@
   },
   {
    "id": "06-trail-specific-hazards-in-bras-l",
-   "bg": "group-climb",
-   "question": "The spider you found in your helmet (Dec 4): was that your bike helmet? It could be the perfect cartoon here."
+   "bg": "spider-helmet",
+   "pin": true
   },
   {
    "id": "07-cont",

@@ -32,6 +32,7 @@
 }
 .mtb-bar__menu { all: unset; cursor: pointer; padding: .3rem .55rem; border: 2px solid var(--paper); border-radius: 4px; }
 .mtb-bar__where { flex: 1; min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: .85; }
+.mtb-bar__tool { all: unset; cursor: pointer; padding: .3rem .5rem; border: 2px solid var(--paper); border-radius: 4px; min-width: 1.4rem; text-align: center; white-space: nowrap; }
 .mtb-langs { display: flex; border: 2px solid var(--paper); border-radius: 4px; overflow: hidden; }
 .mtb-langs button { all: unset; cursor: pointer; padding: .3rem .55rem; letter-spacing: .06em; }
 .mtb-langs button.is-on { background: var(--sun); color: var(--ink); }
@@ -65,7 +66,7 @@
 .mtb-leaf { background: var(--paper); min-width: 0; min-height: calc(100svh - var(--bar-h) - var(--pager-h) - env(safe-area-inset-bottom, 0px)); }
 .mtb-page {
   position: relative; padding: 1.6rem max(18px, env(safe-area-inset-left, 0px)) 2.4rem;
-  font: 1.06rem/1.72 var(--font-reading); max-width: 40rem; margin: 0 auto;
+  font: calc(1.06rem * var(--read-scale, 1))/1.72 var(--font-reading); max-width: 40rem; margin: 0 auto;
 }
 .mtb-page p { margin: 0 0 .9rem; }
 .mtb-page em { color: var(--dirt); font-style: italic; }
@@ -108,10 +109,6 @@
 .mtb-tip { margin-top: 1rem; padding: .7rem .85rem; background: var(--paper-2); border-left: 6px solid var(--dirt); font: 1.05rem/1.45 var(--font-hand); }
 .mtb-tip__label { display: block; font: 800 .7rem var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: var(--dirt); }
 
-/* director notes: for André while we build */
-.mtb-director { margin-top: 1.2rem; background: rgba(44, 110, 155, .94); color: #fff; border: 2px dashed #fff; padding: .7rem .9rem; font: .85rem/1.45 system-ui, sans-serif; }
-.mtb-director p { margin: 0 0 .35rem; }
-.mtb-director__q { background: var(--sun); color: var(--ink); padding: .35rem .5rem; margin-top: .4rem !important; }
 
 /* ── page turning ─────────────────────────── */
 .mtb-pager {
