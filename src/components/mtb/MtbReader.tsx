@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { ASSETS } from "@/lib/mtb/assets";
+import { backdropLooks } from "@/lib/mtb/looks";
 import { BOOK1_ART, BOOK1_CHAPTERS, BOOK1_EN } from "@/lib/mtb/book1/chapters";
 import { BOOK1_ES, BOOK1_PT } from "@/lib/mtb/book1/translations";
 import { chapterText, HTML_LANG, LANG_LABEL, parseLang, UI } from "@/lib/mtb/i18n";
@@ -81,12 +83,16 @@ export function MtbReader() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Looks come from the book's own pictures (not the season switch), so they never shift.
+  const looks = useMemo(() => backdropLooks(scenes.map((s) => s.art.bg), (k) => ASSETS[k]?.kind !== "video"), [scenes]);
+  const layers = scenes.map((s, i) => (bgOverride[i] ? { key: bgOverride[i], look: "photo" as const } : { key: s.art.bg, look: looks[i] }));
+
   const ui = UI[lang];
   const current = scenes[active]?.ch;
 
   return (
     <div className="mtb-root">
-      <Backdrop keys={scenes.map((s, i) => bgOverride[i] ?? s.art.bg)} active={active} />
+      <Backdrop layers={layers} active={active} />
 
       <header className="mtb-bar">
         <button type="button" className="mtb-bar__menu" onClick={() => setMenuOpen(true)} aria-expanded={menuOpen} aria-controls="mtb-contents">

@@ -28,6 +28,17 @@
 .mtb-kenburns { transform: scale(1.04); }
 .mtb-layer.is-on .mtb-kenburns { animation: mtb-drift 22s ease-out forwards; }
 @keyframes mtb-drift { from { transform: scale(1.04); } to { transform: scale(1.14) translate3d(-1.5%, -1%, 0); } }
+/* Repeat looks: a photo the reader already saw comes back drawn, then as a memory. */
+.mtb-look--comic::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply; opacity: .22;
+  background: radial-gradient(circle, rgba(29, 22, 17, .9) 1px, transparent 1.6px) 0 0 / 6px 6px;
+}
+.mtb-look--dream .mtb-media { filter: blur(9px) saturate(1.3) brightness(.9); transform: scale(1.08); }
+.mtb-look--dream.is-on .mtb-kenburns { animation: none; }
+.mtb-look--dream::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 40%, rgba(255, 214, 150, .18), rgba(29, 22, 17, .35));
+}
 .mtb-shade {
   position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(29, 22, 17, .35) 0%, rgba(29, 22, 17, 0) 30%, rgba(29, 22, 17, 0) 60%, rgba(29, 22, 17, .55) 100%);
