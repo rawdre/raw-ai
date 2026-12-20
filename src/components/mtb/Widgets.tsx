@@ -60,7 +60,8 @@ export function SeasonToggle({ onChange, lang }: { onChange: (bg: string | null)
   );
 }
 
-const jumpTo = (t: Trail) => document.getElementById(`${t.chapter}-${t.scene}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+/** Asks the book reader to turn to a trail's page (see MtbReader's GOTO_EVENT listener). */
+const jumpTo = (t: Trail) => window.dispatchEvent(new CustomEvent("mtb-goto", { detail: `${t.chapter}-${t.scene}` }));
 
 // Map frame: the DF trailheads in the book, plus Brasília's center as a landmark.
 const BOUNDS = { latN: -15.42, latS: -15.88, lonW: -48.25, lonE: -47.78 };
